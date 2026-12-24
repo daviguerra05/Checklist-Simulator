@@ -72,9 +72,9 @@ function LinhaDaTela({ vista }: { vista: LinhaVista<LinhaCadastrada> }) {
     if (selecionada) elemento.current?.scrollIntoView({ block: 'nearest' })
   }, [selecionada])
 
-  if (linha.tipo === 'nota') {
+  if (linha.tipo !== 'item') {
     return (
-      <li className="nota" data-cor={cor}>
+      <li className={linha.tipo === 'divisoria' ? 'divisoria' : 'nota'} data-cor={cor}>
         {linha.texto}
       </li>
     )

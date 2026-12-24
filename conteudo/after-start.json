@@ -1,0 +1,323 @@
+{
+  "id": "after-start",
+  "nome": "AFTER START",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "GPU (if applicable)",
+      "resposta": "DISCONNECT",
+      "acoes": [
+        {
+          "controle": "gpu",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ELEC EMER Button",
+      "resposta": "PUSH IN",
+      "acoes": [
+        {
+          "controle": "elec-emer",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Battery 1 & 2 Voltage",
+      "resposta": "CHECK",
+      "acoes": [],
+      "consulta": "ELEC",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "caution",
+      "texto": "CAUTION: EACH BATTERY VOLTAGE MUST BE AT LEAST 23.8 VOLTS.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: The parking brake must be applied and the main brake must be released for battery voltage check.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ELEC EMER Button",
+      "resposta": "PUSH OUT",
+      "acoes": [
+        {
+          "controle": "elec-emer",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Altimeters (pilots and IESI)",
+      "resposta": "SET & X-CHECK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "External Lights",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ldg-taxi",
+          "posicao": null
+        },
+        {
+          "controle": "nav",
+          "posicao": null
+        },
+        {
+          "controle": "strobe",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "AFCS Control Unit",
+      "resposta": "SET",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Transponder",
+      "resposta": "SET",
+      "detalhe": "Set transponder CODE and Flight ID.\nFor operations requiring ADS-B Out, the transponder should be in ALT mode.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Takeoff Speeds (V1, VR, V2, VFS)",
+      "resposta": "SET",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "caution",
+      "texto": "CAUTION: SET THE SPEEDS IN SEQUENCE. IF IT IS NECESSARY TO CORRECT ONE OF THE SPEEDS OUT OF THE SEQUENCE, ALL THE OTHERS MUST BE VERIFIED.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Engine Takeoff Data",
+      "resposta": "SET",
+      "detalhe": "OAT SET\nATR ON OR OFF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Landing Field Elevation",
+      "resposta": "SET",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flight Controls",
+      "resposta": "CHECK FREE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Trims",
+      "resposta": "CHECK/SET",
+      "detalhe": "Verify that Roll, Yaw and Pitch (NORM and BKP) trims are operating properly in both directions. Adjust Yaw and Roll trims to the neutral position and Pitch trim to Takeoff (green band).",
+      "acoes": [
+        {
+          "controle": "roll-trim",
+          "posicao": null
+        },
+        {
+          "controle": "yaw-trim",
+          "posicao": null
+        },
+        {
+          "controle": "pitch-mode",
+          "posicao": null
+        },
+        {
+          "controle": "pitch-bkp",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flaps",
+      "resposta": "SET FOR TAKEOFF",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Ice Protection",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ice-eng-1",
+          "posicao": null
+        },
+        {
+          "controle": "ice-eng-2",
+          "posicao": null
+        },
+        {
+          "controle": "wingstab",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "warning",
+      "texto": "WARNING: IF ICING CONDITIONS EXIST OR ARE FORECAST, REFER TO OPERATION IN ICING CONDITIONS PROCEDURE.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 10"
+      },
+      "conferido": false
+    }
+  ]
+}

@@ -56,3 +56,9 @@
 .sinotico .ponteiro {
   fill: var(--verde);
 }
+
+.sinotico .bateria {
+  fill: #1a1e20;
+  stroke: var(--verde);
+  stroke-width: 2;
+}

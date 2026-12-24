@@ -1,0 +1,67 @@
+{
+  "id": "approach",
+  "nome": "APPROACH",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Passengers",
+      "resposta": "ADVISE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FUEL XFR Button",
+      "resposta": "PUSHED OUT",
+      "acoes": [
+        {
+          "controle": "fuel-xfr",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Altimeters (pilots and IESI)",
+      "resposta": "SET & X-CHECK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Icing Conditions",
+      "resposta": "VERIFY",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    }
+  ]
+}

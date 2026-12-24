@@ -1,0 +1,110 @@
+{
+  "id": "before-takeoff",
+  "nome": "BEFORE TAKEOFF",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Takeoff Configuration",
+      "resposta": "CHECK",
+      "detalhe": "Press the T/O CONFIG Button on the central console and check if the aural TAKEOFF OK sounds.",
+      "acoes": [
+        {
+          "controle": "to-config",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "CAS Messages",
+      "resposta": "CHECK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fasten Seat Belts Signs",
+      "resposta": "ON",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": "PED-BELTS/OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "divisoria",
+      "texto": "SHORTLY BEFORE TAKEOFF",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Passengers",
+      "resposta": "ADVISE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Lights",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ldg-taxi",
+          "posicao": null
+        },
+        {
+          "controle": "nav",
+          "posicao": null
+        },
+        {
+          "controle": "strobe",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 1"
+      },
+      "conferido": false
+    }
+  ]
+}

@@ -9,7 +9,6 @@ const esquemaFonte = z.strictObject({
   pagina: texto,
 })
 
-// Os outros tipos de linha entram quando um checklist os usar.
 const esquemaItem = z.strictObject({
   tipo: z.literal('item'),
   desafio: texto,
@@ -30,8 +29,9 @@ const esquemaItem = z.strictObject({
   conferido: z.boolean(),
 })
 
-const esquemaNota = z.strictObject({
-  tipo: z.literal('nota'),
+/** Linhas que só se leem. A divisória separa momentos do voo dentro da etapa. */
+const esquemaTexto = z.strictObject({
+  tipo: z.enum(['nota', 'caution', 'warning', 'divisoria']),
   texto,
   fonte: esquemaFonte,
   /** Só o usuário muda para true. */
@@ -41,7 +41,7 @@ const esquemaNota = z.strictObject({
 export const esquemaChecklist = z.strictObject({
   id: texto,
   nome: texto,
-  linhas: z.array(z.discriminatedUnion('tipo', [esquemaItem, esquemaNota])).min(1),
+  linhas: z.array(z.discriminatedUnion('tipo', [esquemaItem, esquemaTexto])).min(1),
 })
 
 export type ChecklistCadastrado = z.infer<typeof esquemaChecklist>

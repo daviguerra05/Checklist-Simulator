@@ -17,7 +17,9 @@ const OXY = { amarelo: 730, normal: 1590, topo: 2000 }
 export function Sinotico({ qual }: { qual: Nome }) {
   return (
     <section className="sinotico" data-testid="sinotico">
-      {qual === 'FUEL' ? <Fuel /> : <Status />}
+      {qual === 'FUEL' && <Fuel />}
+      {qual === 'ELEC' && <Elec />}
+      {qual === 'STATUS' && <Status />}
     </section>
   )
 }
@@ -39,6 +41,26 @@ function Fuel() {
         <g key={x} transform={`translate(${x} 0)`}>
           <Escala altura={64} y={90} fracao={0.8} baixo={0.12} />
           <Valor x={0} y={172} valor={valor} unidade="KG" />
+        </g>
+      ))}
+    </svg>
+  )
+}
+
+/** Tensão da figura 3-15 do guia Garmin, p. 107. Acima do mínimo de 23,8 V do AFM (3-01, p. 9). */
+const BATERIA = '28.0'
+
+function Elec() {
+  return (
+    <svg viewBox="0 0 400 260">
+      {[
+        { x: 120, nome: 'BATT 1' },
+        { x: 280, nome: 'BATT 2' },
+      ].map(({ x, nome }) => (
+        <g key={nome} transform={`translate(${x} 0)`}>
+          <path className="bateria" d="M-42 90 H42 V160 H-42 Z M-28 90 V82 H-14 V90 M14 90 V82 H28 V90" />
+          <text y="114">{nome}</text>
+          <Valor x={0} y={140} valor={BATERIA} unidade="V" />
         </g>
       ))}
     </svg>
@@ -78,7 +100,7 @@ function Status() {
   )
 }
 
-function Valor(props: { x: number; y: number; valor: number; unidade: string }) {
+function Valor(props: { x: number; y: number; valor: number | string; unidade: string }) {
   return (
     <text x={props.x} y={props.y}>
       <tspan className="normal">{props.valor}</tspan> {props.unidade}

@@ -47,7 +47,7 @@ export type Cursor =
   | { readonly em: 'fim' }
 
 /** Páginas de sistemas que o simulador mostra, na ordem das teclas do MFD. */
-export const SINOTICOS = ['STATUS', 'FUEL'] as const
+export const SINOTICOS = ['STATUS', 'ELEC', 'FUEL'] as const
 export type Sinotico = (typeof SINOTICOS)[number]
 
 export type Local = {

@@ -1,0 +1,208 @@
+{
+  "id": "after-takeoff-climb",
+  "nome": "AFTER TAKEOFF/CLIMB",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "CHECK UP",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "UP"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flaps",
+      "resposta": "ZERO",
+      "detalhe": "Retract flaps prior to the Maximum Flap Extended Speed (VFE).",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "0"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "CON/CLB",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "CON/CLB"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "CON/CLB"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Altimeters (pilots and IESI)",
+      "resposta": "SET & X-CHECK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Yaw Damper",
+      "resposta": "ON",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Icing Conditions",
+      "resposta": "VERIFY",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flight Director",
+      "resposta": "AS REQUIRED",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "divisoria",
+      "texto": "ABOVE 10000 FT",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fasten Seat Belts Signs",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "External Lights",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ldg-taxi",
+          "posicao": null
+        },
+        {
+          "controle": "nav",
+          "posicao": null
+        },
+        {
+          "controle": "strobe",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Weather Radar (if installed)",
+      "resposta": "AS REQUIRED",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "AS REQUIRED",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    }
+  ]
+}

@@ -15,3 +15,7 @@
 | Texto da COCKPIT/CABIN SAFETY INSPECTION | AFM-2655-02 rev. 35 (3-01, p. 1 e 2, sem marca G3000): 30 itens, com ELECTRICAL, HEATING, ICE PROTECTION, PRESSURIZATION e ENG FIRE EXTINGUISHER em um item por painel | SOP-4590 rev. 7 (3-00, p. 5 a 7): um item por chave, com INSP LIGHT Switch, que o AFM não cita | Decidido pelo usuário: AFM |
 | Texto do POWER UP | AFM-2655-02 rev. 35 (3-01, p. 8): página só do G3000 | SOP-4590 rev. 7 (3-00, p. 8): 5 itens | Pela regra de fontes, vale o SOP |
 | Ordem de Transponder/TCAS II e Electronic Check List no POWER UP | SOP-4590, lista (3-00, p. 8): Transponder antes | SOP-4590, detalhamento (3-00, p. 37): Electronic Check List antes | Ordem da lista, como manda a regra do scan flow |
+| Fonte das etapas de AFTER START em diante | AFM-2655-02 rev. 35 (3-01, p. 9 e 10; 3-02; 3-03): sem a marca G3000, mas o AFM não explica a coluna em branco | SOP-4590 rev. 7 (3-00, p. 11 a 18): blocos próprios do Phenom 100 com G1000 | Decidido pelo usuário: AFM |
+| Ice Protection CKD e TEST OFF no AFTER START | AFM (3-01, p. 9 e 10): não aparecem | SOP-4590 (3-00, p. 11): com detector de gelo | Segue o AFM. O piloto confirma se faz o teste de gelo nesse momento |
+| Posição da chave para Fasten Seat Belts Signs ON e OFF | AFM (3-02 e 3-03): ON ou OFF, sem dizer a posição do SIGNS/OUTLET | SOP-4590 (3-00, p. 12, 14 e 17): PED-BELTS/OFF antes da decolagem e na descida; OFF/ON no corte | Texto do AFM, posição do SOP |
+| Yaw Damper no BEFORE TAKEOFF | AFM (3-02, p. 1): não aparece | SOP-4590 (3-00, p. 12): OFF | Segue o AFM |

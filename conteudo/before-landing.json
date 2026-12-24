@@ -1,0 +1,72 @@
+{
+  "id": "before-landing",
+  "nome": "BEFORE LANDING",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Yaw Damper",
+      "resposta": "OFF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "DN AND CHECK",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "DN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flaps",
+      "resposta": "SET FOR LANDING",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "VREF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 1"
+      },
+      "conferido": false
+    }
+  ]
+}

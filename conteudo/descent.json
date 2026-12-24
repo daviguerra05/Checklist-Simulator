@@ -1,0 +1,110 @@
+{
+  "id": "descent",
+  "nome": "DESCENT",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Windshield Heating",
+      "resposta": "ON",
+      "acoes": [
+        {
+          "controle": "wshld-1",
+          "posicao": "ON"
+        },
+        {
+          "controle": "wshld-2",
+          "posicao": "ON"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Pressurization",
+      "resposta": "CHECK LFE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Landing Speeds (VREF, VAC, VFS)",
+      "resposta": "SET",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "caution",
+      "texto": "CAUTION: SET THE SPEEDS IN SEQUENCE. IF IT IS NECESSARY TO CORRECT ONE OF THE SPEEDS OUT OF THE SEQUENCE, ALL THE OTHERS MUST BE VERIFIED.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Icing Conditions",
+      "resposta": "VERIFY",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "divisoria",
+      "texto": "BELOW 10000 FT",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fasten Seat Belts Signs",
+      "resposta": "ON",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": "PED-BELTS/OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-02, p. 2"
+      },
+      "conferido": false
+    }
+  ]
+}

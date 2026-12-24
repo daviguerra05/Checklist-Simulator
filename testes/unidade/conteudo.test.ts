@@ -1,12 +1,30 @@
 import { describe, expect, test } from 'vitest'
 import beforeStart from '../../conteudo/before-start.json'
 import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json'
-import powerUp from '../../conteudo/power-up.json'
 import { esquemaChecklist } from '../../conteudo/esquema'
-import { cabineInicial, montarDados, paineis } from '../../src/dados'
+import { cabineInicial, dados, montarDados, paineis } from '../../src/dados'
 
-test.each([inspecao, powerUp, beforeStart])('$nome segue o esquema', (checklist) => {
-  expect(() => esquemaChecklist.parse(checklist)).not.toThrow()
+test('as 12 etapas do voo estão no MFD, na ordem', () => {
+  expect(dados.grupos[0]!.checklists.map((c) => c.nome)).toEqual([
+    'COCKPIT/CABIN SAFETY INSPECTION',
+    'POWER UP',
+    'BEFORE START',
+    'AFTER START',
+    'BEFORE TAKEOFF',
+    'AFTER TAKEOFF/CLIMB',
+    'DESCENT',
+    'APPROACH',
+    'BEFORE LANDING',
+    'AFTER LANDING',
+    'SHUTDOWN',
+    'LEAVING THE AIRPLANE',
+  ])
+})
+
+test('todo arquivo de conteudo/ segue o esquema e está no MFD', () => {
+  const arquivos = import.meta.glob('../../conteudo/*.json', { eager: true, import: 'default' })
+  const ids = Object.values(arquivos).map((a) => esquemaChecklist.parse(a).id)
+  expect(ids.sort()).toEqual(dados.grupos[0]!.checklists.map((c) => c.id).sort())
 })
 
 test('linha sem fonte, com campo desconhecido ou resposta vazia é recusada', () => {

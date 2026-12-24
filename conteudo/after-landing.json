@@ -1,0 +1,67 @@
+{
+  "id": "after-landing",
+  "nome": "AFTER LANDING",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Flaps",
+      "resposta": "ZERO",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "0"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Lights",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ldg-taxi",
+          "posicao": null
+        },
+        {
+          "controle": "nav",
+          "posicao": null
+        },
+        {
+          "controle": "strobe",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Transponder",
+      "resposta": "AS REQUIRED",
+      "detalhe": "For operations requiring ADS-B Out, the transponder should be in ALT mode.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    }
+  ]
+}

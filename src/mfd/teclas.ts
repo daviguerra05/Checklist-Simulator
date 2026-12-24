@@ -24,7 +24,7 @@ export function teclasDaTela(visao: Visao): readonly (TeclaDaTela | null)[] {
         2: outra('LFE'),
         4: doMotor('STATUS'),
         5: outra('ECS'),
-        6: outra('ELEC'),
+        6: doMotor('ELEC'),
         7: doMotor('FUEL'),
         8: outra('ICEPROT'),
         10: outra('ENG MNT'),

@@ -1,0 +1,76 @@
+{
+  "id": "leaving-the-airplane",
+  "nome": "LEAVING THE AIRPLANE",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Oxygen Bottle Valve Handle",
+      "resposta": "PULL TO CUTOUT",
+      "acoes": [
+        {
+          "controle": "oxygen-bottle",
+          "posicao": "PULLED"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "BATT 1 & 2 Switches",
+      "resposta": "OFF",
+      "acoes": [
+        {
+          "controle": "batt-1",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "batt-2",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Gust Lock Pin",
+      "resposta": "INSTALL",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Rudder Gust Lock",
+      "resposta": "LOCK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-03, p. 3"
+      },
+      "conferido": false
+    }
+  ]
+}

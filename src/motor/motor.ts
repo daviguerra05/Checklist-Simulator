@@ -85,6 +85,7 @@ function apertarTecla(dados: Dados, estado: Estado, tecla: Tecla): Estado {
     case 'SYSTEM':
       return { ...estado, sistemas: { sinotico: null } }
     case 'STATUS':
+    case 'ELEC':
     case 'FUEL':
       return { ...estado, sistemas: { sinotico: tecla } }
     case 'BACK':

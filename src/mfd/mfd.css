@@ -193,6 +193,22 @@
 .checklist li p {
   margin: 0;
   padding: 0 0 calc(4 * var(--u)) calc(20 * var(--u));
+  white-space: pre-line;
+}
+
+/* Traço dos dois lados do texto, como no manual. */
+.checklist .divisoria {
+  display: flex;
+  gap: calc(10 * var(--u));
+  align-items: center;
+  height: calc(24.5 * var(--u));
+}
+
+.checklist .divisoria::before,
+.checklist .divisoria::after {
+  flex: 1;
+  border-top: 1px dashed currentColor;
+  content: '';
 }
 
 .checklist .nota {

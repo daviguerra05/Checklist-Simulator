@@ -51,6 +51,7 @@ export function teclasDisponiveis(dados: Dados, estado: Estado): Record<Tecla, b
     SYSTEM: !sistemas,
     BACK: !!sistemas,
     STATUS: !!sistemas,
+    ELEC: !!sistemas,
     FUEL: !!sistemas,
   }
 }

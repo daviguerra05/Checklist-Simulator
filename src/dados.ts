@@ -1,7 +1,4 @@
 import { esquemaPainel, type Painel } from '../cabine/esquema'
-import beforeStart from '../conteudo/before-start.json'
-import safetyInspection from '../conteudo/cockpit-cabin-safety-inspection.json'
-import powerUp from '../conteudo/power-up.json'
 import {
   type ChecklistCadastrado,
   esquemaChecklist,
@@ -9,9 +6,26 @@ import {
 } from '../conteudo/esquema'
 import type { Cabine, Dados } from './motor/tipos'
 
-const arquivos = import.meta.glob('../cabine/*.json', { eager: true, import: 'default' })
+const DE_PAINEL = import.meta.glob('../cabine/*.json', { eager: true, import: 'default' })
+const DE_ETAPA = import.meta.glob('../conteudo/*.json', { eager: true, import: 'default' })
 
-export const paineis: readonly Painel[] = Object.values(arquivos).map((a) => esquemaPainel.parse(a))
+/** As 12 etapas, na ordem do voo. */
+const ORDEM = [
+  'cockpit-cabin-safety-inspection',
+  'power-up',
+  'before-start',
+  'after-start',
+  'before-takeoff',
+  'after-takeoff-climb',
+  'descent',
+  'approach',
+  'before-landing',
+  'after-landing',
+  'shutdown',
+  'leaving-the-airplane',
+]
+
+export const paineis: readonly Painel[] = Object.values(DE_PAINEL).map((a) => esquemaPainel.parse(a))
 
 /** Junta checklists e painéis. Item que aponta para controle ou posição inexistente gera erro. */
 export function montarDados(
@@ -44,13 +58,12 @@ export function montarDados(
   }
 }
 
-const inspecao = esquemaChecklist.parse(safetyInspection)
-
-// Na ordem do voo.
-export const dados = montarDados(
-  [inspecao, esquemaChecklist.parse(powerUp), esquemaChecklist.parse(beforeStart)],
-  paineis,
+export const etapas: readonly ChecklistCadastrado[] = ORDEM.map((id) =>
+  esquemaChecklist.parse(DE_ETAPA[`../conteudo/${id}.json`]),
 )
+const inspecao = etapas[0]!
+
+export const dados = montarDados(etapas, paineis)
 
 /**
  * Todo controle cobrado na inspeção começa fora da posição pedida, para precisar ser acionado.

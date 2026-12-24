@@ -70,9 +70,21 @@ test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
 
   await expect(page.getByTestId('mensagem')).toHaveText('*Checklist Finished*')
   await expect(page.getByTestId('mensagem')).toHaveAttribute('data-cor', 'verde')
-  await expect(fim(page)).toHaveText('EXIT CHECKLISTS?')
+  await expect(fim(page)).toHaveText('GO TO NEXT CHECKLIST?')
   await expect(fim(page)).toHaveAttribute('data-selecionada', 'true')
 
+  await controle(page, 'ENT').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText('AFTER START')
+})
+
+test('no último checklist, EXIT CHECKLISTS? sai da página', async ({ page }) => {
+  await controle(page, 'CHKLIST').click()
+  await page.keyboard.press('ArrowLeft')
+  for (let i = 0; i < 15; i++) await page.keyboard.press('ArrowDown')
+  await page.keyboard.press('Enter')
+  await expect(page.getByTestId('campo-checklist')).toHaveText('LEAVING THE AIRPLANE')
+  for (let i = 0; i < 4; i++) await controle(page, 'ENT').click()
+  await expect(fim(page)).toHaveText('EXIT CHECKLISTS?')
   await controle(page, 'ENT').click()
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
   await expect(controle(page, 'CHKLIST')).toBeVisible()
@@ -151,7 +163,7 @@ test('teclado: setas, Enter e Backspace', async ({ page }) => {
   await expect(page.getByTestId('campo-checklist')).toHaveAttribute('data-selecionado', 'true')
 })
 
-test('lê FUEL e STATUS por SYSTEM e volta ao mesmo item do checklist', async ({ page }) => {
+test('lê FUEL, ELEC e STATUS por SYSTEM e volta ao mesmo item do checklist', async ({ page }) => {
   await abrirBeforeStart(page)
   await controle(page, 'ENT').click()
 
@@ -161,6 +173,10 @@ test('lê FUEL e STATUS por SYSTEM e volta ao mesmo item do checklist', async ({
   await expect(sinotico).toContainText('TOTAL')
   await expect(sinotico).toContainText('1000')
   await expect(sinotico.getByText('500')).toHaveCount(2)
+
+  await controle(page, 'ELEC').click()
+  await expect(sinotico).toContainText('BATT 1')
+  await expect(sinotico.getByText('28.0')).toHaveCount(2)
 
   await controle(page, 'STATUS').click()
   await expect(sinotico).toContainText('OXY')
