@@ -13,7 +13,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -26,7 +26,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -39,7 +39,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -52,7 +52,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -65,7 +65,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -78,7 +78,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -91,7 +91,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -104,7 +104,7 @@
         "rev": 7,
         "pagina": "3-00, p. 42"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -117,7 +117,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -130,7 +130,7 @@
         "rev": 7,
         "pagina": "3-00, p. 9"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -143,7 +143,7 @@
         "rev": 7,
         "pagina": "3-00, p. 10"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -156,7 +156,7 @@
         "rev": 7,
         "pagina": "3-00, p. 10"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -169,7 +169,7 @@
         "rev": 7,
         "pagina": "3-00, p. 10"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -182,7 +182,7 @@
         "rev": 7,
         "pagina": "3-00, p. 10"
       },
-      "conferido": false
+      "conferido": true
     }
   ]
 }
