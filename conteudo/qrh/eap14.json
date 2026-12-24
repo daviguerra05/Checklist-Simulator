@@ -1,0 +1,381 @@
+{
+  "id": "eap14",
+  "nome": "Warning",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-no-to-config",
+      "nome": "NO TO CONFIG",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Configure the airplane for takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-aural-wrn-fail",
+      "nome": "AURAL WRN FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Monitor visual alert indications.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Aural warnings, including TAWS, TCAS, TIS and Stall Callouts are lost.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pusher-fail",
+      "nome": "PUSHER FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "PUSHER CUTOUT Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Low Speed Awareness cues (yellow and red band) and Stall aural warning will still be available.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pusher-off",
+      "nome": "PUSHER OFF",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If pusher was inadvertently cut off:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PUSHER CUTOUT Button",
+          "resposta": "PUSH OUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If pusher was intentionally cut off:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Low Speed Awareness cues (yellow and red band) and Stall aural warning will still be available.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-swps-fail",
+      "nome": "SWPS FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Low Speed Awareness cues (yellow and red band) and green circle will not be shown on airspeed tape. Stall aural message will not be activated.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-swps-fault",
+      "nome": "SWPS FAULT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "FLAP FAIL Procedure (EAP7-3)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-swps-htr-1-2-fail",
+      "nome": "SWPS HTR 1 (2) FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-swps-untested",
+      "nome": "SWPS UNTESTED",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Pre-Flight SWPS Test",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SWPS UNTESTED MESSAGE EXTINGUISHES?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Do not takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-tcas-fail",
+      "nome": "TCAS FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "CONFIRM NORMAL OPERATION",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP14-4"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

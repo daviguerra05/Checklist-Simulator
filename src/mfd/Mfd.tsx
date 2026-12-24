@@ -3,6 +3,7 @@ import type { LinhaCadastrada } from '../../conteudo/esquema'
 import type { Comando, Visao } from '../motor/tipos'
 import { Botao } from './Botao'
 import './mfd.css'
+import { aproximar } from './rolagem'
 import { Tela } from './Tela'
 import { teclasDaTela } from './teclas'
 
@@ -31,6 +32,10 @@ export function Mfd({ visao, enviar }: Props) {
   const teclas = teclasDaTela(visao)
 
   const acionar = (comando: Comando) => {
+    // Se o cursor pulou para longe, o texto do caminho passa antes de seguir ou marcar.
+    const lista = moldura.current?.querySelector<HTMLElement>('[data-testid=lista]')
+    const segue = comando.tipo === 'fms' || comando.tipo === 'ent'
+    if (lista && segue && !aproximar(lista)) return
     if (comando.tipo === 'fms') {
       const { knob, giro } = comando
       setAngulo((a) => ({ ...a, [knob]: a[knob] + giro * 20 }))
@@ -40,7 +45,7 @@ export function Mfd({ visao, enviar }: Props) {
 
   const aoTeclar = useEffectEvent((e: KeyboardEvent) => {
     // Lista, botão ou janela do treino em foco: a tecla é deles.
-    if (e.target instanceof Element && e.target.closest('select, button, dialog')) return
+    if (e.target instanceof Element && e.target.closest('select, button, input, dialog')) return
     const comando = TECLADO[e.key]
     if (!comando || e.ctrlKey || e.altKey || e.metaKey) return
     e.preventDefault()

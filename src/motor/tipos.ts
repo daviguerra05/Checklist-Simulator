@@ -11,6 +11,8 @@ export type TipoLinha =
   | 'divisoria'
   | 'remissao'
   | 'tabela'
+  | 'texto'
+  | 'fim'
 
 /** O motor só lê o tipo. `L`, nos tipos abaixo, é a linha completa do conteúdo, que passa por ele intacta. */
 export type Linha = { readonly tipo: TipoLinha }
@@ -93,6 +95,8 @@ export type Comando =
   | { readonly tipo: 'ent' }
   | { readonly tipo: 'clr' }
   | { readonly tipo: 'tecla'; readonly tecla: Tecla }
+  /** Busca por mensagem CAS: abre direto um checklist, sem passar por GROUP e CHECKLIST. */
+  | { readonly tipo: 'abrir'; readonly checklist: string }
   | { readonly tipo: 'mover'; readonly controle: string; readonly posicao: string }
 
 // Visão: o que a tela mostra, sempre calculado a partir do estado.

@@ -166,13 +166,15 @@
 .checklist ul {
   margin: 0;
   padding: calc(4 * var(--u)) calc(8 * var(--u));
-  overflow: hidden;
+  /* Barra de rolagem como a da figura 8-131 do guia. */
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: #a9adb0 transparent;
   list-style: none;
 }
 
 .checklist li {
-  /* Folga para a rolagem não cortar a borda do item selecionado. */
-  scroll-margin: calc(3 * var(--u));
+  margin-left: calc(var(--recuo, 0) * 22 * var(--u));
   padding: 0 calc(8 * var(--u));
   border: 1px solid transparent;
 }
@@ -196,6 +198,38 @@
   white-space: pre-line;
 }
 
+/* Texto corrido do QRH: condições, perguntas, esperas e tabelas. */
+.checklist .texto {
+  padding-block: calc(3 * var(--u));
+  font-size: calc(16 * var(--u));
+}
+
+.se-sim {
+  display: block;
+  padding-left: calc(22 * var(--u));
+}
+
+.fim-do-caminho {
+  color: var(--cinza);
+}
+
+.checklist table {
+  border-collapse: collapse;
+  font-size: calc(14 * var(--u));
+}
+
+.checklist th,
+.checklist td {
+  padding: calc(1 * var(--u)) calc(14 * var(--u)) calc(1 * var(--u)) 0;
+  font-weight: normal;
+  text-align: left;
+  vertical-align: top;
+}
+
+.checklist th {
+  color: var(--cinza);
+}
+
 /* Traço dos dois lados do texto, como no manual. */
 .checklist .divisoria {
   display: flex;
@@ -212,6 +246,7 @@
 }
 
 .checklist .nota {
+  white-space: pre-line;
   padding: calc(2 * var(--u)) calc(28 * var(--u)) calc(6 * var(--u));
 }
 

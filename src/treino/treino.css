@@ -294,3 +294,61 @@
   background: #1f6f43;
   border-color: #3f9c69;
 }
+
+/* Busca por mensagem CAS */
+
+.busca-cas {
+  position: relative;
+}
+
+.busca-cas input {
+  width: 150px;
+  padding: 7px 10px;
+  background: #15171a;
+  border: 1px solid #54595e;
+  border-radius: 6px;
+  color: #e8eaec;
+  font: inherit;
+}
+
+/* Abre para cima: embaixo não há espaço. */
+.busca-cas ul {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  z-index: 1;
+  width: 320px;
+  margin: 0;
+  padding: 6px;
+  background: #1c1f22;
+  border: 1px solid #54595e;
+  border-radius: 8px;
+  list-style: none;
+}
+
+.busca-cas li {
+  padding: 2px 6px;
+}
+
+.busca-cas li button {
+  width: 100%;
+  text-align: left;
+}
+
+.busca-cas li span {
+  display: block;
+  padding: 5px 12px;
+}
+
+.busca-cas small {
+  float: right;
+  color: #a3a8ae;
+}
+
+.busca-cas [data-nivel='warning'] {
+  color: #ff6a5f;
+}
+
+.busca-cas [data-nivel='caution'] {
+  color: #ffe11a;
+}

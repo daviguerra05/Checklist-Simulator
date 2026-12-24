@@ -93,7 +93,7 @@ for (const [nome, largura, altura] of [
 
     test('a ajuda explica o toque, não o mouse', async ({ page }) => {
       await expect(page.getByText('Arraste as alavancas')).toBeVisible()
-      await expect(page.getByText('roda do mouse')).toBeHidden()
+      await expect(page.getByText('Botão esquerdo')).toBeHidden()
     })
   })
 }

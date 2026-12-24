@@ -63,6 +63,7 @@ export function executar(dados: Dados, estado: Estado, comando: Comando): Estado
     conferirPosicao(dados, comando.controle, comando.posicao)
     return { ...estado, cabine: { ...estado.cabine, [comando.controle]: comando.posicao } }
   }
+  if (comando.tipo === 'abrir') return abrirDireto(dados, estado, comando.checklist)
   if (comando.tipo === 'tecla') return apertarTecla(dados, estado, comando.tecla)
   if (estado.sistemas) return girarNosSistemas(estado, comando)
   if (!estado.aberta) return estado
@@ -74,6 +75,21 @@ export function executar(dados: Dados, estado: Estado, comando: Comando): Estado
       return confirmar(dados, estado)
     case 'clr':
       return desmarcar(dados, estado)
+  }
+}
+
+function abrirDireto(dados: Dados, estado: Estado, id: string): Estado {
+  if (dados.cartao !== 'valido') return estado
+  const grupo = dados.grupos.find((g) => g.checklists.some((c) => c.id === id))
+  const checklist = grupo?.checklists.find((c) => c.id === id)
+  if (!grupo || !checklist) throw new Error(`Checklist inexistente: ${id}`)
+  return {
+    ...estado,
+    aberta: true,
+    sistemas: null,
+    local: abrirChecklist(grupo, checklist),
+    // RETURN leva ao checklist normal de antes, como quando se entra por EMERGCY.
+    retorno: grupo.emergencia ? (estado.retorno ?? estado.local) : null,
   }
 }
 

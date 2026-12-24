@@ -77,13 +77,13 @@ test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
   await expect(page.getByTestId('campo-checklist')).toHaveText('AFTER START')
 })
 
-test('no último checklist, EXIT CHECKLISTS? sai da página', async ({ page }) => {
+test('no último checklist do grupo, EXIT CHECKLISTS? sai da página', async ({ page }) => {
   await controle(page, 'CHKLIST').click()
   await page.keyboard.press('ArrowLeft')
   for (let i = 0; i < 15; i++) await page.keyboard.press('ArrowDown')
   await page.keyboard.press('Enter')
-  await expect(page.getByTestId('campo-checklist')).toHaveText('LEAVING THE AIRPLANE')
-  for (let i = 0; i < 4; i++) await controle(page, 'ENT').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText('TURBULENT AIR PENETRATION')
+  for (let i = 0; i < 3; i++) await controle(page, 'ENT').click()
   await expect(fim(page)).toHaveText('EXIT CHECKLISTS?')
   await controle(page, 'ENT').click()
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
@@ -193,13 +193,32 @@ test('lê FUEL, ELEC e STATUS por SYSTEM e volta ao mesmo item do checklist', as
   await expect(selecionada(page)).toContainText(nome(1))
 })
 
-test('RETURN e EMERGCY aparecem apagadas e não respondem', async ({ page }) => {
+test('RETURN fica apagada fora da emergência e não responde', async ({ page }) => {
   await abrirBeforeStart(page)
-  for (const tecla of ['RETURN', 'EMERGCY']) {
-    await expect(controle(page, tecla)).toHaveAttribute('aria-disabled', 'true')
-    await controle(page, tecla).click({ force: true })
-    await expect(selecionada(page)).toContainText(nome(0))
-  }
+  await expect(controle(page, 'RETURN')).toHaveAttribute('aria-disabled', 'true')
+  await controle(page, 'RETURN').click({ force: true })
+  await expect(selecionada(page)).toContainText(nome(0))
+})
+
+test('EMERGCY, escolha do bloco e do checklist, e RETURN ao mesmo item', async ({ page }) => {
+  await abrirBeforeStart(page)
+  await controle(page, 'ENT').click()
+  await controle(page, 'EMERGCY').click()
+  await expect(page.getByTestId('campo-grupo')).toHaveText('Smoke')
+
+  // Knob grande até GROUP, pequeno até Electrical, ENT, e o primeiro checklist do bloco.
+  await page.keyboard.press('ArrowLeft')
+  for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowDown')
+  await expect(page.getByTestId('campo-grupo')).toHaveText('Electrical')
+  await controle(page, 'ENT').click()
+  await controle(page, 'ENT').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText('ELEC EMERGENCY')
+  await controle(page, 'ENT').click()
+
+  await controle(page, 'RETURN').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
+  await expect(selecionada(page)).toContainText(nome(1))
+  await expect(marcadas(page)).toHaveCount(1)
 })
 
 for (const [width, height] of [

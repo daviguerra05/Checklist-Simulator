@@ -48,18 +48,81 @@ const esquemaItem = z.strictObject({
 
 /** Linhas que só se leem. A divisória separa momentos do voo dentro da etapa. */
 const esquemaTexto = z.strictObject({
-  tipo: z.enum(['nota', 'caution', 'warning', 'divisoria']),
+  tipo: z.enum([
+    'nota',
+    'caution',
+    'warning',
+    'divisoria',
+    'condicao',
+    'texto',
+    'espera',
+    'fim',
+    /** Aviso do simulador: aquilo só existe no manual em papel. */
+    'remissao',
+  ]),
   texto,
   fonte: esquemaFonte,
   /** Só o usuário muda para true. */
   conferido: z.boolean(),
 })
 
-export const esquemaChecklist = z.strictObject({
+/** Pergunta do QRH. Yes segue na linha de baixo; No pula para `destino`, como a seta do manual. */
+const esquemaDecisao = z.strictObject({
+  tipo: z.literal('decisao'),
+  texto,
+  destino: z.number().int().positive(),
+  fonte: esquemaFonte,
+  conferido: z.boolean(),
+})
+
+const esquemaTabela = z.strictObject({
+  tipo: z.literal('tabela'),
+  /** Vazio quando a tabela é só uma lista em colunas. */
+  colunas: z.array(texto),
+  linhas: z.array(z.array(z.string())).min(1),
+  fonte: esquemaFonte,
+  conferido: z.boolean(),
+})
+
+const esquemaNivel = z.enum(['warning', 'caution', 'advisory'])
+
+export const esquemaChecklist = z
+  .strictObject({
+    id: texto,
+    nome: texto,
+    /** Prioridade no QRH, pela cor do título. Só nos de emergência. */
+    nivel: esquemaNivel.optional(),
+    linhas: z
+      .array(
+        z.discriminatedUnion('tipo', [esquemaItem, esquemaTexto, esquemaDecisao, esquemaTabela]),
+      )
+      .min(1),
+  })
+  .refine(
+    (c) =>
+      c.linhas.every((l, i) => l.tipo !== 'decisao' || (l.destino > i && l.destino < c.linhas.length)),
+    'Decisão que leva a linha inexistente',
+  )
+
+/** Um bloco do QRH: vira um grupo no MFD. */
+export const esquemaGrupo = z.strictObject({
   id: texto,
   nome: texto,
-  linhas: z.array(z.discriminatedUnion('tipo', [esquemaItem, esquemaTexto])).min(1),
+  emergencia: z.boolean(),
+  checklists: z.array(esquemaChecklist).min(1),
 })
+
+export const esquemaMensagens = z.array(
+  z.strictObject({
+    mensagem: texto,
+    nivel: esquemaNivel,
+    /** null: no QRH consta "Crew awareness", sem procedimento. */
+    checklist: texto.nullable(),
+    fonte: esquemaFonte,
+    conferido: z.boolean(),
+  }),
+)
+export type MensagemCas = z.infer<typeof esquemaMensagens>[number]
 
 const esquemaLinhaDeRoteiro = z.discriminatedUnion('tipo', [
   esquemaItem.extend({ quem: texto }),
@@ -77,13 +140,7 @@ const esquemaLinhaDeRoteiro = z.discriminatedUnion('tipo', [
     fonte: esquemaFonte,
     conferido: z.boolean(),
   }),
-  z.strictObject({
-    tipo: z.literal('tabela'),
-    colunas: z.array(texto),
-    linhas: z.array(z.array(texto)),
-    fonte: esquemaFonte,
-    conferido: z.boolean(),
-  }),
+  esquemaTabela,
 ])
 
 /** Procedimento por fase de voo ou itens de memória de uma emergência. Não aparece no MFD. */

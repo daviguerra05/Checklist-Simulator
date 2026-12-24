@@ -1,0 +1,257 @@
+{
+  "id": "eap1",
+  "nome": "Airplane General (Doors & Baggage Compartment)",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-door-emer-open",
+      "nome": "DOOR EMER OPEN",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-door-pax-open",
+      "nome": "DOOR PAX OPEN",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-doorbag-aft-open",
+      "nome": "DOORBAG AFT OPEN",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "REDUCE TO 160 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-doorbag-fwd-open",
+      "nome": "DOORBAG FWD OPEN",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "REDUCE TO 160 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP1-4"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

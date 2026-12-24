@@ -14,6 +14,14 @@ const COR_DA_LINHA: Partial<Record<TipoLinha, Cor>> = {
   nota: 'cinza',
   caution: 'amarelo',
   warning: 'vermelho',
+  // Texto corrido em branco: figura 8-131, p. 606.
+  condicao: 'branco',
+  decisao: 'branco',
+  espera: 'branco',
+  texto: 'branco',
+  tabela: 'branco',
+  fim: 'branco',
+  remissao: 'cinza',
 }
 
 /** Calcula o que a tela mostra. */

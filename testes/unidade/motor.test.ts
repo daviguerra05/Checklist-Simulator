@@ -330,6 +330,27 @@ describe('páginas de sistemas (guia Garmin 190-00728-04, p. 24 e 98)', () => {
   })
 })
 
+describe('abrir direto, pela busca de mensagem CAS', () => {
+  const abrirCas = (checklist: string): Comando => ({ tipo: 'abrir', checklist })
+
+  test('abre no primeiro item, e RETURN volta ao checklist normal de antes', () => {
+    const antes = fazer(abrir(), ENT)
+    const cas = fazer(antes, abrirCas('e2'))
+    expect(cas).toMatchObject({ aberta: true, local: { checklist: 'e2', cursor: item(0) } })
+    expect(fazer(cas, tecla('RETURN'))).toEqual(antes)
+  })
+
+  test('de uma emergência para outra, RETURN ainda leva ao normal', () => {
+    const e = fazer(abrir(), abrirCas('e1'), abrirCas('e2'), tecla('RETURN'))
+    expect(e.local.checklist).toBe('a1')
+  })
+
+  test('funciona com a página fechada; checklist inexistente gera erro', () => {
+    expect(fazer(estadoInicial(dados, cabine), abrirCas('e1')).aberta).toBe(true)
+    expect(() => fazer(abrir(), abrirCas('nao-existe'))).toThrow('nao-existe')
+  })
+})
+
 describe('estado das chaves', () => {
   const ligar: Comando = { tipo: 'mover', controle: 'chave-ficticia', posicao: 'ON' }
 

@@ -1,0 +1,1071 @@
+{
+  "id": "smoke",
+  "nome": "Smoke",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "qrh-baggage-fwd-aft-smoke",
+      "nome": "BAGGAGE FWD (AFT) SMOKE",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-1"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-smoke-fire-fume",
+      "nome": "SMOKE/FIRE/FUME",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, EMER",
+          "detalhe": "EMER then 100% after 2 minutes.",
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "EMER"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Dilution Valve",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Smoke Goggles (if available)",
+          "resposta": "DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "warning",
+          "texto": "WARNING: ANY TIME SMOKE OR FUMES BECOME THE GREATEST THREAT, ACCOMPLISH THE SMOKE EVACUATION PROCEDURE (S1-7).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Smoke will initially decrease due to pressurization dumping, even if the correct source has not been eliminated.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE ASSOCIATED WITH MFD OR PFD 1 (2) OVHT MESSAGE?",
+          "destino": 11,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "MFD or PFD 1 (2) OVHT Procedure (EAP8-8, EAP8-9, EAP8-10)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE ORIGIN OBVIOUS AND CAN BE ELIMINATED?",
+          "destino": 17,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Affected Source",
+          "resposta": "ELIMINATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Discharge the entire contents of the fire extinguisher bottles into the occupied cabin area may exceed safe exposure limits. Use only the amount necessary to extinguish the fire.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If smoke source has been eliminated:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH OUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If speed brake is not deployed, the maximum airspeed after landing gear extension is 275 KIAS/MMO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE STOPS OR DECREASES?",
+          "destino": 29,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GEN 2 Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "2 OPEN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE STOPS OR DECREASES?",
+          "destino": 37,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Relevant Inoperative Items:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [],
+          "linhas": [
+            [
+              "Autopilot",
+              "Pressurization Auto"
+            ],
+            [
+              "GIA 2",
+              "Yaw Damper"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Refer to DC BUS 2 OFF Procedure (EAP4-14) for additional guidance.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GEN 2 Switch",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GEN 1 Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "1 OPEN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE STOPS OR DECREASES?",
+          "destino": 46,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Relevant Inoperative Items:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Flap System",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Refer to DC BUS 1 OFF Procedure (EAP4-12) for additional guidance.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GEN 1 Switch",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SMOKE STOPS OR DECREASES?",
+          "destino": 54,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Relevant Inoperative Items:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [],
+          "linhas": [
+            [
+              "Autopilot",
+              "GIA 1"
+            ],
+            [
+              "Fuel Shutoff Valves",
+              ""
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Refer to EMER BUS OFF Procedure (EAP4-16) for additional guidance.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "ON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Non-Essential Equipment",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passenger Oxygen Supply",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Supply the passenger oxygen masks as appropriate if fire source is away from the oxygen system.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-smoke-evacuation",
+      "nome": "SMOKE EVACUATION",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, EMER",
+          "detalhe": "EMER then 100% after 2 minutes.",
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "EMER"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Dilution Valve",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Smoke Goggles (if available)",
+          "resposta": "DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Knob",
+          "resposta": "CREW ONLY",
+          "acoes": [
+            {
+              "controle": "supply-control",
+              "posicao": "CREW ONLY"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If speed brake is not deployed, the maximum airspeed after landing gear extension is 275 KIAS/MMO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen SUPPLY CONTROL Knob",
+          "resposta": "AS REQUIRED",
+          "detalhe": "If there is no evidence of fire in the cabin, set the oxygen SUPPLY CONTROL Knob to PAX AUTO.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "S1-8"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

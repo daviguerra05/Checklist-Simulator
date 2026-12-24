@@ -67,11 +67,11 @@ Só "item" recebe marcação.
 | 6. Procedimentos do SOP | Decolagem, aproximação visual, pouso e arremetida | Aproximação visual completa, com as chamadas |
 | 7. Emergências do SOP | Itens de memória (Φ) de cinco procedimentos da seção 5 | Os cinco executados na cabine sem consulta |
 | 8. Prova e tablet | Situações sorteadas e toque | Um piloto usa no tablet sem explicação |
-| 9. Em espera | Gelo, Smoke e Non-Annunciated | Depende do QRH do G1000 |
-| 10. Em espera | Annunciated e busca por CAS | Depende do QRH do G1000 |
+| 9. Gelo, Smoke e Non-Annunciated | Blocos do QRH-2658 rev. 12 no MFD, com EMERGCY e RETURN | Toda linha aparece girando o FMS |
+| 10. Annunciated e busca por CAS | 14 sistemas do QRH e as 162 mensagens do índice | Cada mensagem abre o próprio procedimento |
 
-**Situação em 24/12/2026:** fases 0 a 8 construídas. Falta a conferência do conteúdo pelo usuário e pelo piloto, nos
-arquivos `docs/CONFERENCIA-*.md`. Fases 9 e 10 seguem em espera do QRH do G1000.
+**Situação em 24/12/2026:** todas as fases construídas. Falta a conferência do conteúdo pelo usuário e pelo piloto, nos
+arquivos `docs/CONFERENCIA-*.md`.
 
 Primeira versão completa: fim da fase 5. As fases 0 a 8 usam só o material da pasta.
 

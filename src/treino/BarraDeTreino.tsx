@@ -1,17 +1,12 @@
 import type { MouseEvent } from 'react'
-import type { Treinavel } from '../dados'
+import { GRUPOS_DE_TREINO, type Treinavel } from '../dados'
 import type { Prova } from './prova'
 import type { Treino } from './sessao'
+import { BuscaCas } from './BuscaCas'
 import './treino.css'
 import type { Reproducao } from './useReproducao'
 
 export type Modo = 'demonstracao' | 'leitura' | 'scan' | 'motivo'
-
-const GRUPOS: Record<Treinavel['tipo'], string> = {
-  etapa: 'Etapas normais',
-  procedimento: 'Procedimentos',
-  emergencia: 'Emergências, só itens de memória',
-}
 
 const MODOS: Record<Modo, { nome: string; como: string; semMfd?: string }> = {
   demonstracao: { nome: 'Demonstração', como: 'A cabine executa a etapa, e você só observa.' },
@@ -41,6 +36,7 @@ type Props = {
   aoComecarProva: () => void
   aoTerminar: () => void
   aoDesistir: () => void
+  aoAbrirCas: (checklist: string) => void
 }
 
 /** Solta o foco depois do clique: Enter tem de voltar a ser a tecla ENT do MFD. */
@@ -67,10 +63,10 @@ export function BarraDeTreino(props: Props) {
             props.aoEscolherEtapa(Number(e.currentTarget.value))
           }}
         >
-          {(Object.keys(GRUPOS) as Treinavel['tipo'][]).map((grupo) => (
-            <optgroup key={grupo} label={GRUPOS[grupo]}>
+          {GRUPOS_DE_TREINO.map((grupo) => (
+            <optgroup key={grupo} label={grupo}>
               {treinaveis.map((t, i) =>
-                t.tipo === grupo ? (
+                t.grupo === grupo ? (
                   <option key={t.id} value={i}>
                     {t.nome}
                   </option>
@@ -118,7 +114,10 @@ export function BarraDeTreino(props: Props) {
             </button>
           </>
         ) : (
-          <p>{semMfd ? (MODOS[modo].semMfd ?? MODOS[modo].como) : MODOS[modo].como}</p>
+          <>
+            <p>{semMfd ? (MODOS[modo].semMfd ?? MODOS[modo].como) : MODOS[modo].como}</p>
+            {!treino && <BuscaCas aoAbrir={props.aoAbrirCas} />}
+          </>
         )}
       </div>
     </section>

@@ -39,4 +39,5 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 | No MFD, SYSTEM leva a STATUS e FUEL, e BACK volta? | Sim, como no guia Garmin | |
 | O título dessas páginas é SYSTEM - STATUS e SYSTEM - FUEL? | Sim, deduzido do pôster | |
 | O TO/GA fica nas manetes? Na tela é um botão ao lado delas | Botão entre as manetes e o FLAP | |
+| No MFD, EMERGCY abre os blocos do QRH como grupos (Smoke, Electrical...)? | Sim, deduzido | |
 | Falta algum controle que você usa nos checklists? | | |

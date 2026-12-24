@@ -23,10 +23,12 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
    Conferir a aplicabilidade página a página: no AFM, pela lista de páginas efetivas, que marca as do G3000.
    No SOP-4590 rev. 7, usar os blocos do Phenom 100 e "AIRPLANES WITH G1000 AVIONICS ONLY".
    Descartar linhas "PHENOM 300 ONLY" e "G3000 AVIONICS ONLY".
-   Operação em gelo e turbulência estão no SOP só como texto explicativo: não transformar em checklist. Esperar o QRH do G1000.
-4. O POH da pasta é só do 100EV/EX, e o QRH só cita o G3000: não usar nenhum dos dois como texto do G1000.
-   O QRH do G1000 não está disponível: Smoke, Non-Annunciated, Annunciated e gelo ficam em espera. Não improvisar.
-   Emergências: só os itens de memória (Φ) da seção 5 do SOP, sem criar página de checklist no MFD para elas.
+   Gelo e turbulência vêm do QRH-2658 rev. 12, não do texto explicativo do SOP.
+4. O POH da pasta é só do 100EV/EX, e o QRH rev. 29 só cita o G3000: não usar nenhum dos dois como texto do G1000.
+   O QRH do G1000 é o QRH-2658 rev. 12 (18/11/2014), enviado pelo usuário. Dele vêm gelo, Smoke, Non-Annunciated e
+   Annunciated, em `conteudo/qrh/`, e o índice CAS, em `conteudo/cas/`. No MFD, cada bloco do QRH é um grupo de EMERGCY.
+   As setas de Yes/No são desenho: conferir o destino na imagem da página, nunca deduzir do texto.
+   Itens de memória: os Φ do SOP nas cinco emergências da fase 7; nas demais, os da caixa do QRH.
    Procedimentos por fase de voo: só os do SOP listados em `docs/PLANO.md`, linhas do Phenom 100, com as chamadas literais.
    Mensagem CAS só aparece se o SOP a descrever naquele ponto.
 5. Motivo do item precisa citar o trecho de manual que o sustenta. Sem trecho, `"motivo": null`.

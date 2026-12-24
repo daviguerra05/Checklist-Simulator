@@ -1,0 +1,396 @@
+{
+  "id": "eap10",
+  "nome": "Hydraulic",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-hyd-hi-temp",
+      "nome": "HYD HI TEMP",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The HYD HI TEMP message will be displayed as long as the oil temperature does not decrease.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "2 OPEN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 2 Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 2 Switch",
+          "resposta": "ON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "CHECK IN AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-hyd-lo-pres",
+      "nome": "HYD LO PRES",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "nota",
+          "texto": "NOTE: - LG LEVER DISAG message may be presented.\n- Spoiler system is inoperative and remains closed (if installed).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "ON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 10 seconds",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "HYD LO PRES MESSAGE PERSISTS?",
+          "destino": 21,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "IS LANDING GEAR OUT OF UPLOCK POSITION?",
+          "destino": 7,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 180 KIAS",
+          "detalhe": "Consider to LAND AS SOON AS PRACTICAL.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "For LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ABNORMAL LANDING GEAR EXTENSION Procedure (NAP1-10)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "VREF FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "ON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: • MULTIPLY THE FLAP FULL UNFACTORED LANDING DISTANCE BY 1.5.\n• BE PREPARED TO USE EMERGENCY BRAKES IN CASE OF BRK FAIL MESSAGE APPEARS ON THE GROUND DURING THE MAIN BRAKES APPLIANCE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "During landing run:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BRK FAIL MESSAGE DISPLAYED?",
+          "destino": 20,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency/Parking Brake",
+          "resposta": "APPLY",
+          "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required bringing the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: THERE IS NO ANTI-SKID FUNCTION IN THE EMERGENCY BRAKE SYSTEM, SO CAUTION SHOULD BE TAKEN DURING EMERGENCY BRAKE ACTUATION IN ORDER TO AVOID TIRE SKID AND CONSEQUENTLY TIRES BLOWOUT.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The emergency/parking brake accumulator allows 6 actuations.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Main Brakes",
+          "resposta": "APPLY FULLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP10-5"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

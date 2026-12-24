@@ -1,0 +1,722 @@
+{
+  "id": "eap12",
+  "nome": "Landing Gear & Brakes",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-lg-lever-disag",
+      "nome": "LG LEVER DISAG",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: One or more landing gear indications disagree with the landing gear lever.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 180 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Hydraulic Pressure",
+          "resposta": "CHECK",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "HYDRAULIC PRESSURE BELOW 2300 PSI?",
+          "destino": 6,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD LO PRES Procedure (EAP10-4)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "CYCLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "LG LEVER DISAG MESSAGE PERSISTS?",
+          "destino": 24,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "AFTER LDG GEAR EXTENSION?",
+          "destino": 19,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Free-Fall Handle",
+          "resposta": "PULL AND ROTATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If gear does not lock down:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN 140 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Side-slips at higher speeds are suggested, provided the airplane remains within the limiting speeds as defined by the limitations and below the maneuvering speed VO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Slip the airplane to attempt to lock the main gear.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "LG INDICATIONS DOWN?",
+          "destino": 17,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PARTIAL OR GEAR UP LANDING Procedure (NAP1-25)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 180 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Consider to LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Refer to the LDG DOWN SPECIFIC RANGE Table – Performance Section (PD40-4).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-anti-skid-fail",
+      "nome": "ANTI-SKID FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Apply moderate brake application according to the runway condition. Continuous brake application may be applied below 10 KIAS.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "VREF FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: MULTIPLY THE FLAP FULL UNFACTORED LANDING DISTANCE BY 1.5.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-brk-fail",
+      "nome": "BRK FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "VREF FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Immediately after MLG touch down:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "NLG",
+          "resposta": "TOUCH DOWN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Control Wheel",
+          "resposta": "FORWARD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Directional Control",
+          "resposta": "MAINTAIN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "During landing run:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency/Parking Brake",
+          "resposta": "APPLY",
+          "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required to bring the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: • MULTIPLY THE FLAP FULL UNFACTORED LANDING DISTANCE BY 1.5.\n• THERE IS NO ANTI-SKID FUNCTION IN THE EMERGENCY BRAKE SYSTEM, SO CAUTION SHALL BE TAKEN DURING EMERGENCY BRAKE ACTUATION IN ORDER TO AVOID TIRE SKID AND CONSEQUENTLY TIRES BLOWOUT.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The emergency/parking brake accumulator allows 6 actuations.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-emer-brk-lo-pres",
+      "nome": "EMER BRK LO PRES",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Emergency/Parking Brake is inoperative.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "When parking the airplane, use the wheel chocks.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-lg-wow-sys-fail",
+      "nome": "LG WOW SYS FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If associated with engine failure and obstacle clearance, simultaneously proceed:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DN LCK REL Button",
+          "resposta": "PRESS",
+          "acoes": [
+            {
+              "controle": "dn-lck-rel",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "The Weight on Wheel system failure may affect the functionality of the systems as listed below. In this case, their associated failure procedures must be accomplished, at crew discretion.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Relevant affected systems:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [],
+          "linhas": [
+            [
+              "Environmental Control System",
+              "Stall Warning and Protection System"
+            ],
+            [
+              "Pressurization System",
+              ""
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-park-brk-not-rel",
+      "nome": "PARK BRK NOT REL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency/Parking Brake",
+          "resposta": "RELEASE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP12-6"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

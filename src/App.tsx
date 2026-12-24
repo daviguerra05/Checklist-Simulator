@@ -166,6 +166,7 @@ export function App() {
             aoComecarProva={comecarProva}
             aoTerminar={terminar}
             aoDesistir={parar}
+            aoAbrirCas={(checklist) => comandar({ tipo: 'abrir', checklist })}
           />
           {progresso && treino && (
             <Faixa
@@ -238,8 +239,8 @@ function Ajuda() {
   return (
     <>
       <p className="ajuda para-mouse">
-        Cabine: clique no painel para ampliar, fora dele ou Esc para voltar · Botão esquerdo do
-        mouse gira para a esquerda, direito para a direita · Clique no nome confere sem mover
+        Cabine: clique amplia o painel, Esc volta · Botão esquerdo gira para a esquerda, direito
+        para a direita · Clique no nome confere
         <br />
         MFD: roda do mouse gira o FMS pequeno, Shift + roda o grande · Enter: ENT · Backspace: CLR
       </p>

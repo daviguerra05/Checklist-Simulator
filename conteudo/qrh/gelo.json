@@ -1,0 +1,2947 @@
+{
+  "id": "gelo",
+  "nome": "Normal - Operation in Icing Conditions",
+  "emergencia": false,
+  "checklists": [
+    {
+      "id": "gelo-cockpit-safety-inspection",
+      "nome": "COCKPIT SAFETY INSPECTION",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Courtesy Light",
+          "resposta": "CKD",
+          "acoes": [
+            {
+              "controle": "courtesy-light",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Only required for flights with landings after sunset.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency Door Locking Pin",
+          "resposta": "REMOVE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency Door",
+          "resposta": "SECURED AND LOCKED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Water Barrier",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Documents, Manuals and Charts",
+          "resposta": "CKD ON BOARD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Maintenance Status",
+          "resposta": "CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency Equipment",
+          "resposta": "CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PUSH TO RESTORE",
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PUSHED"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen SUPPLY CONTROL Knob",
+          "resposta": "PAX AUTO",
+          "acoes": [
+            {
+              "controle": "supply-control",
+              "posicao": "PAX AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Mask Regulator",
+          "resposta": "CKD 100%",
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GEN 1 & 2 Switches",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "gen-1",
+              "posicao": "AUTO"
+            },
+            {
+              "controle": "gen-2",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GPU Button",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "gpu",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BUS TIE Knob",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Circuit Breakers",
+          "resposta": "CKD ALL IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL PUMP 1 & 2 Switches",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "fuel-pump-1",
+              "posicao": "AUTO"
+            },
+            {
+              "controle": "fuel-pump-2",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL XFR Button",
+          "resposta": "PUSHED OUT",
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ELT Switch",
+          "resposta": "ARMED",
+          "acoes": [
+            {
+              "controle": "elt",
+              "posicao": "ARMED"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PUSHER CUTOUT Button",
+          "resposta": "PUSHED OUT",
+          "acoes": [
+            {
+              "controle": "pusher-cutout",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "HYD PUMP Knob",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Gust Lock Pin",
+          "resposta": "REMOVE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Rudder Gust Lock",
+          "resposta": "RELEASE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ADS/AOA Knob",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "INSP LIGHT Switch",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "insp-light",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "BOTH",
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "BOTH"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSHED OUT",
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "AIR CONDITIONING Panel",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ckpt-fan",
+              "posicao": null
+            },
+            {
+              "controle": "cabin-fan",
+              "posicao": null
+            },
+            {
+              "controle": "air-mode",
+              "posicao": null
+            },
+            {
+              "controle": "ckpt-temp",
+              "posicao": null
+            },
+            {
+              "controle": "cabin-temp",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SHUTOFF 1 & 2 Buttons",
+          "resposta": "CKD",
+          "acoes": [
+            {
+              "controle": "shutoff-1",
+              "posicao": "PUSHED OUT"
+            },
+            {
+              "controle": "shutoff-2",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BOTTLE Switch",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "bottle",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap Lever",
+          "resposta": "ZERO",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "0"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Parking Brake",
+          "resposta": "SET",
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Seats and Belts",
+          "resposta": "CONDITION",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-1"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-power-up",
+      "nome": "POWER UP",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "GPU Button",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "gpu",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CVDR Panel (if operative)",
+          "resposta": "CKD",
+          "acoes": [
+            {
+              "controle": "voice-data-recorder",
+              "posicao": "TEST HOLD 5 SEC"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder/TCAS II (if applicable)",
+          "resposta": "CKD",
+          "detalhe": "Verify transponder in ALT mode and TCAS II in STBY mode.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Electronic Checklist (if operative)",
+          "resposta": "CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-before-start",
+      "nome": "BEFORE START",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Mask Flow and Microphone",
+          "resposta": "CKD",
+          "acoes": [
+            {
+              "controle": "mask-mic",
+              "posicao": "ON"
+            },
+            {
+              "controle": "mask-test",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "mask-mic",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "BELTS/ON",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "BELTS/ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "External Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Quantity and Balance",
+          "resposta": "CKD",
+          "acoes": [],
+          "consulta": "FUEL",
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Pressure for Dispatch",
+          "resposta": "CKD",
+          "acoes": [],
+          "consulta": "STATUS",
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "TEST Panel",
+          "resposta": "TEST",
+          "acoes": [
+            {
+              "controle": "test",
+              "posicao": "FIRE"
+            },
+            {
+              "controle": "test-start",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "test",
+              "posicao": "ANN"
+            },
+            {
+              "controle": "test-start",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "test",
+              "posicao": "STALL PROT"
+            },
+            {
+              "controle": "test-start",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "test",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG IGNITION Switches",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "ignition-1",
+              "posicao": "AUTO"
+            },
+            {
+              "controle": "ignition-2",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Parking Brake",
+          "resposta": "SET",
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Doors",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "consulta": "STATUS",
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ADS/AOA Knob",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: It is recommended to turn on the ADS/AOA Knob immediately before engine start.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-2"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-after-start",
+      "nome": "AFTER START",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "GPU (if applicable)",
+          "resposta": "DISCONNECT",
+          "acoes": [
+            {
+              "controle": "gpu",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ELEC EMER Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "elec-emer",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Batteries 1 & 2 Voltage",
+          "resposta": "CKD",
+          "acoes": [],
+          "consulta": "ELEC",
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: EACH BATTERY VOLTAGE MUST BE AT LEAST 23.8 VOLTS.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The parking brake must be applied and the main brake must be released for battery voltage check.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ELEC EMER Button",
+          "resposta": "PUSH OUT",
+          "acoes": [
+            {
+              "controle": "elec-emer",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "External Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "AFCS Control Unit",
+          "resposta": "SET",
+          "acoes": [
+            {
+              "controle": "afcs-hdg-sel",
+              "posicao": null
+            },
+            {
+              "controle": "afcs-alt-sel",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altimeters (pilots and IESI)",
+          "resposta": "SET & X-CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "SET",
+          "detalhe": "Set CODE and verify GND mode.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder/TCAS II (if applicable)",
+          "resposta": "SET",
+          "detalhe": "Set CODE and verify transponder in ALT mode and TCAS II in STBY mode.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Takeoff Speeds",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Engine Takeoff Data",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LFE",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flight Controls",
+          "resposta": "CKD FREE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Trims",
+          "resposta": "CKD & SET",
+          "acoes": [
+            {
+              "controle": "roll-trim",
+              "posicao": null
+            },
+            {
+              "controle": "yaw-trim",
+              "posicao": null
+            },
+            {
+              "controle": "pitch-mode",
+              "posicao": null
+            },
+            {
+              "controle": "pitch-bkp",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: It is recommended that the selected pitch trim position (digital readout) is equal to the CG %MAC.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "SET T/O",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Ice Protection",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": null
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": null
+            },
+            {
+              "controle": "wingstab",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-before-takeoff",
+      "nome": "BEFORE TAKEOFF",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "With engines running check the ice protection system as follows:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "ON",
+          "detalhe": "The CAS messages WSHLD 1 (2) HTR FAIL must not be displayed.",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "ON",
+          "detalhe": "The CAS messages A-I E1 (2) ON must be displayed (after 10 seconds).",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "OFF",
+          "detalhe": "The CAS messages must disappear.",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "ON, THEN OFF",
+          "detalhe": "The CAS message D-I WINGSTB FAIL must be displayed (after 6 seconds). After 1 minute maximum, the CAS message must disappear.",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "ON"
+            },
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "N2",
+          "resposta": "SET",
+          "detalhe": "Depending on the conditions, it will be required N2 as high as 87%.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "ON",
+          "detalhe": "The CAS message D-I WINGSTB ON must be displayed.",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "After completing a successful test:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Ice Protection System",
+          "resposta": "SET",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": null
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": null
+            },
+            {
+              "controle": "wingstab",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The windshield is the best indication for early ice formation detection. If no ice is building up in the windshield and if not required for defog, leave the windshield heater off, turning it on when required.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Takeoff Configuration",
+          "resposta": "CKD",
+          "acoes": [
+            {
+              "controle": "to-config",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CAS Messages",
+          "resposta": "CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "divisoria",
+          "texto": "SHORTLY BEFORE TAKEOFF",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "N2",
+          "resposta": "MIN 87%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ADS/AOA Knob",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ADVISE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-after-takeoff-climb",
+      "nome": "AFTER TAKEOFF/CLIMB",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "CKD UP",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "ZERO",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "0"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "CON/CLB",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "CON/CLB"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "CON/CLB"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altimeters (pilots and IESI)",
+          "resposta": "SET & X-CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Yaw Damper",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "afcs-yd",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flight Director",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "divisoria",
+          "texto": "ABOVE 10000 FT",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "External Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Weather Radar (if installed)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-icing-conditions-in-flight",
+      "nome": "ICING CONDITIONS IN FLIGHT",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If TAT is below 10°C with visible moisture:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "ON",
+          "detalhe": "The CAS messages A-I E1 (2) ON must be displayed (after a delay of approximately 10 seconds).",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At the first sign of ice accretion in the airplane or if TAT is below 5°C with visible moisture:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "ON",
+          "detalhe": "The CAS messages A-I E1 (2) ON, D-I WINGSTB ON and SWPS ICE SPEED must be displayed after few seconds.",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If any of the above messages is not presented consider the associated system failed. Refer to the applicable Abnormal Procedure.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-descent",
+      "nome": "DESCENT",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Pressurization",
+          "resposta": "CHECK LFE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Landing Speeds",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "divisoria",
+          "texto": "BELOW 10000 FT",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-approach",
+      "nome": "APPROACH",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN VREF + 5 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "External Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ADVISE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL XFR Button",
+          "resposta": "PUSHED OUT",
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altimeters (pilots and IESI)",
+          "resposta": "SET & X-CKD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-holding-configuration",
+      "nome": "HOLDING CONFIGURATION",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "ZERO",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "0"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN 160 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "warning",
+          "texto": "WARNING: THE ICE PROTECTION SYSTEM MUST BE KEPT ON UNTIL CREW IS CERTAIN ALL ICE HAS BEEN REMOVED.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-before-landing",
+      "nome": "BEFORE LANDING",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Yaw Damper",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "afcs-yd",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN AND CKD",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "SET",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "VREF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-after-landing",
+      "nome": "AFTER LANDING",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "ZERO",
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "0"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Lights",
+          "resposta": "AS REQUIRED",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": null
+            },
+            {
+              "controle": "nav",
+              "posicao": null
+            },
+            {
+              "controle": "strobe",
+              "posicao": null
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-shutdown",
+      "nome": "SHUTDOWN",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency/Parking Brake",
+          "resposta": "APPLY",
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WSHLD 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ADS/AOA Knob",
+          "resposta": "AUTO",
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "AUTO"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "detalhe": "Check MFD status page for engine message.",
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
+          "consulta": "STATUS",
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "OFF/ON",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "OFF/ON"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-leaving-the-airplane",
+      "nome": "LEAVING THE AIRPLANE",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PULL TO CUTOUT",
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PULLED"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Gust Lock Pin",
+          "resposta": "INSTALL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Rudder Gust Lock",
+          "resposta": "LOCK",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Lights",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "ldg-taxi",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "nav",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "strobe",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "gelo-turbulent-air-penetration",
+      "nome": "TURBULENT AIR PENETRATION",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Set the airspeed as follows:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "- At or below 28000 ft",
+          "resposta": "230 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "- Above 28000 ft",
+          "resposta": "230 KIAS/0.59 M",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Set thrust for penetration and avoid large thrust variations. Set trim for target speed and do not change it.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Use attitude indicator as the primary instrument. Allow altitude and airspeed to vary and maintain attitude. Avoid abrupt and large control inputs.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Do not extend flap except for approach and landing.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NP2-7"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

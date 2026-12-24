@@ -1,0 +1,749 @@
+{
+  "id": "eap5",
+  "nome": "Engine",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-e1-2-oil-lo-pres",
+      "nome": "E1 (2) OIL LO PRES",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: Oil pressure indication in red.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "OIL PRESSURE INDICATION ABNORMAL?",
+          "destino": 4,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE SHUTDOWN Procedure (NAP1-17)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-ctrl-fault",
+      "nome": "E1 (2) CTRL FAULT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: AVOID QUICK THRUST LEVER MOVEMENT AND HIGH THRUST OPERATION.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ABLE TO CONTROL ENGINE THRUST?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Associated Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ENGINE THRUST STABLE AT IDLE?",
+          "destino": 6,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE SHUTDOWN Procedure (NAP1-17)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-fail",
+      "nome": "E1 (2) FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: FAIL icon on N1 indication.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Associated Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ENGINE SUCCESSFUL AUTO RELIGHT?",
+          "destino": 6,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If flight conditions permit, operate the engine at idle for 2 minutes prior to apply engine thrust.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If not accomplishing takeoff procedure:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Remaining Engine",
+          "resposta": "CON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "TA ONLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "FUEL LEAKAGE SUSPECTED?",
+          "destino": 13,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL LEAKAGE Procedure (NAP1-9)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "RESTART CONSIDERED?",
+          "destino": 16,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE IN-FLIGHT START Procedure (NAP1-14)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Balance",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-fuel-imp-byp",
+      "nome": "E1 (2) FUEL IMP BYP",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Report to the maintenance personnel.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: IF BOTH E1 FUEL IMP BYP AND E2 FUEL IMP BYP MESSAGES ARE DISPLAYED, LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-tla-fail",
+      "nome": "E1 (2) TLA FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CONDITION: Associated engine thrust control is lost.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The engine thrust will be set to idle automatically.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Balance",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-tt0-htr-fail",
+      "nome": "E1 (2) TT0 HTR FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-tt0-probe-ice",
+      "nome": "E1 (2) TT0 PROBE ICE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ICING CONDITIONS?",
+          "destino": 2,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: BEFORE ENTER IN ICING CONDITIONS AT A LATER POINT, TURN ON ENG 1 & 2 SWITCHES AND MAKE SURE THE E1 (2) TT0 PROBE ICE MESSAGE IS NOT DISPLAYED.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-eng-no-to-data",
+      "nome": "ENG NO TO DATA",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Engine Takeoff Data",
+          "resposta": "ENTER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-chip-detected",
+      "nome": "E1 (2) CHIP DETECTED",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Report to the maintenance personnel.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-eng-exceedance",
+      "nome": "ENG EXCEEDANCE",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "On ground: Do not takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "In flight: Report to the maintenance personnel after landing.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-eng-no-dispatch",
+      "nome": "ENG NO DISPATCH",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "On ground: Do not takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "In flight: Report to the maintenance personnel after landing.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP5-6"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

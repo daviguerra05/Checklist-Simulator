@@ -1,0 +1,4749 @@
+{
+  "id": "non-annunciated",
+  "nome": "Non-Annunciated",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "qrh-baggage-compartment-fire",
+      "nome": "BAGGAGE COMPARTMENT FIRE",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-ditching",
+      "nome": "DITCHING",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "During DESCENT:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "PREPARE/LIFE VESTS, IF AVAILABLE, DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Water Barrier",
+          "resposta": "INSTALL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Ditching configuration:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "MAXIMUM AVAILABLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PULL TO CUTOUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If it is not possible to achieve the selected flap position, maintain airspeed according to the following:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "FLAP POSITION",
+            "NO ICING",
+            "IN ICING/WITH ICE"
+          ],
+          "linhas": [
+            [
+              "0",
+              "VREF FULL + 25 KIAS",
+              "VREF FULL + 40 KIAS"
+            ],
+            [
+              "1",
+              "VREF FULL + 15 KIAS",
+              "VREF FULL + 35 KIAS"
+            ],
+            [
+              "2 and 3",
+              "VREF FULL + 5 KIAS",
+              "VREF FULL + 30 KIAS"
+            ],
+            [
+              "FULL",
+              "VREF FULL",
+              "VREF FULL + 25 KIAS"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-1"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: - If flap stops between two positions, use the minimum airspeed associated with the next retracted position and the VFE associated with the next extended position.\n- Disregard green circle indication, as it may indicate slower speeds.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Just before water contact:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ANNOUNCE IMPACT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "After ditching:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fire Extinguishing System",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "EMERGENCY EVACUATION Procedure (NAP1-5)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-2"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-dual-engine-failure",
+      "nome": "DUAL ENGINE FAILURE",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: FAIL icon inside both N1 indicators, E1 FAIL and E2 FAIL messages.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BOTH ENGINES SUCCESSFUL AUTO RELIGHT?",
+          "destino": 8,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Engine Parameters",
+          "resposta": "MONITOR",
+          "detalhe": "Monitor the engines’ parameters for the remainder of the flight.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed and Altitude",
+          "resposta": "AS PER REGION 3 OF ENGINE IN-FLIGHT START ENVELOPE (NAP1-14 or NAP1-15)",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "START, THEN RUN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Start the engines one at a time, initiating the in-flight start sequence through the right engine, if possible.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "DUAL ENGINE FAILURE CONDITION PERSISTS?",
+          "destino": 15,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FORCED LANDING (NAP1-7) or DITCHING Procedure (NAP1-1)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The best glide ratios are attained with airspeed between 130 and 140 KIAS and pitch up angle around 6.5 degrees.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Engine Parameters",
+          "resposta": "MONITOR",
+          "detalhe": "Monitor the engines’ parameters for the remainder of the flight.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If applicable:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "TA ONLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-emergency-descent",
+      "nome": "EMERGENCY DESCENT",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: - Check for obstacle clearance in lower altitudes before descending.\n- If speed brake is not deployed, the maximum airspeed after landing gear extension is 275 KIAS/MMO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane Configuration",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-emergency-evacuation",
+      "nome": "EMERGENCY EVACUATION",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency/Parking Brake",
+          "resposta": "ON",
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SHUTOFF 1 & 2 Buttons",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "shutoff-1",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "shutoff-2",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "MAN",
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency Evacuation",
+          "resposta": "PERFORM",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-abnormal-start",
+      "nome": "ENGINE ABNORMAL START",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "Affected engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ENGINE DRY MOTORING CONSIDERED?",
+          "destino": 9,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Affected engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG IGNITION Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "START, THEN RUN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 30 seconds",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG IGNITION Switch",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-fire-severe-damage-or-separation",
+      "nome": "ENGINE FIRE, SEVERE DAMAGE OR SEPARATION",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: FIRE icon on the associated ITT indicator may be displayed.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Light: Associated SHUTOFF Button may be illuminated.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Aural Warning: FIRE, FIRE",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Affected engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SHUTOFF Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "shutoff-#",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Wait 30 seconds and if fire persists:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BOTTLE Switch",
+          "resposta": "DISCH",
+          "acoes": [
+            {
+              "controle": "bottle",
+              "posicao": "DISCH"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "UNAFFECTED SIDE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever (operative engine)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "AIRPLANE HIGH VIBRATION?",
+          "destino": 15,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "REDUCE",
+          "detalhe": "Reduce the airspeed but maintain above 130 KIAS.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "TA ONLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Balance",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-forced-landing",
+      "nome": "FORCED LANDING",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "This procedure is recommended for landings with all engines inoperative or for landings in unprepared surfaces. Landing on unprepared surfaces is not recommended. However, if specific circumstances render such landing inevitable, accomplish the procedures below:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ELT",
+          "resposta": "ON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Landing Data",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "MAXIMUM AVAILABLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If it is not possible to achieve the selected flap position, maintain airspeed according to the following:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "FLAP POSITION",
+            "NO ICING",
+            "IN ICING/WITH ICE"
+          ],
+          "linhas": [
+            [
+              "0",
+              "VREF FULL + 25 KIAS",
+              "VREF FULL + 40 KIAS"
+            ],
+            [
+              "1",
+              "VREF FULL + 15 KIAS",
+              "VREF FULL + 35 KIAS"
+            ],
+            [
+              "2 and 3",
+              "VREF FULL + 5 KIAS",
+              "VREF FULL + 30 KIAS"
+            ],
+            [
+              "FULL",
+              "VREF FULL",
+              "VREF FULL + 25 KIAS"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: - If flap stops between two positions, use the minimum airspeed associated with the next retracted position and the VFE associated with the next extended position.\n- Disregard green circle indication, as it may indicate slower speeds.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PULL TO CUTOUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Just before touchdown:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ANNOUNCE IMPACT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "After LANDING, if conditions permit:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SHUTOFF 1 & 2 Buttons",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Emergency Evacuation",
+          "resposta": "PERFORM",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BATT 1 & 2 Switches",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-8"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-fuel-leakage",
+      "nome": "FUEL LEAKAGE",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL XFR Button",
+          "resposta": "PUSH OUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "SAME N1 SET ON BOTH ENGINES",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If N1 and fuel flow indications from both engines match:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "ADJUST",
+          "detalhe": "Use asymmetric thrust to improve or maintain fuel balance.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If the fuel leakage continues and is severe:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Affected Engine Shutdown",
+          "resposta": "CONSIDER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If N1 from both engines match, but fuel flow indications are discrepant:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Affected Engine",
+          "resposta": "SHUTDOWN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If engine shutdown is performed:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Affected SHUTOFF Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-9"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-abnormal-landing-gear-extension",
+      "nome": "ABNORMAL LANDING GEAR EXTENSION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Free-Fall Handle",
+          "resposta": "PULL AND ROTATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If gear does not lock down:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN 140 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Side-slips at higher speeds are suggested, provided the airplane remains within the limiting speeds as defined by the limitations and below the maneuvering speed VO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Slip the airplane to attempt to lock the main gear.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "LG INDICATIONS DOWN?",
+          "destino": 8,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PARTIAL OR GEAR UP LANDING Procedure (NAP1-25)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-10"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-blank-display-unit-with-automatic-reversion",
+      "nome": "BLANK DISPLAY UNIT WITH AUTOMATIC REVERSION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "CYCLE (OUT THEN IN)",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SYSTEM RETURNS TO NORMAL?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane",
+          "resposta": "FLY MANUALLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "The informative list below presents the relevant inoperative equipment in case of PFD 1 or MFD failure.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "PFD 1 FAILURE",
+            "MFD FAILURE"
+          ],
+          "linhas": [
+            [
+              "Autopilot",
+              "Autopilot"
+            ],
+            [
+              "COM 1 Tuning",
+              "COM 2 Tuning"
+            ],
+            [
+              "DME 1",
+              "DME 2"
+            ],
+            [
+              "ECL (if installed)",
+              "ECL (if installed)"
+            ],
+            [
+              "Flight Director 1",
+              "Flight Director 2"
+            ],
+            [
+              "GIA 1",
+              "GIA 2"
+            ],
+            [
+              "NAV 1/GPS 1 Indications",
+              "LFE"
+            ],
+            [
+              "Pitch Trim Normal",
+              "NAV 2/GPS 2 Indications"
+            ],
+            [
+              "TCAS (if installed)",
+              "Pitch Trim Normal"
+            ],
+            [
+              "Transponder 1 Selection",
+              "TCAS (if installed)"
+            ],
+            [
+              "WX Radar",
+              "Transponder 2 Selection"
+            ],
+            [
+              "Yaw Damper",
+              "WX Radar"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Yaw damper may be recovered by pressing the CPL Button on AFCS Control Unit.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-11"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-blank-display-unit-without-automatic-reversion",
+      "nome": "BLANK DISPLAY UNIT WITHOUT AUTOMATIC REVERSION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "PRESS",
+          "detalhe": "Select the reversionary mode, as required.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If reversion does not occur, use the IESI as required.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane",
+          "resposta": "FLY MANUALLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "The informative list below presents the relevant inoperative equipment in case of PFD 1 or MFD failure.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "PFD 1 FAILURE",
+            "MFD FAILURE"
+          ],
+          "linhas": [
+            [
+              "Autopilot",
+              "Autopilot"
+            ],
+            [
+              "COM 1 Tuning",
+              "COM 2 Tuning"
+            ],
+            [
+              "DME 1",
+              "DME 2"
+            ],
+            [
+              "ECL (if installed)",
+              "ECL (if installed)"
+            ],
+            [
+              "Flight Director 1",
+              "Flight Director 2"
+            ],
+            [
+              "GIA 1",
+              "GIA 2"
+            ],
+            [
+              "NAV 1/GPS 1 Indications",
+              "LFE"
+            ],
+            [
+              "Pitch Trim Normal",
+              "NAV 2/GPS 2 Indications"
+            ],
+            [
+              "TCAS (if installed)",
+              "Pitch Trim Normal"
+            ],
+            [
+              "Transponder 1 Selection",
+              "TCAS (if installed)"
+            ],
+            [
+              "WX Radar",
+              "Transponder 2 Selection"
+            ],
+            [
+              "Yaw Damper",
+              "WX Radar"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Yaw damper may be recovered by pressing the CPL Button on AFCS Control Unit.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-12"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-abnormal-vibration",
+      "nome": "ENGINE ABNORMAL VIBRATION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Reduce the thrust levers one at a time to attempt identifying the affected engine.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If the affected engine abnormal vibration persists:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE SHUTDOWN Procedure (NAP1-17)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: CONTINUOUS HIGH VIBRATION MAY DAMAGE THE ENGINE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-13"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-in-flight-start",
+      "nome": "ENGINE IN-FLIGHT START",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "ENGINE IN-FLIGHT START ENVELOPE Procedure",
+          "resposta": "CHECK",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-14"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "remissao",
+          "texto": "QRH-2658 rev. 12, NAP1-14 e NAP1-15: o envelope de partida em voo é um gráfico. Consulte o QRH.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-14"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Inoperative engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENG IGNITION Switch",
+          "resposta": "AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "START, THEN RUN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "NORMAL ENGINE START?",
+          "destino": 10,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever (operative engine)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel",
+          "resposta": "BALANCE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: THE ENGINE MAY BE ACCELERATED ONCE A STABLE IDLE HAS BEEN ACHIEVED, BUT, IF THE ENGINE HAS BEEN OPERATED ABOVE IDLE DURING THE PRIOR 30 MINUTES, REMAIN AT IDLE FOR AT LEAST 2 MINUTES AFTER ROUTINE ENGINE STARTS, TO REDUCE THE POTENTIAL OF TURBINE BLADE RUB.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-itt-overtemperature",
+      "nome": "ENGINE ITT OVERTEMPERATURE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CONDITION: ITT dial and digits become red.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Associated Thrust Lever",
+          "resposta": "REDUCE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If the affected engine is still out of limits:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE SHUTDOWN Procedure (NAP1-17)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-16"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-engine-shutdown",
+      "nome": "ENGINE SHUTDOWN",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Affected engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever (operative engine)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN 130 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Balance",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "TA ONLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-fuel-temperature-indication-failure",
+      "nome": "FUEL TEMPERATURE INDICATION FAILURE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "In flight, descend to lower altitudes if external temperature is below -37°C.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-fuel-temperature-out-of-range",
+      "nome": "FUEL TEMPERATURE OUT OF RANGE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "In flight:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If fuel temperature is below -37°C descend to lower altitudes.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If fuel temperature is above 80°C:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-17"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-gear-lever-cannot-be-moved-up",
+      "nome": "GEAR LEVER CANNOT BE MOVED UP",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If associated with engine failure and obstacle clearance, simultaneously proceed:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DN LCK REL Button",
+          "resposta": "PRESS",
+          "acoes": [
+            {
+              "controle": "dn-lck-rel",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If the LG WOW SYS FAIL message is not presented above 400 ft:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DN LCK REL Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-gps-nav-system-failure",
+      "nome": "GPS NAV SYSTEM FAILURE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "LOCATION",
+            "ANNUNCIATION",
+            "ACTION"
+          ],
+          "linhas": [
+            [
+              "PFD (HSI) or MFD reversionary (HSI)",
+              "LOI (Loss Of Integrity) (yellow)",
+              "Crosscheck navigation with other NAV sources."
+            ],
+            [
+              "PFD (HSI) or MFD reversionary (HSI)",
+              "DR (Dead Reckoning) (yellow)",
+              "Navigation data may become increasingly unreliable. Do not use it as the sole means of navigation."
+            ],
+            [
+              "PFD (HSI) or MFD reversionary (HSI)",
+              "VDI (Vertical Deviation Indicator) removed and approach downgraded from LPV to LNAV",
+              "Vertical Guidance provided by WAAS is unavailable. Use LNAV minimums."
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-18"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-impaired-or-cracked-windshield",
+      "nome": "IMPAIRED OR CRACKED WINDSHIELD",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Affected WSHLD Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 220 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "During DESCENT:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "MAN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Cabin Altitude",
+          "resposta": "INCREASE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Maintain cabin altitude at 10000 ft.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At or below 10000 ft:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-19"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-inadvertent-pusher-actuation",
+      "nome": "INADVERTENT PUSHER ACTUATION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "QUICK DISCONNECT Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-20"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PUSHER CUTOUT Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "pusher-cutout",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-20"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-20"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Low Speed Awareness cues (yellow and red band) and Stall aural warning will still be available.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-20"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-20"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-loss-of-ads-b-out",
+      "nome": "LOSS OF ADS-B OUT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "nota",
+          "texto": "NOTE: It is possible to identify if the ADS-B OUT is unavailable depending on the message presented on the PFD screen. The message may be related to the GPS or to the XPDR.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If BOTH ON GPS 1 is displayed:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "XPDR 1",
+          "resposta": "ACTIVATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If BOTH ON GPS 2 is displayed:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "XPDR 2",
+          "resposta": "ACTIVATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If the airplane does not have a second transponder, the ADS-B OUT is not available.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If XPDR FAIL is displayed and the airplane has 2 transponders:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Not Active XPDR",
+          "resposta": "ACTIVATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If XPDR FAIL is displayed and the airplane has 1 transponder:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "ADS-B OUT is not available.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-21"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-loss-of-fuel-quantity-indication",
+      "nome": "LOSS OF FUEL QUANTITY INDICATION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If both fuel tank quantity indications are lost:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "When one wing fuel tank quantity indication is lost, the total fuel quantity indication will also be lost.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL XFR Button",
+          "resposta": "PUSH OUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Roll Trim",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If required roll trim increases:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "FUEL USED INFORMATION AVAILABLE?",
+          "destino": 12,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Monitor fuel used and fuel quantity indication on the operative side.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If fuel leakage suspected:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL LEAKAGE Procedure (NAP1-9)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If fuel leakage suspected:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL LEAKAGE Procedure (NAP1-9)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-22"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-loss-of-pressurization-indication",
+      "nome": "LOSS OF PRESSURIZATION INDICATION",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "During pressurization manual controlling, use the table below as a reference when cabin altitude or cabin delta pressure is not being presented.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-23"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "AIRPLANE ALTITUDE (ft)",
+            "CABIN ALTITUDE (ft)",
+            "DIFFERENTIAL PRESSURE (PSID)"
+          ],
+          "linhas": [
+            [
+              "10000",
+              "600",
+              "3.9"
+            ],
+            [
+              "11000",
+              "700",
+              "4.2"
+            ],
+            [
+              "12000",
+              "800",
+              "4.5"
+            ],
+            [
+              "13000",
+              "1000",
+              "4.8"
+            ],
+            [
+              "14000",
+              "1100",
+              "5.0"
+            ],
+            [
+              "15000",
+              "1300",
+              "5.3"
+            ],
+            [
+              "16000",
+              "1500",
+              "5.6"
+            ],
+            [
+              "17000",
+              "1600",
+              "5.8"
+            ],
+            [
+              "18000",
+              "1800",
+              "6.0"
+            ],
+            [
+              "19000",
+              "2000",
+              "6.2"
+            ],
+            [
+              "20000",
+              "2200",
+              "6.4"
+            ],
+            [
+              "21000",
+              "2500",
+              "6.6"
+            ],
+            [
+              "22000",
+              "2700",
+              "6.7"
+            ],
+            [
+              "23000",
+              "2900",
+              "6.9"
+            ],
+            [
+              "24000",
+              "3100",
+              "7.0"
+            ],
+            [
+              "25000",
+              "3400",
+              "7.2"
+            ],
+            [
+              "26000",
+              "3700",
+              "7.3"
+            ],
+            [
+              "27000",
+              "3900",
+              "7.4"
+            ],
+            [
+              "28000",
+              "4200",
+              "7.5"
+            ],
+            [
+              "29000",
+              "4400",
+              "7.6"
+            ],
+            [
+              "30000",
+              "4700",
+              "7.7"
+            ],
+            [
+              "31000",
+              "5000",
+              "7.7"
+            ],
+            [
+              "32000",
+              "5300",
+              "7.8"
+            ],
+            [
+              "33000",
+              "5600",
+              "7.8"
+            ],
+            [
+              "34000",
+              "5900",
+              "7.9"
+            ],
+            [
+              "35000",
+              "6200",
+              "7.9"
+            ],
+            [
+              "36000",
+              "6500",
+              "7.9"
+            ],
+            [
+              "37000",
+              "6800",
+              "7.9"
+            ],
+            [
+              "38000",
+              "7100",
+              "7.9"
+            ],
+            [
+              "39000",
+              "7400",
+              "8.1"
+            ],
+            [
+              "40000",
+              "7700",
+              "8.2"
+            ],
+            [
+              "41000",
+              "8000",
+              "8.3"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-23"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-23"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-one-engine-inoperative-approach-and-landing",
+      "nome": "ONE ENGINE INOPERATIVE APPROACH AND LANDING",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "DESCENT:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Landing Field Elevation",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Landing Speeds",
+          "resposta": "SET",
+          "detalhe": "Set VREF FULL + 10 KIAS, VAC and VFS.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch (below 10000 ft)",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Approach Aids",
+          "resposta": "SET",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ADVISE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "FUEL XFR Button",
+          "resposta": "PUSHED OUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altimeters",
+          "resposta": "SET/CHECK",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "BEFORE LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Yaw Damper",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "3",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MIN VREF FULL + 10 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: MULTIPLY THE FLAP FULL UNFACTORED LANDING DISTANCE BY 1.25.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If a GO-AROUND is required:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "TO/GA Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "TO/GA",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: DO NOT PRESS TO/GA BUTTON AFTER SELECTING GO-AROUND FLAP.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Rotate the airplane to 7.5° nose up.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "1",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "With positive rate of climb:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "UP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "APPROACH CLIMB SPEED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-24"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-oxygen-leakage",
+      "nome": "OXYGEN LEAKAGE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CONDITION: Leakage may be identified through the pressure indication on MFD.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "No Smoking",
+          "resposta": "COMMUNICATE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 14000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PULL TO CUTOUT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "As smoke mask protection is no more assured, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-partial-or-gear-up-landing",
+      "nome": "PARTIAL OR GEAR UP LANDING",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Burn off fuel to reduce touchdown speed.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Prior to APPROACH:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: The decision to land with all gears up or with any gear extended is left to pilots. The choice of configuration is based on the number of gears available, airplane load distribution, controllability and conditions of the landing field.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flap",
+          "resposta": "FULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Just before touchdown:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Passengers",
+          "resposta": "ANNOUNCE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Reduce the vertical speed as much as possible at the touchdown.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-25"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "After LANDING:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knobs",
+          "resposta": "STOP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fire Extinguishing System",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "EMERGENCY EVACUATION Procedure (NAP1-5)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If a GO-AROUND is required:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "MAINTAIN CONFIGURATION",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-structural-damage",
+      "nome": "STRUCTURAL DAMAGE",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 160 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "FUSELAGE IS DAMAGED?",
+          "destino": 8,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When reaching 10000 ft:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Establish landing configuration early.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-26"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "qrh-unreliable-airspeed",
+      "nome": "UNRELIABLE AIRSPEED",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Autopilot",
+          "resposta": "DISENGAGE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Flight Director",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Pitch Trim",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Attitude/Thrust",
+          "resposta": "ADJUST",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Fly the airplane manually and if in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Maintain airplane control. Refer to Unreliable Airspeed tables (Performance Section).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "As the Altitude and/or Vertical Speed indications may also be unreliable, crew may compare the indications (PFD 1, PFD 2 or IESI) and use the one that seems more dependable.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ground speed indication is available on the PFD for reference.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "NAP1-27"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

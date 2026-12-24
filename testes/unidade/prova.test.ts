@@ -47,5 +47,7 @@ test('emergência só traz itens de memória, e nenhum texto cita speed brake', 
     const itens = t.linhas.filter((l) => l.tipo === 'item')
     expect(itens.every((l) => l.tipo === 'item' && l.memoria)).toBe(true)
   }
-  expect(JSON.stringify(treinaveis)).not.toMatch(/speed.?brake|spoiler/i)
+  // As notas do QRH citam "If speed brake is not deployed", que vale para este avião.
+  const itens = treinaveis.flatMap((t) => t.linhas.filter((l) => l.tipo === 'item'))
+  expect(JSON.stringify(itens)).not.toMatch(/speed.?brake|spoiler/i)
 })

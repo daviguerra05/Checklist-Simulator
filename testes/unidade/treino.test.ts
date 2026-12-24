@@ -129,6 +129,15 @@ describe('scan flow: ordem exata', () => {
     expect(avaliarScan(passos, e, molas).erros).toBe(0)
   })
 
+  test('ligar e desligar a mesma chave, quando a etapa pede os dois, são dois gestos', () => {
+    const doisItens = passosDe([item([['gelo', 'ON']]), item([['gelo', 'OFF']])], molas)
+    const umItem = passosDe([item([['gelo', 'ON'], ['gelo', 'OFF']])], molas)
+    const e = [mover('gelo', 'ON'), mover('gelo', 'OFF')]
+    expect(avaliarScan(doisItens, e, molas).erros).toBe(0)
+    expect(avaliarScan(umItem, e, molas).erros).toBe(0)
+    expect(avaliarScan(doisItens, e.slice(1), molas).erros).toBe(1)
+  })
+
   test('mexer no que a etapa não pede aparece como gesto a mais', () => {
     const e = [mover('outra', 'ON'), ...certo]
     expect(feitas(e)[0]).toBe('a-mais')

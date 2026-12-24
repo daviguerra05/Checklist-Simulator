@@ -1,7 +1,8 @@
 import { expect, type Page, test } from '@playwright/test'
 
 const botao = (page: Page, nome: string) => page.getByRole('button', { name: nome, exact: true })
-const escolher = (page: Page, etapa: string) => page.getByLabel('Etapa').selectOption(etapa)
+const escolher = (page: Page, etapa: string) =>
+  page.getByLabel('Etapa').selectOption({ label: etapa })
 const ampliado = (page: Page) => page.getByTestId('ampliado')
 const controle = (page: Page, id: string) => ampliado(page).locator(`[data-controle="${id}"]`)
 const posicao = (page: Page, id: string) =>

@@ -1,0 +1,351 @@
+{
+  "id": "eap3",
+  "nome": "Automatic Flight",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-ap-fail",
+      "nome": "AP FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Autopilot",
+          "resposta": "DISCONNECT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Fly the airplane manually. If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ap-pitch-mistrim",
+      "nome": "AP PITCH MISTRIM",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Control Wheel",
+          "resposta": "HOLD FIRMLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "QUICK DISCONNECT Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Pitch Trim",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Autopilot",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If normal pitch trim is inoperative:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PITCH BKP MODE Switch",
+          "resposta": "BKP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Autopilot engagement is inhibited after Pitch Backup Mode selection.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ap-roll-mistrim",
+      "nome": "AP ROLL MISTRIM",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Roll Trim",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-auto-ptrim-fail",
+      "nome": "AUTO PTRIM FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Control Wheel",
+          "resposta": "HOLD FIRMLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "QUICK DISCONNECT Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Autopilot engagement is inhibited after its disengagement.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If normal pitch trim is inoperative:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PITCH BKP MODE Switch",
+          "resposta": "BKP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-yd-fail",
+      "nome": "YD FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 25000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-yd-mistrim",
+      "nome": "YD MISTRIM",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Yaw Trim",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP3-4"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json'
 import { esquemaChecklist } from '../../conteudo/esquema'
 import { cabineInicial, dados, montarDados, paineis } from '../../src/dados'
 
-test('as 12 etapas do voo estão no MFD, na ordem', () => {
+test('as 12 etapas do voo e turbulência estão no MFD, na ordem', () => {
   expect(dados.grupos[0]!.checklists.map((c) => c.nome)).toEqual([
     'COCKPIT/CABIN SAFETY INSPECTION',
     'POWER UP',
@@ -18,6 +18,7 @@ test('as 12 etapas do voo estão no MFD, na ordem', () => {
     'AFTER LANDING',
     'SHUTDOWN',
     'LEAVING THE AIRPLANE',
+    'TURBULENT AIR PENETRATION',
   ])
 })
 

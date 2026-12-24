@@ -1,7 +1,8 @@
 import { expect, type Page, test } from '@playwright/test'
 
 const botao = (page: Page, nome: string) => page.getByRole('button', { name: nome, exact: true })
-const escolher = (page: Page, etapa: string) => page.getByLabel('Etapa').selectOption(etapa)
+const escolher = (page: Page, etapa: string) =>
+  page.getByLabel('Etapa').selectOption({ label: etapa })
 const controle = (page: Page, id: string) =>
   page.getByTestId('ampliado').locator(`[data-controle="${id}"]`)
 const faixa = (page: Page) => page.getByTestId('faixa')
@@ -140,11 +141,11 @@ for (const [width, height] of [
       .getByLabel('Etapa')
       .locator('optgroup')
       .evaluateAll((gs) =>
-        gs.slice(1).flatMap((g) => [...g.querySelectorAll('option')].map((o) => o.textContent!)),
+        gs.slice(2).flatMap((g) => [...g.querySelectorAll('option')].map((o) => o.value)),
       )
-    expect(nomes).toHaveLength(9)
+    expect(nomes).toHaveLength(18)
     for (const nome of nomes) {
-      await escolher(page, nome)
+      await page.getByLabel('Etapa').selectOption(nome)
       await botao(page, 'Ler e fazer').click()
       await botao(page, 'Começar').click()
       while (await momento(page).count()) {

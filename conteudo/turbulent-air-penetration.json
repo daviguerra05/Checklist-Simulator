@@ -1,0 +1,93 @@
+{
+  "id": "turbulent-air-penetration",
+  "nome": "TURBULENT AIR PENETRATION",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "SIGNS/OUTLET Switch",
+      "resposta": "PED-BELTS/OFF",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": "PED-BELTS/OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "condicao",
+      "texto": "Set the airspeed as follows:",
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "- At or below 28000 ft",
+      "resposta": "230 KIAS",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "- Above 28000 ft",
+      "resposta": "230 KIAS/0.59 M",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "texto",
+      "texto": "Set thrust for penetration and avoid large thrust variations. Set trim for target speed and do not change it.",
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "texto",
+      "texto": "Use attitude indicator as the primary instrument. Allow altitude and airspeed to vary and maintain attitude. Avoid abrupt and large control inputs.",
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: Do not extend flap except for approach and landing.",
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-6"
+      },
+      "conferido": false
+    }
+  ]
+}

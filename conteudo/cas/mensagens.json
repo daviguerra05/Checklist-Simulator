@@ -1,0 +1,1784 @@
+[
+  {
+    "mensagem": "CAB ALTITUDE HI",
+    "nivel": "warning",
+    "checklist": "cas-cab-altitude-hi",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DOOR EMER OPEN",
+    "nivel": "warning",
+    "checklist": "cas-door-emer-open",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP1-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DOOR PAX OPEN",
+    "nivel": "warning",
+    "checklist": "cas-door-pax-open",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP1-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ELEC EMERGENCY",
+    "nivel": "warning",
+    "checklist": "cas-elec-emergency",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ELEC XFR FAIL",
+    "nivel": "warning",
+    "checklist": "cas-elec-xfr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FIRE",
+    "nivel": "warning",
+    "checklist": "cas-e1-2-fire",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FIRE",
+    "nivel": "warning",
+    "checklist": "cas-e1-2-fire",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 OIL LO PRES",
+    "nivel": "warning",
+    "checklist": "cas-e1-2-oil-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 OIL LO PRES",
+    "nivel": "warning",
+    "checklist": "cas-e1-2-oil-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "LG LEVER DISAG",
+    "nivel": "warning",
+    "checklist": "cas-lg-lever-disag",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "NO TO CONFIG",
+    "nivel": "warning",
+    "checklist": "cas-no-to-config",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ads-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 1 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ads-1-2-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ads-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 2 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ads-1-2-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AHRS 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ahrs-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AHRS 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ahrs-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "A-I E1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-a-i-e1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP11-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "A-I E2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-a-i-e1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP11-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ANTI-SKID FAIL",
+    "nivel": "caution",
+    "checklist": "cas-anti-skid-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AP FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ap-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AP PITCH MISTRIM",
+    "nivel": "caution",
+    "checklist": "cas-ap-pitch-mistrim",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AP ROLL MISTRIM",
+    "nivel": "caution",
+    "checklist": "cas-ap-roll-mistrim",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AUDIO PNL 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-audio-pnl-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AUDIO PNL 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-audio-pnl-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AURAL WRN FAIL",
+    "nivel": "caution",
+    "checklist": "cas-aural-wrn-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AUTO PTRIM FAIL",
+    "nivel": "caution",
+    "checklist": "cas-auto-ptrim-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BATT 1 OFF BUS",
+    "nivel": "caution",
+    "checklist": "cas-batt-1-2-off-bus",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BATT 2 OFF BUS",
+    "nivel": "caution",
+    "checklist": "cas-batt-1-2-off-bus",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BATT DISCHARGE",
+    "nivel": "caution",
+    "checklist": "cas-batt-discharge",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-8"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BATT EXCEEDANCE",
+    "nivel": "caution",
+    "checklist": "cas-batt-exceedance",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-bleed-1-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 1 LEAK",
+    "nivel": "caution",
+    "checklist": "cas-bleed-1-leak",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-bleed-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 2 LEAK",
+    "nivel": "caution",
+    "checklist": "cas-bleed-2-leak",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BRK FAIL",
+    "nivel": "caution",
+    "checklist": "cas-brk-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "CAB DELTA-P FAIL",
+    "nivel": "caution",
+    "checklist": "cas-cab-delta-p-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-8"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "CONFIG MDL FAIL",
+    "nivel": "caution",
+    "checklist": "cas-config-mdl-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "D-I WINGSTB FAIL",
+    "nivel": "caution",
+    "checklist": "cas-d-i-wingstb-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP11-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DOORBAG AFT OPEN",
+    "nivel": "caution",
+    "checklist": "cas-doorbag-aft-open",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP1-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DOORBAG FWD OPEN",
+    "nivel": "caution",
+    "checklist": "cas-doorbag-fwd-open",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP1-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DUCT 1 OVERTEMP",
+    "nivel": "caution",
+    "checklist": "cas-duct-1-2-overtemp",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DUCT 2 OVERTEMP",
+    "nivel": "caution",
+    "checklist": "cas-duct-1-2-overtemp",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 CTRL FAULT",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-ctrl-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FIRE DET FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fire-det-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FIREX FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-firex-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FUEL IMP BYP",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fuel-imp-byp",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 TLA FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tla-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 TT0 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tt0-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 TT0 PROBE ICE",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tt0-probe-ice",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 CTRL FAULT",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-ctrl-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FIRE DET FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fire-det-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FIREX FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-firex-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP6-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FUEL IMP BYP",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-fuel-imp-byp",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 TLA FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tla-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 TT0 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tt0-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 TT0 PROBE ICE",
+    "nivel": "caution",
+    "checklist": "cas-e1-2-tt0-probe-ice",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "EBAY OVHT",
+    "nivel": "caution",
+    "checklist": "cas-ebay-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-10"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "EMER BRK LO PRES",
+    "nivel": "caution",
+    "checklist": "cas-emer-brk-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ENG NO TO DATA",
+    "nivel": "caution",
+    "checklist": "cas-eng-no-to-data",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FLAP FAIL",
+    "nivel": "caution",
+    "checklist": "cas-flap-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 1 LO LEVEL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-lo-level",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 1 LO PRES",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 1 SOV FAIL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-sov-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 2 LO LEVEL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-lo-level",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 2 LO PRES",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 2 SOV FAIL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-1-2-sov-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL IMBALANCE",
+    "nivel": "caution",
+    "checklist": "cas-fuel-imbalance",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL OVERFILL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-overfill",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL XFR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-fuel-xfr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP9-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEN 1 OFF BUS",
+    "nivel": "caution",
+    "checklist": "cas-gen-1-2-off-bus",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-10"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEN 2 OFF BUS",
+    "nivel": "caution",
+    "checklist": "cas-gen-1-2-off-bus",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-10"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEN OVLD",
+    "nivel": "caution",
+    "checklist": "cas-gen-ovld",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-11"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEN START FAULT",
+    "nivel": "caution",
+    "checklist": "cas-gen-start-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-11"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GIA 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-gia-1-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GIA 1 OVHT",
+    "nivel": "caution",
+    "checklist": "cas-gia-1-2-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GIA 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-gia-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GIA 2 OVHT",
+    "nivel": "caution",
+    "checklist": "cas-gia-1-2-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "HYD HI TEMP",
+    "nivel": "caution",
+    "checklist": "cas-hyd-hi-temp",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP10-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "HYD LO PRES",
+    "nivel": "caution",
+    "checklist": "cas-hyd-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP10-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "LG WOW SYS FAIL",
+    "nivel": "caution",
+    "checklist": "cas-lg-wow-sys-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "MFD CONFIG",
+    "nivel": "caution",
+    "checklist": "cas-mfd-config",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "MFD FAULT",
+    "nivel": "caution",
+    "checklist": "cas-mfd-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "MFD OVHT",
+    "nivel": "caution",
+    "checklist": "cas-mfd-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-8"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "OXY LO PRES",
+    "nivel": "caution",
+    "checklist": "cas-oxy-lo-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP13-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PAX OXY NO PRES",
+    "nivel": "caution",
+    "checklist": "cas-pax-oxy-no-pres",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP13-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PARK BRK NOT REL",
+    "nivel": "caution",
+    "checklist": "cas-park-brk-not-rel",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP12-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 1 CONFIG",
+    "nivel": "caution",
+    "checklist": "cas-pfd-1-2-config",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-8"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 1 FAULT",
+    "nivel": "caution",
+    "checklist": "cas-pfd-1-2-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 1 OVHT",
+    "nivel": "caution",
+    "checklist": "cas-pfd-1-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 2 CONFIG",
+    "nivel": "caution",
+    "checklist": "cas-pfd-1-2-config",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-8"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 2 FAULT",
+    "nivel": "caution",
+    "checklist": "cas-pfd-1-2-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-9"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 2 OVHT",
+    "nivel": "caution",
+    "checklist": "cas-pfd-2-ovht",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-10"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PRESN AUTO FAIL",
+    "nivel": "caution",
+    "checklist": "cas-presn-auto-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-11"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PTRIM BKP FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ptrim-bkp-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PTRIM DISCONNECT",
+    "nivel": "caution",
+    "checklist": "cas-ptrim-disconnect",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PTRIM NML FAIL",
+    "nivel": "caution",
+    "checklist": "cas-ptrim-nml-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PUSHER FAIL",
+    "nivel": "caution",
+    "checklist": "cas-pusher-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PUSHER OFF",
+    "nivel": "caution",
+    "checklist": "cas-pusher-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-3"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "STBY HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-stby-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP8-11"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS FAIL",
+    "nivel": "caution",
+    "checklist": "cas-swps-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS FAULT",
+    "nivel": "caution",
+    "checklist": "cas-swps-fault",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS HTR 1 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-swps-htr-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS HTR 2 FAIL",
+    "nivel": "caution",
+    "checklist": "cas-swps-htr-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS UNTESTED",
+    "nivel": "caution",
+    "checklist": "cas-swps-untested",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "TCAS FAIL",
+    "nivel": "caution",
+    "checklist": "cas-tcas-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP14-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "WSHLD 1 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-wshld-1-2-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP11-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "WSHLD 2 HTR FAIL",
+    "nivel": "caution",
+    "checklist": "cas-wshld-1-2-htr-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP11-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "YD FAIL",
+    "nivel": "caution",
+    "checklist": "cas-yd-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "YD MISTRIM",
+    "nivel": "caution",
+    "checklist": "cas-yd-mistrim",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP3-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 1 HTR FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS 2 HTR FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ADS-AOA HTR ON",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AHRS 1 FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AHRS 2 FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "A-I E1 ON",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "A-I E2 ON",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AUDIO PNL 1 FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AUDIO PNL 2 FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AURAL WRN FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "AVNX FAN FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 1 OFF",
+    "nivel": "advisory",
+    "checklist": "cas-bleed-1-2-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-12"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "BLEED 2 OFF",
+    "nivel": "advisory",
+    "checklist": "cas-bleed-1-2-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-12"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DC BUS 1 OFF",
+    "nivel": "advisory",
+    "checklist": "cas-dc-bus-1-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-12"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "DC BUS 2 OFF",
+    "nivel": "advisory",
+    "checklist": "cas-dc-bus-2-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-14"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "D-I WINGSTB ON",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 CHIP DETECTED",
+    "nivel": "advisory",
+    "checklist": "cas-e1-2-chip-detected",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E1 FADEC FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 CHIP DETECTED",
+    "nivel": "advisory",
+    "checklist": "cas-e1-2-chip-detected",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "E2 FADEC FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ELEC SYS FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "EMER BUS OFF",
+    "nivel": "advisory",
+    "checklist": "cas-emer-bus-off",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP4-16"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ENG EXCEEDANCE",
+    "nivel": "advisory",
+    "checklist": "cas-eng-exceedance",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ENG FIREX DISCH",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-4"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "ENG NO DISPATCH",
+    "nivel": "advisory",
+    "checklist": "cas-eng-no-dispatch",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP5-6"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FLAP NOT AVAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 1 FEED FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 1 PSW FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 2 FEED FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL 2 PSW FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL EQUAL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL PUMP 1 FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "FUEL PUMP 2 FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEA 1 FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEA 2 FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GEA 3 FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GPU CONNECTED",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "GSD FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "HSDB FAULT",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "HSDB SW REV POS",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "MFD FAN FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "OXY SW NOT AUTO",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 1 FAN FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PFD 2 FAN FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PTRIM SW 1 FAIL",
+    "nivel": "advisory",
+    "checklist": "cas-ptrim-sw-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "PTRIM SW 2 FAIL",
+    "nivel": "advisory",
+    "checklist": "cas-ptrim-sw-1-2-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP7-7"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "RALT FAIL",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "RAM AIR FAIL",
+    "nivel": "advisory",
+    "checklist": "cas-ram-air-fail",
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP2-12"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SHED BUS OFF",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  },
+  {
+    "mensagem": "SWPS ICE SPEED",
+    "nivel": "advisory",
+    "checklist": null,
+    "fonte": {
+      "doc": "QRH-2658",
+      "rev": 12,
+      "pagina": "EAP0-5"
+    },
+    "conferido": false
+  }
+]

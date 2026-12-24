@@ -1,0 +1,348 @@
+{
+  "id": "eap6",
+  "nome": "Fire Protection",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-e1-2-fire",
+      "nome": "E1 (2) FIRE",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: FIRE icon on the associated ITT indicator is displayed.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Light: Associated SHUTOFF Button illuminated.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Aural Warning: FIRE, FIRE",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "Affected engine:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "START/STOP Knob",
+          "resposta": "STOP",
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SHUTOFF Button",
+          "resposta": "PUSH IN",
+          "acoes": [
+            {
+              "controle": "shutoff-#",
+              "posicao": "PUSHED IN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "On ground or if fire persists after 30 seconds in flight:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BOTTLE Switch",
+          "resposta": "DISCH",
+          "acoes": [
+            {
+              "controle": "bottle",
+              "posicao": "DISCH"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "UNAFFECTED SIDE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever (operative engine)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "AIRPLANE HIGH VIBRATION?",
+          "destino": 15,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "REDUCE",
+          "detalhe": "Reduce the airspeed but maintain above 130 KIAS.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Fuel Balance",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "TA ONLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-fire-det-fail",
+      "nome": "E1 (2) FIRE DET FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "condicao",
+          "texto": "If engine fire or overheat is suspected or if E1 (2) FIRE DET FAIL appears simultaneously with engine failure:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "E1 (2) FIRE Procedure (EAP6-3)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-e1-2-firex-fail",
+      "nome": "E1 (2) FIREX FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP6-4"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

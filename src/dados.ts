@@ -2,23 +2,27 @@ import { esquemaPainel, type Painel } from '../cabine/esquema'
 import {
   type ChecklistCadastrado,
   esquemaChecklist,
+  esquemaGrupo,
+  esquemaMensagens,
   esquemaProcedimento,
   type LinhaCadastrada,
   type LinhaDeRoteiro,
   type Procedimento,
 } from '../conteudo/esquema'
+import mensagens from '../conteudo/cas/mensagens.json'
 import type { Cabine, Dados } from './motor/tipos'
 import type { Molas } from './treino/passos'
 import { cabineAntes } from './treino/preparar'
 
 const DE_PAINEL = import.meta.glob('../cabine/*.json', { eager: true, import: 'default' })
 const DE_ETAPA = import.meta.glob('../conteudo/*.json', { eager: true, import: 'default' })
+const DE_GRUPO = import.meta.glob('../conteudo/qrh/*.json', { eager: true, import: 'default' })
 const DE_PROCEDIMENTO = import.meta.glob('../conteudo/procedimentos/*.json', {
   eager: true,
   import: 'default',
 })
 
-/** As 12 etapas, na ordem do voo. */
+/** As 12 etapas, na ordem do voo, e turbulência, que o QRH põe no fim do checklist normal. */
 const ORDEM = [
   'cockpit-cabin-safety-inspection',
   'power-up',
@@ -32,6 +36,15 @@ const ORDEM = [
   'after-landing',
   'shutdown',
   'leaving-the-airplane',
+  'turbulent-air-penetration',
+]
+
+/** Blocos do QRH-2658 rev. 12, na ordem do manual. */
+const ORDEM_DOS_GRUPOS = [
+  'gelo',
+  'smoke',
+  'non-annunciated',
+  ...Array.from({ length: 14 }, (_, i) => `eap${i + 1}`),
 ]
 
 const ORDEM_DOS_PROCEDIMENTOS = [
@@ -74,7 +87,7 @@ export function conferirAcoes(
   for (const linha of linhas) {
     if (linha.tipo !== 'item') continue
     for (const { controle, posicao, ou = [] } of linha.acoes) {
-      for (const c of [controle, ...ou]) {
+      for (const c of [controle, ...ou].flatMap((c) => [c.replace('#', '1'), c.replace('#', '2')])) {
         const posicoes = controles[c]
         const erro = `${id}, "${linha.desafio}"`
         if (!posicoes) throw new Error(`${erro}: controle inexistente, ${c}`)
@@ -90,16 +103,18 @@ export function conferirAcoes(
 export function montarDados(
   checklists: readonly ChecklistCadastrado[],
   daCabine: readonly Painel[],
+  doQrh: Dados<LinhaCadastrada>['grupos'] = [],
 ): Dados<LinhaCadastrada> {
   const controles = Object.fromEntries(
     daCabine.flatMap((p) => p.controles).map((c) => [c.id, c.posicoes]),
   )
-  for (const c of checklists) conferirAcoes(c, controles)
+  for (const c of [...checklists, ...doQrh.flatMap((g) => g.checklists)]) conferirAcoes(c, controles)
   return {
     cartao: 'valido',
     grupos: [
       // Nome do grupo como no guia Garmin 190-00728-04, p. 605.
       { id: 'normal', nome: 'Normal', emergencia: false, checklists },
+      ...doQrh,
     ],
     controles,
   }
@@ -110,54 +125,137 @@ export const etapas: readonly ChecklistCadastrado[] = ORDEM.map((id) =>
 )
 const inspecao = etapas[0]!
 
-export const dados = montarDados(etapas, paineis)
+const doQrh = ORDEM_DOS_GRUPOS.map((id) =>
+  esquemaGrupo.parse(DE_GRUPO[`../conteudo/qrh/${id}.json`]),
+)
+
+export const dados = montarDados(etapas, paineis, doQrh)
+
+/** Índice por mensagem CAS do QRH. Mensagem que aponta para checklist inexistente gera erro. */
+export const mensagensCas = esquemaMensagens.parse(mensagens).map((m) => {
+  const existe = doQrh.some((g) => g.checklists.some((c) => c.id === m.checklist))
+  if (m.checklist !== null && !existe) throw new Error(`${m.mensagem}: sem o checklist ${m.checklist}`)
+  return m
+})
 
 /** Troca # pelo motor afetado. */
-function comMotor(procedimento: Procedimento, motor: 1 | 2): Procedimento {
-  return JSON.parse(JSON.stringify(procedimento).replaceAll('#', String(motor))) as Procedimento
+function comMotor<T>(conteudo: T, motor: 1 | 2): T {
+  return JSON.parse(JSON.stringify(conteudo).replaceAll('#', String(motor))) as T
 }
 
 const procedimentos = ORDEM_DOS_PROCEDIMENTOS.map((id) =>
   esquemaProcedimento.parse(DE_PROCEDIMENTO[`../conteudo/procedimentos/${id}.json`]),
 )
-for (const p of procedimentos) {
-  conferirAcoes(comMotor(p, 1), dados.controles)
-  conferirAcoes(comMotor(p, 2), dados.controles)
+for (const p of procedimentos) conferirAcoes(p, dados.controles)
+
+const emGelo = doQrh.find((g) => g.id === 'gelo')?.checklists ?? []
+
+/**
+ * Itens de memória do QRH que o SOP não traz entre as emergências já cadastradas. Os que ele traz
+ * (descida, evacuação e fogo de motor) ficam com o texto do SOP.
+ */
+const DE_MEMORIA: Record<string, Pick<Procedimento, 'depoisDe' | 'cabine'>> = {
+  'qrh-smoke-fire-fume': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'qrh-smoke-evacuation': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'qrh-dual-engine-failure': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'qrh-engine-abnormal-start': { depoisDe: 'after-start', cabine: {} },
+  'qrh-gear-lever-cannot-be-moved-up': {
+    depoisDe: 'after-takeoff-climb',
+    cabine: { 'ldg-gear': 'DN' },
+  },
+  'qrh-inadvertent-pusher-actuation': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'cas-cab-altitude-hi': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'cas-elec-xfr-fail': { depoisDe: 'after-takeoff-climb', cabine: {} },
+  'cas-e1-2-fire': { depoisDe: 'after-takeoff-climb', cabine: {} },
 }
+
+const daMemoria = Object.entries(DE_MEMORIA).map(([id, inicio]) => {
+  const checklist = doQrh.flatMap((g) => g.checklists).find((c) => c.id === id)
+  if (!checklist) throw new Error(`Checklist inexistente: ${id}`)
+  return { id: `memoria-${id}`, nome: checklist.nome, linhas: soMemoria(checklist), ...inicio }
+})
+
+/** Situação e itens da caixa do QRH, até o último deles. */
+function soMemoria({ nome, linhas }: ChecklistCadastrado): readonly LinhaDeRoteiro[] {
+  const itens = linhas.flatMap((l, i) => (l.tipo === 'item' && l.memoria ? [i] : []))
+  const umMotor = JSON.stringify(linhas).includes('#')
+  const momento: LinhaDeRoteiro = {
+    tipo: 'momento',
+    texto: umMotor ? nome.replace('1 (2)', '#') : nome,
+    fonte: linhas[0]!.fonte,
+    conferido: false,
+  }
+  const daCaixa = linhas
+    .slice(0, itens.at(-1)! + 1)
+    .filter((l) => (l.tipo === 'item' ? l.memoria : l.tipo === 'texto' || l.tipo === 'condicao'))
+  // O QRH só diz qual é o motor no texto; aqui ele é sorteado, e a faixa precisa informar.
+  const motor: LinhaDeRoteiro[] =
+    umMotor && momento.texto === nome
+      ? [{ tipo: 'nota', texto: 'Motor afetado: #', fonte: linhas[0]!.fonte, conferido: false }]
+      : []
+  return [momento, ...motor, ...daCaixa]
+}
+
+export const GRUPOS_DE_TREINO = [
+  'Etapas normais',
+  'Etapas em gelo',
+  'Procedimentos',
+  'Emergências, itens de memória do SOP',
+  'Emergências, itens de memória do QRH',
+] as const
 
 /** O que se escolhe para treinar. */
 export type Treinavel = {
   readonly id: string
   readonly nome: string
   readonly tipo: 'etapa' | Procedimento['tipo']
+  readonly grupo: (typeof GRUPOS_DE_TREINO)[number]
   /** Os procedimentos não têm página no MFD: o andamento aparece em uma faixa. */
   readonly linhas: readonly LinhaDeRoteiro[]
 }
 
 export const treinaveis: readonly Treinavel[] = [
-  ...etapas.map((e) => ({ ...e, tipo: 'etapa' as const })),
-  ...procedimentos.map((p) => ({ ...p, nome: p.nome.replaceAll('#', '1 (2)') })),
+  ...etapas.map((e) => ({ ...e, tipo: 'etapa' as const, grupo: 'Etapas normais' as const })),
+  ...emGelo.map((e) => ({ ...e, tipo: 'etapa' as const, grupo: 'Etapas em gelo' as const })),
+  ...procedimentos.map((p) => ({
+    ...p,
+    grupo:
+      p.tipo === 'procedimento'
+        ? ('Procedimentos' as const)
+        : ('Emergências, itens de memória do SOP' as const),
+  })),
+  ...daMemoria.map((p) => ({
+    ...p,
+    tipo: 'emergencia' as const,
+    grupo: 'Emergências, itens de memória do QRH' as const,
+  })),
 ]
 
 /** Define o motor afetado e a cabine de partida, com tudo no lugar. */
 export function preparar(id: string, motor: 1 | 2): { alvo: Treinavel; cabine: Cabine } {
-  const voo = etapas.map((e) => ({ ...e, antes: ANTES_DE[e.id] ?? {} }))
-  const indice = voo.findIndex((e) => e.id === id)
-  if (indice >= 0) {
-    return {
-      alvo: { ...etapas[indice]!, tipo: 'etapa' },
-      cabine: cabineAntes(voo, indice, cabineInicial, molas),
-    }
+  const treinavel = treinaveis.find((t) => t.id === id)
+  if (!treinavel) throw new Error(`Treino inexistente: ${id}`)
+  const alvo = comMotor(treinavel, motor)
+
+  const doVoo = [etapas, emGelo].find((lista) => lista.some((e) => e.id === id))
+  if (doVoo) {
+    const voo = emVoo(doVoo)
+    const indice = voo.findIndex((e) => e.id === id)
+    return { alvo, cabine: cabineAntes(voo, indice, cabineInicial, molas) }
   }
-  const procedimento = procedimentos.find((p) => p.id === id)
-  if (!procedimento) throw new Error(`Treino inexistente: ${id}`)
-  const depois = voo.findIndex((e) => e.id === procedimento.depoisDe)
-  if (depois < 0) throw new Error(`${id}: etapa inexistente, ${procedimento.depoisDe}`)
+
+  const inicio = [...procedimentos, ...daMemoria].find((p) => p.id === id)!
+  const voo = emVoo(etapas)
+  const depois = voo.findIndex((e) => e.id === inicio.depoisDe)
+  if (depois < 0) throw new Error(`${id}: etapa inexistente, ${inicio.depoisDe}`)
   // A cabine de quem já terminou a etapa anterior, sem o que só acontece antes da seguinte.
   const seguinte = voo.map((e, i) => (i === depois + 1 ? { ...e, antes: {} } : e))
   const antes = cabineAntes(seguinte, depois + 1, cabineInicial, molas)
-  return { alvo: comMotor(procedimento, motor), cabine: { ...antes, ...procedimento.cabine } }
+  return { alvo, cabine: { ...antes, ...inicio.cabine } }
 }
+
+const emVoo = (lista: readonly ChecklistCadastrado[]) =>
+  lista.map((e) => ({ ...e, antes: ANTES_DE[e.id.replace(/^gelo-/, '')] ?? {} }))
 
 const controles = paineis.flatMap((p) => p.controles)
 

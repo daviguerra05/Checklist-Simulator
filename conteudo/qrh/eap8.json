@@ -1,0 +1,1350 @@
+{
+  "id": "eap8",
+  "nome": "Flight Instruments, COMM & NAV",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-ads-1-2-fail",
+      "nome": "ADS 1 (2) FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Confirm the affected ADS automatic reversion. If necessary, manually revert to the not affected ADS.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If both ADS are lost, the airspeed and pressure altitude from IESI may be used. In this case, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ads-1-2-htr-fail",
+      "nome": "ADS 1 (2) HTR FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Monitor the air data indications. If the information seems to be unreliable, revert to the not affected ADS.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If more than one ADS heater is failed, set the ADS/AOA Knob to ON position and pull the ADS/AOA HTR CTRL circuit breaker (A5 or A15 depending on airplane configuration).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If messages persist, leave and avoid icing conditions.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "In case of any malfunction above in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ahrs-1-2-fail",
+      "nome": "AHRS 1 (2) FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Confirm the affected AHRS automatic reversion.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If necessary:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Manual Reversion",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: If both AHRS are lost, the attitude from IESI may be used.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-audio-pnl-1-2-fail",
+      "nome": "AUDIO PNL 1 (2) FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Use headset as required.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: For affected side, the following items are operative:\n- On-side VHF transmission/reception.\n- Cross-side VHF reception.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-config-mdl-fail",
+      "nome": "CONFIG MDL FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Do not takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-gia-1-fail",
+      "nome": "GIA 1 FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH EMER BUS OFF MESSAGE?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "EMER BUS OFF Procedure (EAP4-16)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Control Wheel",
+          "resposta": "HOLD FIRMLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "QUICK DISCONNECT Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PITCH BKP MODE Switch",
+          "resposta": "BKP",
+          "detalhe": "Use the pitch trim backup switch as required.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane",
+          "resposta": "FLY MANUALLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 25000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "The informative list below presents the relevant inoperative equipment/functions.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [],
+          "linhas": [
+            [
+              "DME 1",
+              "Stick Pusher"
+            ],
+            [
+              "Flight Director 1",
+              "VHF/NAV 1"
+            ],
+            [
+              "GPS 1",
+              "Yaw Damper"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-5"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-gia-2-fail",
+      "nome": "GIA 2 FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH DC BUS 2 OFF MESSAGE?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DC BUS 2 OFF Procedure (EAP4-14)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Control Wheel",
+          "resposta": "HOLD FIRMLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "QUICK DISCONNECT Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PITCH BKP MODE Switch",
+          "resposta": "BKP",
+          "detalhe": "Use the pitch trim backup switch as required.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane",
+          "resposta": "FLY MANUALLY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Avoid side slipping the airplane and high angle of attack.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in RVSM airspace, notify the ATC and co-ordinate an appropriate action plan.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 25000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "The informative list below presents the relevant inoperative equipment/functions.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [],
+          "linhas": [
+            [
+              "DME 2",
+              "Stick Pusher"
+            ],
+            [
+              "Flight Director 2",
+              "VHF/NAV 2"
+            ],
+            [
+              "GPS 2",
+              "Yaw Damper"
+            ],
+            [
+              "LFE",
+              ""
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-gia-1-2-ovht",
+      "nome": "GIA 1 (2) OVHT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Affected Side Radios",
+          "resposta": "AVOID USE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-mfd-config",
+      "nome": "MFD CONFIG",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Do not takeoff.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-mfd-fault",
+      "nome": "MFD FAULT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-7"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-mfd-ovht",
+      "nome": "MFD OVHT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH SMOKE ON DISPLAY?",
+          "destino": 8,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, EMER THEN 100%",
+          "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Dilution Valve",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Smoke Goggles (if available)",
+          "resposta": "DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "MFD Circuit Breakers (A8 and A24)",
+          "resposta": "PULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SMOKE EVACUATION Procedure (S1-7)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "MFD",
+          "resposta": "MONITOR",
+          "detalhe": "Monitor the MFD for the remainder of the flight.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pfd-1-2-config",
+      "nome": "PFD 1 (2) CONFIG",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "On ground, report to the maintenance personnel.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "In flight, and associated with flying pilot:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-8"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pfd-1-2-fault",
+      "nome": "PFD 1 (2) FAULT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "On ground, report to the maintenance personnel.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "In flight, and associated with flying pilot:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "PRESS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pfd-1-ovht",
+      "nome": "PFD 1 OVHT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH SMOKE ON DISPLAY?",
+          "destino": 9,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, EMER THEN 100%",
+          "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Dilution Valve",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Smoke Goggles (if available)",
+          "resposta": "DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PFD 1 Circuit Breaker (A7)",
+          "resposta": "PULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SMOKE EVACUATION Procedure (S1-7)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PFD 1",
+          "resposta": "MONITOR",
+          "detalhe": "Monitor the PFD 1 for the remainder of the flight.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-9"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pfd-2-ovht",
+      "nome": "PFD 2 OVHT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH SMOKE ON DISPLAY?",
+          "destino": 9,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, EMER THEN 100%",
+          "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Dilution Valve",
+          "resposta": "CLOSED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Smoke Goggles (if available)",
+          "resposta": "DON",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PFD 2 Circuit Breaker (B24)",
+          "resposta": "PULL",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DISPLAY BACKUP Button",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SMOKE EVACUATION Procedure (S1-7)",
+          "resposta": "AS REQUIRED",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PFD 2",
+          "resposta": "MONITOR",
+          "detalhe": "Monitor the PFD 2 for the remainder of the flight.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-10"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-stby-htr-fail",
+      "nome": "STBY HTR FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Monitor the air data indications. If the information seems to be unreliable, disregard IESI altitude and airspeed indication.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If more than one ADS heater is failed, set the ADS/AOA Knob to ON position and pull the ADS/AOA HTR CTRL circuit breaker (A5 or A15 depending on airplane configuration).",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If messages persist, leave and avoid icing conditions.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP8-11"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

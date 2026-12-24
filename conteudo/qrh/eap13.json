@@ -1,0 +1,290 @@
+{
+  "id": "eap13",
+  "nome": "Oxygen",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-oxy-lo-pres",
+      "nome": "OXY LO PRES",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Bottle Valve Handle",
+          "resposta": "PRESS TO RESTORE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "OXY LO PRES MESSAGE EXTINGUISHES?",
+          "destino": 3,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 14000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "As smoke mask protection is no more assured, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pax-oxy-no-pres",
+      "nome": "PAX OXY NO PRES",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Oxygen SUPPLY CONTROL Knob",
+          "resposta": "PAX OVRD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-3"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-oxygen-duration-table",
+      "nome": "OXYGEN DURATION TABLE",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "Based on the number of occupied seats and crew members, the time of Oxygen Duration with full cylinder, with crew masks 100% mode during emergency descent, and normal mode during low cruising altitude, for different altitudes is provided on the table below, in minutes.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "50 ft³ OXYGEN CYLINDER",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "PAX CABIN MASKS",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "FLYING ALTITUDE (ft)",
+            "COCKPIT MASKS",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "linhas": [
+            [
+              "15000",
+              "1",
+              "672",
+              "319",
+              "209",
+              "155",
+              "123",
+              "102",
+              "87",
+              "76"
+            ],
+            [
+              "15000",
+              "2",
+              "333",
+              "214",
+              "158",
+              "125",
+              "103",
+              "88",
+              "76",
+              "67"
+            ],
+            [
+              "18000",
+              "1",
+              "624",
+              "299",
+              "196",
+              "146",
+              "116",
+              "96",
+              "82",
+              "72"
+            ],
+            [
+              "18000",
+              "2",
+              "310",
+              "200",
+              "148",
+              "117",
+              "97",
+              "83",
+              "72",
+              "64"
+            ],
+            [
+              "20000",
+              "1",
+              "595",
+              "268",
+              "173",
+              "127",
+              "101",
+              "83",
+              "71",
+              "62"
+            ],
+            [
+              "20000",
+              "2",
+              "296",
+              "184",
+              "133",
+              "104",
+              "86",
+              "73",
+              "63",
+              "56"
+            ],
+            [
+              "25000",
+              "1",
+              "252",
+              "161",
+              "118",
+              "93",
+              "77",
+              "65",
+              "57",
+              "50"
+            ],
+            [
+              "25000",
+              "2",
+              "126",
+              "98",
+              "80",
+              "68",
+              "59",
+              "52",
+              "46",
+              "42"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Prolonged exposure above 25000 ft cabin altitude is not to be allowed.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP13-4"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}

@@ -25,7 +25,7 @@ export function avaliarScan(
   molas: Molas,
 ): RevisaoDoScan {
   const fim = eventos.findIndex((e) => e.tipo === 'abrir-checklist')
-  const gestos = gestosDe(fim < 0 ? eventos : eventos.slice(0, fim), molas)
+  const gestos = gestosDe(fim < 0 ? eventos : eventos.slice(0, fim), molas, idasEVoltas(passos))
 
   // Exigências na ordem da lista. As de um passo livre dividem a mesma vez.
   let vez = 0
@@ -79,8 +79,35 @@ export function avaliarScan(
   return { correta, feita, erros }
 }
 
+/**
+ * Posições que a etapa pede em seguida no mesmo controle, como WINGSTAB em ON e depois OFF.
+ * Ali, passar pela primeira não é caminho: são dois gestos.
+ */
+function idasEVoltas(passos: readonly Passo[]): ReadonlySet<string> {
+  const pares = new Set<string>()
+  const ligar = (a: Exigencia, b: Exigencia) => {
+    if (a.tipo === 'controle' && b.tipo === 'controle' && a.controle === b.controle) {
+      pares.add(chaveDoPar(a.controle, a.posicao, b.posicao))
+    }
+  }
+  passos.forEach(({ exigencias }, i) => {
+    exigencias.forEach((x, j) => j > 0 && ligar(exigencias[j - 1]!, x))
+    for (const antes of passos[i - 1]?.exigencias ?? []) {
+      for (const x of exigencias) ligar(antes, x)
+    }
+  })
+  return pares
+}
+
+const chaveDoPar = (controle: string, de: string | null, para: string | null) =>
+  [controle, de, para].join('>')
+
 /** Junta em um gesto só as passagens seguidas pelo mesmo controle e descarta a volta da mola. */
-function gestosDe(eventos: readonly Evento[], molas: Molas): readonly Gesto[] {
+function gestosDe(
+  eventos: readonly Evento[],
+  molas: Molas,
+  pares: ReadonlySet<string>,
+): readonly Gesto[] {
   const gestos: Gesto[] = []
   let anterior: Evento | undefined
   for (const e of eventos) {
@@ -97,7 +124,8 @@ function gestosDe(eventos: readonly Evento[], molas: Molas): readonly Gesto[] {
       e.tipo === 'mover' &&
       ultimo?.tipo === 'mover' &&
       ultimo.controle === e.controle &&
-      !molas[e.controle]?.[ultimo.posicao]
+      !molas[e.controle]?.[ultimo.posicao] &&
+      !pares.has(chaveDoPar(e.controle, ultimo.posicao, e.posicao))
     if (passagem) gestos.pop()
     gestos.push(e)
   }

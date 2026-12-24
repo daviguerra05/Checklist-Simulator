@@ -1,0 +1,2455 @@
+{
+  "id": "eap2",
+  "nome": "AMS (Air Conditioning, Pneumatics & Pressurization)",
+  "emergencia": true,
+  "checklists": [
+    {
+      "id": "cas-cab-altitude-hi",
+      "nome": "CAB ALTITUDE HI",
+      "nivel": "warning",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: Cabin Altitude indication in red.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "Aural Warning: CABIN",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Transponder",
+          "resposta": "7700",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": true,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: - Check for obstacle clearance in lower altitudes before descending.\n- If speed brake is not deployed, the maximum airspeed after landing gear extension is 275 KIAS/MMO.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "PAX MASKS DEPLOYED?",
+          "destino": 18,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "AS REQUIRED",
+          "detalhe": "If landing is not soon, consider retracting landing gear.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen SUPPLY CONTROL Knob",
+          "resposta": "PAX OVRD",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-3"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "AS REQUIRED",
+          "detalhe": "If landing is not soon, consider retracting landing gear.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-bleed-1-fail",
+      "nome": "BLEED 1 FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "2",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "BOTH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 1 FAIL MESSAGE EXTINGUISHES?",
+          "destino": 5,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "2",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-bleed-2-fail",
+      "nome": "BLEED 2 FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "1",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "BOTH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 2 FAIL MESSAGE EXTINGUISHES?",
+          "destino": 5,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "1",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-4"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-bleed-1-leak",
+      "nome": "BLEED 1 LEAK",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: LIMIT ALTITUDE TO 31000 FT MAX AND SIMULTANEOUSLY ACCOMPLISH STEPS BELOW.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH EBAY OVHT MESSAGE?",
+          "destino": 4,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "EBAY OVHT Procedure (EAP2-10)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "2",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 1 OFF MESSAGE DISPLAYED?",
+          "destino": 10,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 3 minutes",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 1 LEAK MESSAGE EXTINGUISHES?",
+          "destino": 10,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever 1",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-5"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 1 LEAK MESSAGE EXTINGUISHES?",
+          "destino": 22,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE 1",
+          "resposta": "SHUTDOWN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When applicable:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-bleed-2-leak",
+      "nome": "BLEED 2 LEAK",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "caution",
+          "texto": "CAUTION: LIMIT ALTITUDE TO 31000 FT MAX AND SIMULTANEOUSLY ACCOMPLISH STEPS BELOW.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "ASSOCIATED WITH EBAY OVHT MESSAGE?",
+          "destino": 4,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "EBAY OVHT Procedure (EAP2-10)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "1",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-6"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 2 OFF MESSAGE DISPLAYED?",
+          "destino": 10,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 3 minutes",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 2 LEAK MESSAGE EXTINGUISHES?",
+          "destino": 10,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Lever 2",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "WINGSTAB Switch",
+          "resposta": "OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 2 LEAK MESSAGE EXTINGUISHES?",
+          "destino": 22,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ENGINE 2",
+          "resposta": "SHUTDOWN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When applicable:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-7"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-cab-delta-p-fail",
+      "nome": "CAB DELTA-P FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: Abnormal cabin altitude indication may be presented.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If Cabin Differential Pressure red limit is reached, check its indication.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "POSITIVE CABIN DIFFERENTIAL PRESSURE?",
+          "destino": 13,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "MAN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CABIN ALT Switch",
+          "resposta": "UP",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If not possible to modulate cabin altitude:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airplane Descent Rate",
+          "resposta": "REDUCE",
+          "detalhe": "Adjust the rate of descent to keep the differential pressure at 0 psi.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-8"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-duct-1-2-overtemp",
+      "nome": "DUCT 1 (2) OVERTEMP",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "AIR COND MODE Switch",
+          "resposta": "MAN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "AIR COND TEMP Switch",
+          "resposta": "COLD FOR 5 SECONDS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 1 minute",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "DUCT 1 (2) OVERTEMP MESSAGE EXTINGUISHES?",
+          "destino": 6,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "AIR COND MODE Switch",
+          "resposta": "MAN",
+          "detalhe": "Adjust the temperature as required.",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "UNAFFECTED SIDE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "BLEED 1 (2) FAIL MESSAGE DISPLAYED?",
+          "destino": 12,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Associated Thrust Lever",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When applicable:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ONE ENGINE INOPERATIVE APPROACH AND LANDING Procedure (NAP1-24)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-9"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ebay-ovht",
+      "nome": "EBAY OVHT",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "AIR COND MODE Switch",
+          "resposta": "MAN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "AIR COND TEMP Switch",
+          "resposta": "COLD FOR 15 SECONDS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "EBAY OVHT MESSAGE EXTINGUISHES?",
+          "destino": 5,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 25000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "SIGNS/OUTLET Switch",
+          "resposta": "PED-BELTS/OFF",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "espera",
+          "texto": "Wait 2 minutes",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "EBAY OVHT MESSAGE EXTINGUISHES?",
+          "destino": 9,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "LAND AS SOON AS POSSIBLE.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Thrust Levers",
+          "resposta": "IDLE",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 250 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "LDG GEAR Lever",
+          "resposta": "DN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Airspeed",
+          "resposta": "MAX 275 KIAS/MMO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "ATC",
+          "resposta": "NOTIFY",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "DUMP Button",
+          "resposta": "PUSH IN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-10"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-presn-auto-fail",
+      "nome": "PRESN AUTO FAIL",
+      "nivel": "caution",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "CAS Indication: Landing Field Elevation indications may be shown in amber dashes.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "MAN, THEN AUTO",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "PRESN AUTO FAIL MESSAGE EXTINGUISHES?",
+          "destino": 4,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "MANUAL PRESSURIZATION MODE OPERATIVE?",
+          "destino": 18,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "decisao",
+          "texto": "SINGLE PILOT OPERATION?",
+          "destino": 8,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Mask",
+          "resposta": "DON, NORM",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "PRESN MODE Switch",
+          "resposta": "MAN",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CABIN ALT Switch",
+          "resposta": "AS REQUIRED",
+          "detalhe": "Operate the cabin alt controller to set pressurization according to conversion table (EAP2-13).",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 25000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Cabin Pressurization",
+          "resposta": "MONITOR",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "If cabin altitude increases above 10000 ft:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CAB ALTITUDE HI Procedure (EAP2-3)",
+          "resposta": "ACCOMPLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "texto",
+          "texto": "If in single pilot operation, consider to LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "When appropriate before landing:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "CABIN ALT Switch",
+          "resposta": "HOLD UP FOR 15 SECONDS",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-11"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Oxygen Masks",
+          "resposta": "DON, 100%",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Communication",
+          "resposta": "ESTABLISH",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 10000 FT OR MEA, WHICHEVER IS HIGHER",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "nota",
+          "texto": "NOTE: Check for obstacle clearance in lower altitudes before descending.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "condicao",
+          "texto": "At 10000 ft or MEA:",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "BLEED Knob",
+          "resposta": "OFF VENT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "item",
+          "desafio": "Icing Conditions",
+          "resposta": "EXIT/AVOID",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-bleed-1-2-off",
+      "nome": "BLEED 1 (2) OFF",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "item",
+          "desafio": "Altitude",
+          "resposta": "MAX 31000 FT",
+          "acoes": [],
+          "motivo": null,
+          "memoria": false,
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-ram-air-fail",
+      "nome": "RAM AIR FAIL",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "texto",
+          "texto": "If associated with both bleeds inoperative, LAND AS SOON AS PRACTICAL.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-12"
+          },
+          "conferido": false
+        }
+      ]
+    },
+    {
+      "id": "cas-pressurization-conversion-table",
+      "nome": "PRESSURIZATION CONVERSION TABLE",
+      "nivel": "advisory",
+      "linhas": [
+        {
+          "tipo": "nota",
+          "texto": "NOTE: This table must be used to manually control the cabin altitude/ΔP.",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "AIRPLANE ALTITUDE (ft)",
+            "CABIN ALTITUDE (ft)",
+            "DIFFERENTIAL PRESSURE (PSID)"
+          ],
+          "linhas": [
+            [
+              "10000",
+              "600",
+              "3.9"
+            ],
+            [
+              "11000",
+              "700",
+              "4.2"
+            ],
+            [
+              "12000",
+              "800",
+              "4.5"
+            ],
+            [
+              "13000",
+              "1000",
+              "4.8"
+            ],
+            [
+              "14000",
+              "1100",
+              "5.0"
+            ],
+            [
+              "15000",
+              "1300",
+              "5.3"
+            ],
+            [
+              "16000",
+              "1500",
+              "5.6"
+            ],
+            [
+              "17000",
+              "1600",
+              "5.8"
+            ],
+            [
+              "18000",
+              "1800",
+              "6.0"
+            ],
+            [
+              "19000",
+              "2000",
+              "6.2"
+            ],
+            [
+              "20000",
+              "2200",
+              "6.4"
+            ],
+            [
+              "21000",
+              "2500",
+              "6.6"
+            ],
+            [
+              "22000",
+              "2700",
+              "6.7"
+            ],
+            [
+              "23000",
+              "2900",
+              "6.9"
+            ],
+            [
+              "24000",
+              "3100",
+              "7.0"
+            ],
+            [
+              "25000",
+              "3400",
+              "7.2"
+            ],
+            [
+              "26000",
+              "3700",
+              "7.3"
+            ],
+            [
+              "27000",
+              "3900",
+              "7.4"
+            ],
+            [
+              "28000",
+              "4200",
+              "7.5"
+            ],
+            [
+              "29000",
+              "4400",
+              "7.6"
+            ],
+            [
+              "30000",
+              "4700",
+              "7.7"
+            ],
+            [
+              "31000",
+              "5000",
+              "7.7"
+            ],
+            [
+              "32000",
+              "5300",
+              "7.8"
+            ],
+            [
+              "33000",
+              "5600",
+              "7.8"
+            ],
+            [
+              "34000",
+              "5900",
+              "7.9"
+            ],
+            [
+              "35000",
+              "6200",
+              "7.9"
+            ],
+            [
+              "36000",
+              "6500",
+              "7.9"
+            ],
+            [
+              "37000",
+              "6800",
+              "7.9"
+            ],
+            [
+              "38000",
+              "7100",
+              "7.9"
+            ],
+            [
+              "39000",
+              "7400",
+              "8.1"
+            ],
+            [
+              "40000",
+              "7700",
+              "8.2"
+            ],
+            [
+              "41000",
+              "8000",
+              "8.3"
+            ]
+          ],
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-13"
+          },
+          "conferido": false
+        },
+        {
+          "tipo": "fim",
+          "texto": "END",
+          "fonte": {
+            "doc": "QRH-2658",
+            "rev": 12,
+            "pagina": "EAP2-13"
+          },
+          "conferido": false
+        }
+      ]
+    }
+  ]
+}
