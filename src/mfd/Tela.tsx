@@ -44,7 +44,7 @@ function Pagina({ pagina }: { pagina: NonNullable<Visao<LinhaCadastrada>['pagina
       </header>
       <ul>
         {linhas.map((vista, i) => (
-          <Item key={i} vista={vista} />
+          <LinhaDaTela key={i} vista={vista} />
         ))}
       </ul>
       <footer>
@@ -59,7 +59,7 @@ function Pagina({ pagina }: { pagina: NonNullable<Visao<LinhaCadastrada>['pagina
   )
 }
 
-function Item({ vista }: { vista: LinhaVista<LinhaCadastrada> }) {
+function LinhaDaTela({ vista }: { vista: LinhaVista<LinhaCadastrada> }) {
   const { linha, marcada, selecionada, cor } = vista
   const elemento = useRef<HTMLLIElement>(null)
 
@@ -67,6 +67,14 @@ function Item({ vista }: { vista: LinhaVista<LinhaCadastrada> }) {
   useEffect(() => {
     if (selecionada) elemento.current?.scrollIntoView({ block: 'nearest' })
   }, [selecionada])
+
+  if (linha.tipo === 'nota') {
+    return (
+      <li className="nota" data-cor={cor}>
+        {linha.texto}
+      </li>
+    )
+  }
 
   return (
     <li
@@ -76,10 +84,13 @@ function Item({ vista }: { vista: LinhaVista<LinhaCadastrada> }) {
       data-marcada={marcada}
       data-selecionada={selecionada}
     >
-      <span className="caixa">{marcada && '✓'}</span>
-      <span>{linha.desafio}</span>
-      <span className="pontos" />
-      <span>{linha.resposta}</span>
+      <div>
+        <span className="caixa">{marcada && '✓'}</span>
+        <span>{linha.desafio}</span>
+        <span className="pontos" />
+        <span>{linha.resposta}</span>
+      </div>
+      {linha.detalhe && <p>{linha.detalhe}</p>}
     </li>
   )
 }

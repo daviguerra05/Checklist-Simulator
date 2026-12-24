@@ -1,5 +1,6 @@
 import { expect, type Page, test } from '@playwright/test'
 import beforeStart from '../../conteudo/before-start.json' with { type: 'json' }
+import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json' with { type: 'json' }
 
 const itens = beforeStart.linhas
 const controle = (page: Page, nome: string) => page.getByRole('button', { name: nome, exact: true })
@@ -9,13 +10,48 @@ const marcadas = (page: Page) => page.locator('[data-testid=linha][data-marcada=
 const fim = (page: Page) => page.getByTestId('fim')
 const nome = (indice: number) => itens[indice]!.desafio
 
+/** O FMS pequeno cobre o centro do grande: clica entre os dois. */
+async function clicarNoAnel(page: Page, button: 'left' | 'right') {
+  const caixa = (await controle(page, 'FMS grande').boundingBox())!
+  await page.mouse.click(caixa.x + caixa.width * 0.12, caixa.y + caixa.height / 2, { button })
+}
+
+/** Abre a página e escolhe BEFORE START, o segundo checklist do grupo. */
+async function abrirBeforeStart(page: Page) {
+  await controle(page, 'CHKLIST').click()
+  await page.keyboard.press('ArrowLeft')
+  await page.keyboard.press('ArrowDown')
+  await page.keyboard.press('Enter')
+  await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
+}
+
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
+})
+
+test('a inspeção de cabine inteira: a lista rola com o cursor e segue para BEFORE START', async ({
+  page,
+}) => {
+  await controle(page, 'CHKLIST').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText(inspecao.nome)
+  for (const linha of inspecao.linhas) {
+    if (linha.tipo !== 'item') continue
+    await expect(selecionada(page)).toContainText(linha.desafio!)
+    await expect(selecionada(page)).toBeInViewport({ ratio: 1 })
+    if (linha.detalhe) await expect(selecionada(page)).toContainText(linha.detalhe)
+    await controle(page, 'ENT').click()
+  }
+  await expect(fim(page)).toHaveText('GO TO NEXT CHECKLIST?')
+  await controle(page, 'ENT').click()
+  await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
 })
 
 test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
   await controle(page, 'CHKLIST').click()
+  await clicarNoAnel(page, 'right')
+  await controle(page, 'FMS pequeno').click()
+  await controle(page, 'ENT').click()
 
   await expect(page.getByTestId('campo-grupo')).toHaveText('Normal')
   await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
@@ -41,10 +77,10 @@ test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
 })
 
 test('knobs FMS por clique e pela roda do mouse', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   await controle(page, 'FMS pequeno').click()
   await expect(selecionada(page)).toContainText(nome(1))
-  await controle(page, 'FMS grande').click({ position: { x: 4, y: 40 } })
+  await clicarNoAnel(page, 'left')
   await expect(selecionada(page)).toContainText(nome(2))
   await controle(page, 'FMS pequeno').click({ button: 'right' })
   await expect(selecionada(page)).toContainText(nome(1))
@@ -67,7 +103,7 @@ test('knobs FMS por clique e pela roda do mouse', async ({ page }) => {
 })
 
 test('UNCHECK e CLR desmarcam', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   await controle(page, 'ENT').click()
   await controle(page, 'ENT').click()
   await expect(marcadas(page)).toHaveCount(2)
@@ -83,14 +119,14 @@ test('UNCHECK e CLR desmarcam', async ({ page }) => {
 })
 
 test('chegar ao fim com pendência avisa em amarelo', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   for (let i = 0; i < itens.length; i++) await controle(page, 'FMS pequeno').click()
   await expect(page.getByTestId('mensagem')).toHaveText('*CHECKLIST NOT FINISHED*')
   await expect(page.getByTestId('mensagem')).toHaveAttribute('data-cor', 'amarelo')
 })
 
 test('EXIT sai e CHKLIST volta ao último item', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   await controle(page, 'ENT').click()
   await controle(page, 'EXIT').click()
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
@@ -100,7 +136,7 @@ test('EXIT sai e CHKLIST volta ao último item', async ({ page }) => {
 })
 
 test('teclado: setas, Enter e Backspace', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   await page.keyboard.press('Enter')
   await expect(marcadas(page)).toHaveCount(1)
   await page.keyboard.press('ArrowUp')
@@ -114,7 +150,7 @@ test('teclado: setas, Enter e Backspace', async ({ page }) => {
 })
 
 test('RETURN e EMERGCY aparecem apagadas e não respondem', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
+  await abrirBeforeStart(page)
   for (const tecla of ['RETURN', 'EMERGCY']) {
     await expect(controle(page, tecla)).toHaveAttribute('aria-disabled', 'true')
     await controle(page, tecla).click({ force: true })
@@ -129,7 +165,7 @@ for (const [width, height] of [
 ] as const) {
   test(`o MFD inteiro cabe em ${width} x ${height}, com texto legível`, async ({ page }) => {
     await page.setViewportSize({ width, height })
-    await controle(page, 'CHKLIST').click()
+    await abrirBeforeStart(page)
     await expect(page.getByTestId('mfd')).toBeInViewport({ ratio: 1 })
     await expect(linhas(page).last()).toBeInViewport({ ratio: 1 })
     const texto = linhas(page).first()

@@ -8,14 +8,28 @@ const esquemaFonte = z.strictObject({
   pagina: texto,
 })
 
-// Por enquanto só "item": os outros tipos de linha entram quando um checklist os usar.
-// A ação na cabine entra com os painéis, na fase 3.
+// Os outros tipos de linha entram quando um checklist os usar.
 const esquemaItem = z.strictObject({
   tipo: z.literal('item'),
   desafio: texto,
   resposta: texto,
+  /** Texto do manual logo abaixo do item. */
+  detalhe: texto.optional(),
+  /**
+   * Controles da cabine que o item pede. Posição null: a que o voo exigir.
+   * Lista vazia: nada a acionar na cabine. Ausente: ainda não ligado (fase 4).
+   */
+  acoes: z.array(z.strictObject({ controle: texto, posicao: texto.nullable() })).optional(),
   motivo: texto.nullable(),
   memoria: z.boolean(),
+  fonte: esquemaFonte,
+  /** Só o usuário muda para true. */
+  conferido: z.boolean(),
+})
+
+const esquemaNota = z.strictObject({
+  tipo: z.literal('nota'),
+  texto,
   fonte: esquemaFonte,
   /** Só o usuário muda para true. */
   conferido: z.boolean(),
@@ -24,7 +38,7 @@ const esquemaItem = z.strictObject({
 export const esquemaChecklist = z.strictObject({
   id: texto,
   nome: texto,
-  linhas: z.array(esquemaItem).min(1),
+  linhas: z.array(z.discriminatedUnion('tipo', [esquemaItem, esquemaNota])).min(1),
 })
 
 export type ChecklistCadastrado = z.infer<typeof esquemaChecklist>

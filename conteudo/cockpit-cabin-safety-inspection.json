@@ -1,0 +1,629 @@
+{
+  "id": "cockpit-cabin-safety-inspection",
+  "nome": "COCKPIT/CABIN SAFETY INSPECTION",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Courtesy Light",
+      "resposta": "CHECK",
+      "acoes": [
+        {
+          "controle": "courtesy-light",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: The courtesy light check is only required for flights with landings after sunset.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Emergency Door Locking Pin",
+      "resposta": "REMOVE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Emergency Door",
+      "resposta": "SECURED AND LOCKED",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Water Barrier",
+      "resposta": "AS REQUIRED",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Documents, Manuals and Charts",
+      "resposta": "CHECK ON BOARD",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Maintenance Status",
+      "resposta": "CHECK",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Emergency Equipment",
+      "resposta": "CHECK",
+      "detalhe": "Verify Fire Extinguisher, Flashlight, First Aid Kit, and the following optional items, if installed: Protective Breathing Equipment (PBE), Smoke Goggles, Overwater Life Vest and Survival Kit.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Oxygen Bottle Valve Handle",
+      "resposta": "PUSH TO RESTORE",
+      "acoes": [
+        {
+          "controle": "oxygen-bottle",
+          "posicao": "PUSHED"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "SUPPLY CONTROL Knob",
+      "resposta": "PAX AUTO",
+      "acoes": [
+        {
+          "controle": "supply-control",
+          "posicao": "PAX AUTO"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Oxygen Mask Regulator",
+      "resposta": "CHECK 100%",
+      "acoes": [
+        {
+          "controle": "mask-regulator",
+          "posicao": "100%"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ELECTRICAL Panel",
+      "resposta": "CHECK",
+      "detalhe": "Check GEN 1 & 2 Switches and BUS TIE Knob in the AUTO position, set GPU Button as required and check BATT 1 & 2 Switches in the OFF position.",
+      "acoes": [
+        {
+          "controle": "gen-1",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "gen-2",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "bus-tie",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "gpu",
+          "posicao": null
+        },
+        {
+          "controle": "batt-1",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "batt-2",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "TEST Panel",
+      "resposta": "OFF",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Circuit Breakers",
+      "resposta": "CHECK",
+      "detalhe": "If any circuit breaker is not IN, investigate the cause prior to resetting.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FUEL PUMP 1 & 2 Switches",
+      "resposta": "AUTO",
+      "acoes": [
+        {
+          "controle": "fuel-pump-1",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "fuel-pump-2",
+          "posicao": "AUTO"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FUEL XFR Button",
+      "resposta": "PUSHED OUT",
+      "acoes": [
+        {
+          "controle": "fuel-xfr",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ELT Switch",
+      "resposta": "ARMED",
+      "acoes": [
+        {
+          "controle": "elt",
+          "posicao": "ARMED"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 1"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "PUSHER CUTOUT Button",
+      "resposta": "PUSHED OUT",
+      "acoes": [
+        {
+          "controle": "pusher-cutout",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "HYD PUMP Knob",
+      "resposta": "AUTO",
+      "acoes": [
+        {
+          "controle": "hyd-pump",
+          "posicao": "AUTO"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Gust Lock Pin",
+      "resposta": "REMOVE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Rudder Gust Lock",
+      "resposta": "RELEASE",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "HEATING Panel",
+      "resposta": "CHECK",
+      "detalhe": "Check WSHLD 1 & 2 Switches in the OFF position and ADS/AOA Knob in the AUTO position.",
+      "acoes": [
+        {
+          "controle": "wshld-1",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "wshld-2",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "ads-aoa",
+          "posicao": "AUTO"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ICE PROTECTION Panel",
+      "resposta": "CHECK",
+      "detalhe": "Check ENG 1 & 2 Switches and WINGSTAB Switch in the OFF position.",
+      "acoes": [
+        {
+          "controle": "ice-eng-1",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "ice-eng-2",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "wingstab",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "DN",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "DN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "PRESSURIZATION Panel",
+      "resposta": "CHECK",
+      "detalhe": "Check Pressurization MODE Switch in the AUTO position, BLEED Knob in the BOTH position and DUMP Button pushed out.",
+      "acoes": [
+        {
+          "controle": "press-mode",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "bleed",
+          "posicao": "BOTH"
+        },
+        {
+          "controle": "dump",
+          "posicao": "PUSHED OUT"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "AIR CONDITIONING Panel",
+      "resposta": "AS REQUIRED",
+      "acoes": [
+        {
+          "controle": "ckpt-fan",
+          "posicao": null
+        },
+        {
+          "controle": "cabin-fan",
+          "posicao": null
+        },
+        {
+          "controle": "air-mode",
+          "posicao": null
+        },
+        {
+          "controle": "ckpt-temp",
+          "posicao": null
+        },
+        {
+          "controle": "cabin-temp",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flaps Lever",
+      "resposta": "ZERO",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "0"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Parking Brake",
+      "resposta": "SET",
+      "acoes": [
+        {
+          "controle": "parking-brake",
+          "posicao": "SET"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: If parking brake pressure is suspected to be low, use wheel chocks to secure the airplane.",
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Start/Stop Knobs",
+      "resposta": "STOP",
+      "acoes": [
+        {
+          "controle": "start-stop-1",
+          "posicao": "STOP"
+        },
+        {
+          "controle": "start-stop-2",
+          "posicao": "STOP"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ENG FIRE EXTINGUISHER Panel",
+      "resposta": "CHECK",
+      "detalhe": "Check SHUTOFF 1 & 2 Buttons pushed out and BOTTLE Switch in the OFF position.",
+      "acoes": [
+        {
+          "controle": "shutoff-1",
+          "posicao": "PUSHED OUT"
+        },
+        {
+          "controle": "shutoff-2",
+          "posicao": "PUSHED OUT"
+        },
+        {
+          "controle": "bottle",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Seats and Belts",
+      "resposta": "CONDITION",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "AFM-2655-02",
+        "rev": 35,
+        "pagina": "3-01, p. 2"
+      },
+      "conferido": false
+    }
+  ]
+}

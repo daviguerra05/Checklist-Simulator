@@ -1,5 +1,5 @@
 import { useReducer } from 'react'
-import { dados } from './dados'
+import { cabineInicial, dados } from './dados'
 import { Mfd } from './mfd/Mfd'
 import { estadoInicial, executar } from './motor/motor'
 import type { Comando, Estado } from './motor/tipos'
@@ -8,7 +8,7 @@ import { ver } from './motor/ver'
 const reduzir = (estado: Estado, comando: Comando) => executar(dados, estado, comando)
 
 export function App() {
-  const [estado, enviar] = useReducer(reduzir, null, () => estadoInicial(dados, {}))
+  const [estado, enviar] = useReducer(reduzir, null, () => estadoInicial(dados, cabineInicial))
 
   return (
     <>

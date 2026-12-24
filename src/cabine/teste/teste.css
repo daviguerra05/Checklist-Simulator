@@ -1,0 +1,55 @@
+.teste {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+  color: #e8eaec;
+}
+
+.teste h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.teste h2 {
+  margin: 28px 0 0;
+  font-size: 16px;
+}
+
+.teste p {
+  margin: 4px 0 12px;
+  color: #a3a8ae;
+  font-size: 14px;
+}
+
+.teste-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.teste figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+  background: #1c1e20;
+  border: 1px solid #33373a;
+  border-radius: 8px;
+}
+
+.teste figcaption {
+  display: flex;
+  justify-content: space-between;
+  min-height: 18px;
+  padding: 8px 12px;
+  border-top: 1px solid #33373a;
+  font-size: 13px;
+}
+
+.teste figcaption span {
+  color: #62d63c;
+}
+
+.teste .aviso {
+  background: #15171a;
+}

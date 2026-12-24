@@ -3,6 +3,11 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   plugins: [react()],
+  build: {
+    rolldownOptions: {
+      input: ['index.html', 'controles.html'],
+    },
+  },
   test: {
     include: ['src/**/*.test.{ts,tsx}', 'testes/unidade/**/*.test.{ts,tsx}'],
   },

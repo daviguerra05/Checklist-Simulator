@@ -1,9 +1,11 @@
-import { expect, test } from 'vitest'
+import { describe, expect, test } from 'vitest'
 import beforeStart from '../../conteudo/before-start.json'
+import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json'
 import { esquemaChecklist } from '../../conteudo/esquema'
+import { montarDados, paineis } from '../../src/dados'
 
-test('BEFORE START segue o esquema', () => {
-  expect(() => esquemaChecklist.parse(beforeStart)).not.toThrow()
+test.each([beforeStart, inspecao])('$nome segue o esquema', (checklist) => {
+  expect(() => esquemaChecklist.parse(checklist)).not.toThrow()
 })
 
 test('linha sem fonte, com campo desconhecido ou resposta vazia é recusada', () => {
@@ -13,4 +15,24 @@ test('linha sem fonte, com campo desconhecido ou resposta vazia é recusada', ()
   expect(com({ ...linha, fonte: undefined }).success).toBe(false)
   expect(com({ ...linha, respondidoPor: 'FICTÍCIO' }).success).toBe(false)
   expect(com({ ...linha, resposta: '' }).success).toBe(false)
+})
+
+describe('ligação dos itens com a cabine', () => {
+  const comAcao = (controle: string, posicao: string | null) => {
+    const { acoes: _, ...item } = { acoes: null, ...beforeStart.linhas[0]! }
+    const linhas = [{ ...item, acoes: [{ controle, posicao }] }]
+    return () => montarDados([esquemaChecklist.parse({ ...beforeStart, linhas })], paineis)
+  }
+
+  test('controle ou posição inexistente gera erro, e por isso quebra o build', () => {
+    expect(comAcao('batt-1', 'ON')).not.toThrow()
+    expect(comAcao('gpu', null)).not.toThrow()
+    expect(comAcao('nao-existe', null)).toThrow('nao-existe')
+    expect(comAcao('batt-1', 'AUTO')).toThrow('AUTO')
+  })
+
+  test('todo item da inspeção diz o que pede na cabine', () => {
+    const itens = esquemaChecklist.parse(inspecao).linhas.filter((l) => l.tipo === 'item')
+    expect(itens.filter((i) => !i.acoes)).toEqual([])
+  })
 })

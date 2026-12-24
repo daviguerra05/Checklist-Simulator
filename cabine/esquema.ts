@@ -32,6 +32,8 @@ const esquemaControle = z
     eixo: z.literal('horizontal').optional(),
     /** Curso da alavanca, em % da altura do painel. */
     curso: porcentagem.optional(),
+    /** Desenho do punho. O de barra trava girando, como o do parking brake. */
+    forma: z.enum(['redondo', 'barra']).optional(),
   })
   .refine((c) => new Set(c.posicoes).size === c.posicoes.length, 'Posição repetida')
   .refine(
@@ -39,6 +41,7 @@ const esquemaControle = z
     'Mola com posição inexistente',
   )
   .refine((c) => (c.tipo === 'alavanca') === (c.curso !== undefined), 'Curso é só da alavanca')
+  .refine((c) => (c.tipo === 'punho') === (c.forma !== undefined), 'Forma é só do punho')
 
 export const esquemaPainel = z.strictObject({
   id: texto,

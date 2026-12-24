@@ -1,0 +1,204 @@
+/* Medidas na escala do painel: 1500 na largura da cabine. */
+
+.controle {
+  --metal: #d5d8da;
+  --preto: #0c0d0e;
+  --gravado: #eef0f1;
+  user-select: none;
+}
+
+.controle text {
+  fill: var(--gravado);
+  font: 600 3.4px 'Arial Narrow', Arial, sans-serif;
+  dominant-baseline: central;
+}
+
+.controle .nome {
+  font-size: 3.8px;
+  text-anchor: middle;
+  cursor: pointer;
+}
+
+.controle .nome:hover {
+  text-decoration: underline;
+}
+
+.controle .marca {
+  pointer-events: none;
+}
+
+.controle .marca.centro {
+  text-anchor: middle;
+}
+
+.controle .marca.fim {
+  text-anchor: end;
+}
+
+.controle .acionavel {
+  cursor: pointer;
+  touch-action: none;
+}
+
+.controle .alvo {
+  fill: transparent;
+  stroke: none;
+}
+
+.controle .aro,
+.controle .moldura {
+  fill: var(--preto);
+  stroke: #b9bdc0;
+  stroke-width: 0.8;
+}
+
+.controle .furo {
+  fill: #000000;
+  stroke: #54585b;
+  stroke-width: 0.5;
+}
+
+.controle .ponto {
+  fill: var(--gravado);
+}
+
+/* Chave */
+
+.controle .haste {
+  fill: #9a9ea1;
+}
+
+.controle .ponta {
+  fill: var(--metal);
+  stroke: #7c8083;
+  stroke-width: 0.4;
+}
+
+.controle .haste,
+.controle .ponta,
+.controle .giro,
+.controle .punho,
+.controle .capa path,
+.controle .manopla,
+.controle .tecla-redonda,
+.controle .tecla-quadrada {
+  transition: transform 130ms ease-out;
+}
+
+/* Knob */
+
+.controle .saia {
+  fill: #17191a;
+  stroke: #4c5053;
+  stroke-width: 0.5;
+}
+
+.controle .pega {
+  fill: #34383b;
+  stroke: #0a0a0a;
+  stroke-width: 0.4;
+}
+
+.controle .indice {
+  stroke: var(--gravado);
+  stroke-width: 1.1;
+}
+
+/* Botões */
+
+.controle .tecla-redonda {
+  fill: #5a5f63;
+  stroke: #85898c;
+  stroke-width: 0.4;
+}
+
+.controle .tecla-quadrada > rect:first-child {
+  fill: #2b2e31;
+  stroke: #61666a;
+  stroke-width: 0.5;
+}
+
+.controle [data-dentro='true'] {
+  transform: scale(0.86);
+}
+
+.controle .barra {
+  fill: #ffffff;
+  opacity: 0;
+}
+
+.controle [data-dentro='true'] .barra {
+  opacity: 1;
+}
+
+.controle .capa {
+  transform-origin: 0 -9.5px;
+}
+
+.controle .capa path {
+  fill: #e01b1b;
+  stroke: #7d0b0b;
+  stroke-width: 0.4;
+  transform-origin: 0 -9.5px;
+}
+
+/* Aberta, a capa vira para cima da dobradiça e deixa o botão livre. */
+.controle .capa[data-aberta='true'] {
+  transform: scaleY(-0.32);
+}
+
+/* Alavanca */
+
+.controle .trilho {
+  fill: #000000;
+  stroke: #45494c;
+  stroke-width: 0.5;
+}
+
+.controle .manopla {
+  cursor: grab;
+}
+
+.controle .manopla:active {
+  cursor: grabbing;
+}
+
+.controle .manopla rect {
+  fill: #a4abb2;
+  stroke: #595f64;
+  stroke-width: 0.5;
+}
+
+.controle .manopla line {
+  stroke: #5d6368;
+  stroke-width: 0.7;
+}
+
+/* Punho */
+
+.controle .punho circle {
+  fill: #2f3336;
+  stroke: #72777b;
+  stroke-width: 0.6;
+}
+
+.controle .punho rect {
+  fill: #e01b1b;
+  stroke: #7d0b0b;
+  stroke-width: 0.5;
+}
+
+.controle .punho[data-puxado='true'] {
+  filter: drop-shadow(1.4px 2.4px 1px #000000);
+  transform: scale(1.18);
+}
+
+.controle .punho[data-forma='barra'][data-puxado='true'] {
+  transform: scale(1.12) rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .controle * {
+    transition: none !important;
+  }
+}
