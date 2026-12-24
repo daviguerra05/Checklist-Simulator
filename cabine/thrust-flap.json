@@ -1,0 +1,17 @@
+{
+  "id": "thrust-flap",
+  "nome": "THRUST LEVERS, FLAP, PARKING BRAKE",
+  "regiao": "pedestal",
+  "x": 676,
+  "y": 1125,
+  "largura": 149,
+  "altura": 192,
+  "conferido": false,
+  "controles": [
+    { "id": "thrust-1", "nome": "THRUST LEVER 1", "tipo": "alavanca", "x": 21, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42 },
+    { "id": "thrust-2", "nome": "THRUST LEVER 2", "tipo": "alavanca", "x": 39, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42 },
+    { "id": "flap", "nome": "FLAP", "tipo": "alavanca", "x": 82, "y": 38, "posicoes": ["0", "1", "2", "3", "FULL"], "curso": 34 },
+    { "id": "to-config", "nome": "T/O CONFIG", "tipo": "botao", "x": 89, "y": 68, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "parking-brake", "nome": "PARKING BRAKE", "tipo": "punho", "x": 81, "y": 88, "posicoes": ["RELEASED", "SET"] }
+  ]
+}

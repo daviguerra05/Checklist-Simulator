@@ -1,0 +1,14 @@
+{
+  "id": "test",
+  "nome": "TEST",
+  "regiao": "console-esquerdo",
+  "x": 84,
+  "y": 1190,
+  "largura": 127,
+  "altura": 125,
+  "conferido": false,
+  "controles": [
+    { "id": "test", "nome": "TEST", "tipo": "knob", "x": 50, "y": 48, "posicoes": ["FIRE", "ANN", "OFF", "STALL PROT", "ICE DET"] },
+    { "id": "test-start", "nome": "START", "tipo": "botao", "x": 18, "y": 82, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } }
+  ]
+}

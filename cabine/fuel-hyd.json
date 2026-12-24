@@ -1,0 +1,19 @@
+{
+  "id": "fuel-hyd",
+  "nome": "FUEL, SIGNS/OUTLET, ELT, PUSHER, HYD PUMP",
+  "regiao": "painel-principal",
+  "x": 243,
+  "y": 900,
+  "largura": 155,
+  "altura": 73,
+  "conferido": false,
+  "controles": [
+    { "id": "fuel-pump-1", "nome": "PUMP 1", "tipo": "chave", "x": 15, "y": 32, "posicoes": ["ON", "AUTO", "OFF"] },
+    { "id": "fuel-xfr", "nome": "XFR", "tipo": "botao", "x": 34, "y": 32, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "fuel-pump-2", "nome": "PUMP 2", "tipo": "chave", "x": 51, "y": 32, "posicoes": ["ON", "AUTO", "OFF"] },
+    { "id": "pusher-cutout", "nome": "CUTOUT", "tipo": "botao", "x": 80, "y": 32, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "signs-outlet", "nome": "SIGNS/OUTLET", "tipo": "chave", "x": 14, "y": 74, "posicoes": ["PED-BELTS/OFF", "BELTS/ON", "OFF/ON"] },
+    { "id": "elt", "nome": "ELT", "tipo": "chave", "x": 46, "y": 74, "posicoes": ["ON", "ARMED", "TEST/RESET"] },
+    { "id": "hyd-pump", "nome": "HYD PUMP", "tipo": "knob", "x": 80, "y": 78, "posicoes": ["OFF", "AUTO", "ON"] }
+  ]
+}

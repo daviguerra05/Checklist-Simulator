@@ -1,0 +1,13 @@
+{
+  "id": "courtesy-light",
+  "nome": "COURTESY LIGHT",
+  "regiao": "console-esquerdo",
+  "x": 56,
+  "y": 1840,
+  "largura": 38,
+  "altura": 61,
+  "conferido": false,
+  "controles": [
+    { "id": "courtesy-light", "nome": "COURTESY LIGHT", "tipo": "chave", "x": 47, "y": 47, "posicoes": ["ON", "OFF"], "eixo": "horizontal" }
+  ]
+}

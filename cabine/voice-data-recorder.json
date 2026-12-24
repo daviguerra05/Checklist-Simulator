@@ -1,0 +1,13 @@
+{
+  "id": "voice-data-recorder",
+  "nome": "VOICE/DATA RECORDER",
+  "regiao": "console-esquerdo",
+  "x": 85,
+  "y": 1621,
+  "largura": 56,
+  "altura": 95,
+  "conferido": false,
+  "controles": [
+    { "id": "voice-data-recorder", "nome": "VOICE/DATA RECORDER", "tipo": "chave", "x": 50, "y": 84, "posicoes": ["TEST HOLD 5 SEC", "NEUTRO", "CVR ERASE"], "mola": { "TEST HOLD 5 SEC": "NEUTRO", "CVR ERASE": "NEUTRO" } }
+  ]
+}

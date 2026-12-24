@@ -1,0 +1,23 @@
+{
+  "id": "engine-trim",
+  "nome": "ENG FIRE EXTINGUISHER, START/STOP, IGNITION, TRIM",
+  "regiao": "pedestal",
+  "x": 670,
+  "y": 979,
+  "largura": 162,
+  "altura": 121,
+  "conferido": false,
+  "controles": [
+    { "id": "shutoff-1", "nome": "SHUTOFF 1", "tipo": "botao-protegido", "x": 18, "y": 24, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "bottle", "nome": "BOTTLE", "tipo": "chave", "x": 35, "y": 23, "posicoes": ["DISCH", "OFF"] },
+    { "id": "shutoff-2", "nome": "SHUTOFF 2", "tipo": "botao-protegido", "x": 53, "y": 24, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "start-stop-1", "nome": "ENGINE START/STOP 1", "tipo": "knob", "x": 18, "y": 55, "posicoes": ["STOP", "RUN", "START"], "mola": { "START": "RUN" } },
+    { "id": "start-stop-2", "nome": "ENGINE START/STOP 2", "tipo": "knob", "x": 53, "y": 55, "posicoes": ["STOP", "RUN", "START"], "mola": { "START": "RUN" } },
+    { "id": "ignition-1", "nome": "ENG IGNITION 1", "tipo": "chave", "x": 18, "y": 82, "posicoes": ["ON", "AUTO", "OFF"] },
+    { "id": "ignition-2", "nome": "ENG IGNITION 2", "tipo": "chave", "x": 53, "y": 82, "posicoes": ["ON", "AUTO", "OFF"] },
+    { "id": "yaw-trim", "nome": "YAW", "tipo": "chave", "x": 81, "y": 15, "posicoes": ["LEFT", "NEUTRO", "RIGHT"], "eixo": "horizontal", "mola": { "LEFT": "NEUTRO", "RIGHT": "NEUTRO" } },
+    { "id": "roll-trim", "nome": "ROLL", "tipo": "knob", "x": 81, "y": 35, "posicoes": ["LWD", "NEUTRO", "RWD"], "mola": { "LWD": "NEUTRO", "RWD": "NEUTRO" } },
+    { "id": "pitch-bkp", "nome": "PITCH BKP", "tipo": "chave", "x": 87, "y": 61, "posicoes": ["DN", "NEUTRO", "UP"], "mola": { "DN": "NEUTRO", "UP": "NEUTRO" } },
+    { "id": "pitch-mode", "nome": "MODE", "tipo": "chave", "x": 77, "y": 83, "posicoes": ["BKP", "OFF"] }
+  ]
+}

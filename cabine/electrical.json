@@ -1,0 +1,19 @@
+{
+  "id": "electrical",
+  "nome": "ELECTRICAL",
+  "regiao": "console-esquerdo",
+  "x": 84,
+  "y": 1323,
+  "largura": 127,
+  "altura": 128,
+  "conferido": false,
+  "controles": [
+    { "id": "gen-1", "nome": "GEN 1", "tipo": "chave", "x": 16, "y": 20, "posicoes": ["AUTO", "OFF"] },
+    { "id": "gpu", "nome": "GPU", "tipo": "botao", "x": 49, "y": 20, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "gen-2", "nome": "GEN 2", "tipo": "chave", "x": 82, "y": 20, "posicoes": ["AUTO", "OFF"] },
+    { "id": "bus-tie", "nome": "BUS TIE", "tipo": "knob", "x": 49, "y": 52, "posicoes": ["1 OPEN", "AUTO", "2 OPEN"] },
+    { "id": "batt-1", "nome": "BATT 1", "tipo": "chave", "x": 16, "y": 77, "posicoes": ["ON", "OFF"] },
+    { "id": "elec-emer", "nome": "ELEC EMER", "tipo": "botao-protegido", "x": 49, "y": 77, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "batt-2", "nome": "BATT 2", "tipo": "chave", "x": 82, "y": 77, "posicoes": ["ON", "OFF"] }
+  ]
+}

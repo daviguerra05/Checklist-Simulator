@@ -1,0 +1,22 @@
+{
+  "id": "press-air",
+  "nome": "PRESSURIZATION, AIR CONDITIONING",
+  "regiao": "painel-principal",
+  "x": 848,
+  "y": 900,
+  "largura": 155,
+  "altura": 73,
+  "conferido": false,
+  "controles": [
+    { "id": "press-mode", "nome": "MODE", "tipo": "chave", "x": 14, "y": 31, "posicoes": ["MAN", "AUTO"] },
+    { "id": "bleed", "nome": "BLEED", "tipo": "knob", "x": 30, "y": 34, "posicoes": ["OFF VENT", "1", "BOTH", "2"] },
+    { "id": "cabin-alt", "nome": "CABIN ALT", "tipo": "chave", "x": 14, "y": 70, "posicoes": ["UP", "NEUTRO", "DN"], "mola": { "UP": "NEUTRO", "DN": "NEUTRO" } },
+    { "id": "dump", "nome": "DUMP", "tipo": "botao-protegido", "x": 30, "y": 69, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "ckpt-fan", "nome": "CKPT FAN", "tipo": "chave", "x": 51, "y": 31, "posicoes": ["HI", "MED", "LO"] },
+    { "id": "cabin-fan", "nome": "CABIN FAN", "tipo": "chave", "x": 67, "y": 31, "posicoes": ["HI", "MED", "LO"] },
+    { "id": "air-mode", "nome": "MODE", "tipo": "chave", "x": 83, "y": 31, "posicoes": ["MAN", "AUTO", "OFF"] },
+    { "id": "ckpt-temp", "nome": "CKPT TEMP", "tipo": "knob", "x": 51, "y": 70, "posicoes": ["C", "H"] },
+    { "id": "cabin-temp", "nome": "CABIN TEMP", "tipo": "knob", "x": 67, "y": 70, "posicoes": ["C", "H"] },
+    { "id": "air-temp", "nome": "TEMP", "tipo": "chave", "x": 83, "y": 70, "posicoes": ["H", "NEUTRO", "C"], "mola": { "H": "NEUTRO", "C": "NEUTRO" } }
+  ]
+}

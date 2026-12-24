@@ -1,0 +1,13 @@
+{
+  "id": "audio-jacks",
+  "nome": "AUDIO JACKS",
+  "regiao": "console-esquerdo",
+  "x": 102,
+  "y": 1777,
+  "largura": 81,
+  "altura": 87,
+  "conferido": false,
+  "controles": [
+    { "id": "mask-mic", "nome": "MASK MIC", "tipo": "chave", "x": 74, "y": 77, "posicoes": ["ON", "OFF"], "eixo": "horizontal" }
+  ]
+}

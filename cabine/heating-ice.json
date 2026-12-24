@@ -1,0 +1,22 @@
+{
+  "id": "heating-ice",
+  "nome": "HEATING, TAWS, ICE PROTECTION",
+  "regiao": "painel-principal",
+  "x": 501,
+  "y": 900,
+  "largura": 153,
+  "altura": 73,
+  "conferido": false,
+  "controles": [
+    { "id": "wshld-1", "nome": "WSHLD 1", "tipo": "chave", "x": 14, "y": 32, "posicoes": ["ON", "OFF"] },
+    { "id": "wshld-2", "nome": "WSHLD 2", "tipo": "chave", "x": 31, "y": 32, "posicoes": ["ON", "OFF"] },
+    { "id": "ads-aoa", "nome": "ADS/AOA", "tipo": "knob", "x": 47, "y": 35, "posicoes": ["OFF", "AUTO", "ON"] },
+    { "id": "gs-inhib", "nome": "G/S INHIB", "tipo": "botao", "x": 15, "y": 76, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "flap-ovrd", "nome": "FLAP OVRD", "tipo": "botao-protegido", "x": 31, "y": 76, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "terr-inhib", "nome": "TERR INHIB", "tipo": "botao", "x": 47, "y": 76, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
+    { "id": "ice-eng-1", "nome": "ENG 1", "tipo": "chave", "x": 68, "y": 32, "posicoes": ["ON", "OFF"] },
+    { "id": "ice-eng-2", "nome": "ENG 2", "tipo": "chave", "x": 85, "y": 32, "posicoes": ["ON", "OFF"] },
+    { "id": "wingstab", "nome": "WINGSTAB", "tipo": "chave", "x": 68, "y": 71, "posicoes": ["ON", "OFF"] },
+    { "id": "insp-light", "nome": "INSP LIGHT", "tipo": "chave", "x": 85, "y": 71, "posicoes": ["ON", "OFF"] }
+  ]
+}

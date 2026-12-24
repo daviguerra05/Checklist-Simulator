@@ -1,0 +1,15 @@
+{
+  "id": "ldg-gear",
+  "nome": "LDG GEAR",
+  "regiao": "painel-principal",
+  "x": 669,
+  "y": 900,
+  "largura": 50,
+  "altura": 73,
+  "conferido": false,
+  "controles": [
+    { "id": "ldg-gear", "nome": "LDG GEAR", "tipo": "alavanca", "x": 48, "y": 42, "posicoes": ["UP", "DN"], "curso": 30 },
+    { "id": "dn-lck-rel", "nome": "DN LCK REL", "tipo": "botao", "x": 13, "y": 65, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "wrn-inhib", "nome": "WRN INHIB", "tipo": "botao", "x": 83, "y": 86, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } }
+  ]
+}

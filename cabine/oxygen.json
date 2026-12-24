@@ -1,0 +1,14 @@
+{
+  "id": "oxygen",
+  "nome": "OXYGEN",
+  "regiao": "console-esquerdo",
+  "x": 84,
+  "y": 1557,
+  "largura": 127,
+  "altura": 56,
+  "conferido": false,
+  "controles": [
+    { "id": "supply-control", "nome": "SUPPLY CONTROL", "tipo": "knob", "x": 26, "y": 54, "posicoes": ["CREW ONLY", "PAX AUTO", "PAX OVRD"] },
+    { "id": "oxygen-bottle", "nome": "PULL TO CUTOUT / PUSH TO RESTORE", "tipo": "punho", "x": 71, "y": 49, "posicoes": ["PUSHED", "PULLED"] }
+  ]
+}

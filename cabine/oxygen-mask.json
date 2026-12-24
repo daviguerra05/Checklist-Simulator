@@ -1,0 +1,14 @@
+{
+  "id": "oxygen-mask",
+  "nome": "OXYGEN MASK",
+  "regiao": "console-esquerdo",
+  "x": 84,
+  "y": 1454,
+  "largura": 127,
+  "altura": 97,
+  "conferido": false,
+  "controles": [
+    { "id": "mask-regulator", "nome": "REGULATOR", "tipo": "knob", "x": 50, "y": 53, "posicoes": ["NORM", "100%", "EMER"] },
+    { "id": "mask-test", "nome": "TEST/RESET", "tipo": "botao", "x": 71, "y": 8, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } }
+  ]
+}
