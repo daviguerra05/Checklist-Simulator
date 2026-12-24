@@ -1,0 +1,51 @@
+import type { Checklist, Dados, Estado, Grupo, Local, Tecla } from './tipos'
+
+// Perguntas sobre dados e estado, usadas por executar e por ver.
+
+export function grupoDe(dados: Dados, local: Local): Grupo {
+  const grupo = dados.grupos.find((g) => g.id === local.grupo)
+  if (!grupo) throw new Error(`Grupo inexistente: ${local.grupo}`)
+  return grupo
+}
+
+export function checklistDe(dados: Dados, local: Local): Checklist {
+  const checklist = grupoDe(dados, local).checklists.find((c) => c.id === local.checklist)
+  if (!checklist) throw new Error(`Checklist inexistente: ${local.checklist}`)
+  return checklist
+}
+
+/** Fora da emergência, o campo GROUP só oferece grupos normais; dentro dela, só os de emergência. */
+export function gruposDoCampo(dados: Dados, local: Local): readonly Grupo[] {
+  const { emergencia } = grupoDe(dados, local)
+  return dados.grupos.filter((g) => g.emergencia === emergencia)
+}
+
+export function indicesDosItens(checklist: Checklist): readonly number[] {
+  return checklist.linhas.flatMap((linha, i) => (linha.tipo === 'item' ? [i] : []))
+}
+
+export function marcadosDe(estado: Estado, checklist: Checklist): readonly number[] {
+  return estado.marcados[checklist.id] ?? []
+}
+
+export function completo(checklist: Checklist, marcados: readonly number[]): boolean {
+  return indicesDosItens(checklist).every((i) => marcados.includes(i))
+}
+
+/** null no último checklist do grupo. */
+export function proximoChecklist(dados: Dados, local: Local): Checklist | null {
+  const { checklists } = grupoDe(dados, local)
+  const atual = checklists.findIndex((c) => c.id === local.checklist)
+  return checklists[atual + 1] ?? null
+}
+
+export function teclasDisponiveis(dados: Dados, estado: Estado): Record<Tecla, boolean> {
+  const { aberta, local, retorno } = estado
+  return {
+    CHKLIST: !aberta && dados.cartao === 'valido',
+    CHECK: aberta && local.cursor.em === 'item',
+    RETURN: aberta && retorno !== null,
+    EXIT: aberta,
+    EMERGCY: aberta && dados.grupos.some((g) => g.emergencia),
+  }
+}
