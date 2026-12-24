@@ -19,7 +19,13 @@ const COR_DA_LINHA: Partial<Record<TipoLinha, Cor>> = {
 /** Calcula o que a tela mostra. */
 export function ver<L extends Linha>(dados: Dados<L>, estado: Estado): Visao<L> {
   const teclas = teclasDisponiveis(dados, estado)
-  return { teclas, pagina: estado.aberta ? verPagina(dados, estado) : null }
+  const sinotico = estado.sistemas?.sinotico ?? null
+  return {
+    teclas,
+    sistemas: estado.sistemas !== null,
+    sinotico,
+    pagina: estado.aberta && !sinotico ? verPagina(dados, estado) : null,
+  }
 }
 
 function verPagina<L extends Linha>(dados: Dados<L>, estado: Estado): Visao<L>['pagina'] {

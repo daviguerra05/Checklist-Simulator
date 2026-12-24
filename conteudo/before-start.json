@@ -6,6 +6,20 @@
       "tipo": "item",
       "desafio": "Oxygen Mask Flow and Microphone",
       "resposta": "CKD",
+      "acoes": [
+        {
+          "controle": "mask-mic",
+          "posicao": "ON"
+        },
+        {
+          "controle": "mask-test",
+          "posicao": "PUSHED IN"
+        },
+        {
+          "controle": "mask-mic",
+          "posicao": "OFF"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -19,6 +33,16 @@
       "tipo": "item",
       "desafio": "Fire Protection",
       "resposta": "CKD",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "FIRE"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -32,6 +56,16 @@
       "tipo": "item",
       "desafio": "Annunciator",
       "resposta": "CKD",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "ANN"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -45,6 +79,16 @@
       "tipo": "item",
       "desafio": "Stall Protection",
       "resposta": "CKD",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "STALL PROT"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -58,6 +102,12 @@
       "tipo": "item",
       "desafio": "TEST Panel",
       "resposta": "OFF",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "OFF"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -71,6 +121,12 @@
       "tipo": "item",
       "desafio": "SIGNS/OUTLET Switch",
       "resposta": "BELTS/ON",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": "BELTS/ON"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -84,6 +140,20 @@
       "tipo": "item",
       "desafio": "External Lights",
       "resposta": "AS REQ",
+      "acoes": [
+        {
+          "controle": "ldg-taxi",
+          "posicao": null
+        },
+        {
+          "controle": "nav",
+          "posicao": null
+        },
+        {
+          "controle": "strobe",
+          "posicao": null
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -97,6 +167,7 @@
       "tipo": "item",
       "desafio": "SPD Selector Knob (if applicable)",
       "resposta": "MAN",
+      "acoes": [],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -110,6 +181,8 @@
       "tipo": "item",
       "desafio": "Fuel Quantity and Balance",
       "resposta": "CKD",
+      "acoes": [],
+      "consulta": "FUEL",
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -123,6 +196,8 @@
       "tipo": "item",
       "desafio": "Oxygen Pressure for Dispatch",
       "resposta": "CKD",
+      "acoes": [],
+      "consulta": "STATUS",
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -136,6 +211,16 @@
       "tipo": "item",
       "desafio": "ENG IGNITION Switches",
       "resposta": "AUTO",
+      "acoes": [
+        {
+          "controle": "ignition-1",
+          "posicao": "AUTO"
+        },
+        {
+          "controle": "ignition-2",
+          "posicao": "AUTO"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -149,6 +234,16 @@
       "tipo": "item",
       "desafio": "Thrust Levers",
       "resposta": "IDLE",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -162,6 +257,12 @@
       "tipo": "item",
       "desafio": "Parking Brake",
       "resposta": "SET",
+      "acoes": [
+        {
+          "controle": "parking-brake",
+          "posicao": "SET"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {
@@ -175,6 +276,8 @@
       "tipo": "item",
       "desafio": "Doors",
       "resposta": "CLOSED",
+      "acoes": [],
+      "consulta": "STATUS",
       "motivo": null,
       "memoria": false,
       "fonte": {

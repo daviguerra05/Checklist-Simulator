@@ -23,7 +23,7 @@
         "rev": 7,
         "pagina": "3-00, p. 8"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -42,7 +42,7 @@
         "rev": 7,
         "pagina": "3-00, p. 8"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -61,7 +61,7 @@
         "rev": 7,
         "pagina": "3-00, p. 8"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -75,7 +75,7 @@
         "rev": 7,
         "pagina": "3-00, p. 8"
       },
-      "conferido": false
+      "conferido": true
     },
     {
       "tipo": "item",
@@ -89,7 +89,7 @@
         "rev": 7,
         "pagina": "3-00, p. 8"
       },
-      "conferido": false
+      "conferido": true
     }
   ]
 }

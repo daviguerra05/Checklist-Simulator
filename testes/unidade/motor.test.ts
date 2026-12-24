@@ -277,16 +277,56 @@ describe('EXIT e a volta ao último item', () => {
     expect(fazer(fora, tecla('CHKLIST'))).toEqual(antes)
   })
 
-  test('com a página fechada, só CHKLIST responde', () => {
+  test('com a página fechada, só CHKLIST e SYSTEM respondem', () => {
     const fora = fazer(abrir(), tecla('EXIT'))
-    expect(ver(dados, fora).teclas).toEqual({
-      CHKLIST: true,
-      CHECK: false,
-      RETURN: false,
-      EXIT: false,
-      EMERGCY: false,
-    })
+    const respondem = Object.entries(ver(dados, fora).teclas).filter(([, responde]) => responde)
+    expect(respondem.map(([t]) => t).sort()).toEqual(['CHKLIST', 'SYSTEM'])
     expect(fazer(fora, ENT, CLR, CHECK, PEQUENO_DESCE, GRANDE_SOBE, tecla('EMERGCY'))).toEqual(fora)
+  })
+})
+
+describe('páginas de sistemas (guia Garmin 190-00728-04, p. 24 e 98)', () => {
+  const sistemas = (e: Estado) => fazer(e, tecla('SYSTEM'))
+  const sinotico = (e: Estado) => ver(dados, e).sinotico
+
+  test('SYSTEM troca as teclas, e STATUS ou FUEL abre a página', () => {
+    const e = sistemas(estadoInicial(dados, cabine))
+    expect(ver(dados, e)).toMatchObject({ sistemas: true, sinotico: null })
+    expect(sinotico(fazer(e, tecla('FUEL')))).toBe('FUEL')
+    expect(sinotico(fazer(e, tecla('FUEL'), tecla('STATUS')))).toBe('STATUS')
+  })
+
+  test('STATUS e FUEL só respondem depois de SYSTEM', () => {
+    expect(fazer(abrir(), tecla('FUEL'))).toEqual(abrir())
+    expect(ver(dados, abrir()).teclas).toMatchObject({ STATUS: false, FUEL: false, BACK: false })
+  })
+
+  test.each([
+    ['BACK', tecla('BACK')],
+    ['CLR', CLR],
+    ['FMS grande', GRANDE_DESCE],
+  ])('%s sai da página e volta ao checklist, no mesmo item', (_nome, sair) => {
+    const antes = fazer(abrir(), ENT)
+    const lendo = fazer(antes, tecla('SYSTEM'), tecla('FUEL'))
+    expect(ver(dados, lendo).pagina).toBeNull()
+    expect(fazer(lendo, sair)).toEqual(antes)
+  })
+
+  test('CHKLIST volta direto ao checklist, no mesmo item', () => {
+    const antes = fazer(abrir(), ENT)
+    expect(fazer(antes, tecla('SYSTEM'), tecla('STATUS'), tecla('CHKLIST'))).toEqual(antes)
+  })
+
+  test('o FMS pequeno percorre as páginas e para nas pontas', () => {
+    const e = fazer(sistemas(abrir()), PEQUENO_DESCE)
+    expect(sinotico(e)).toBe('STATUS')
+    expect(sinotico(fazer(e, PEQUENO_SOBE))).toBe('STATUS')
+    expect(sinotico(fazer(e, PEQUENO_DESCE, PEQUENO_DESCE, PEQUENO_DESCE))).toBe('FUEL')
+  })
+
+  test('lendo uma página de sistema, ENT e CHECK não marcam item', () => {
+    const lendo = fazer(abrir(), tecla('SYSTEM'), tecla('FUEL'))
+    expect(fazer(lendo, ENT, CHECK)).toEqual(lendo)
   })
 })
 

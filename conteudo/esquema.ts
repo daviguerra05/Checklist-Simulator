@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { SINOTICOS } from '../src/motor/tipos'
 
 const texto = z.string().trim().min(1)
 
@@ -17,9 +18,11 @@ const esquemaItem = z.strictObject({
   detalhe: texto.optional(),
   /**
    * Controles da cabine que o item pede. Posição null: a que o voo exigir.
-   * Lista vazia: nada a acionar na cabine. Ausente: ainda não ligado (fase 4).
+   * Lista vazia: nada a acionar na cabine.
    */
-  acoes: z.array(z.strictObject({ controle: texto, posicao: texto.nullable() })).optional(),
+  acoes: z.array(z.strictObject({ controle: texto, posicao: texto.nullable() })),
+  /** Página do MFD em que se lê o item. */
+  consulta: z.enum(SINOTICOS).optional(),
   motivo: texto.nullable(),
   memoria: z.boolean(),
   fonte: esquemaFonte,

@@ -8,7 +8,18 @@ import {
   proximoChecklist,
   teclasDisponiveis,
 } from './consultas'
-import type { Cabine, Checklist, Comando, Cursor, Dados, Estado, Grupo, Local, Tecla } from './tipos'
+import {
+  type Cabine,
+  type Checklist,
+  type Comando,
+  type Cursor,
+  type Dados,
+  type Estado,
+  type Grupo,
+  type Local,
+  SINOTICOS,
+  type Tecla,
+} from './tipos'
 
 /** Página fechada, no primeiro item do primeiro checklist normal. */
 export function estadoInicial(dados: Dados, cabine: Cabine): Estado {
@@ -24,6 +35,7 @@ export function estadoInicial(dados: Dados, cabine: Cabine): Estado {
 
   return {
     aberta: false,
+    sistemas: null,
     local: abrirChecklist(grupo, primeiroChecklist(grupo)),
     retorno: null,
     marcados: {},
@@ -38,6 +50,7 @@ export function executar(dados: Dados, estado: Estado, comando: Comando): Estado
     return { ...estado, cabine: { ...estado.cabine, [comando.controle]: comando.posicao } }
   }
   if (comando.tipo === 'tecla') return apertarTecla(dados, estado, comando.tecla)
+  if (estado.sistemas) return girarNosSistemas(estado, comando)
   if (!estado.aberta) return estado
 
   switch (comando.tipo) {
@@ -50,12 +63,34 @@ export function executar(dados: Dados, estado: Estado, comando: Comando): Estado
   }
 }
 
+/**
+ * No nível de SYSTEM, o FMS pequeno percorre as páginas; o grande e CLR saem, como BACK
+ * (guia Garmin 190-00728-04, p. 98).
+ */
+function girarNosSistemas(estado: Estado, comando: Comando): Estado {
+  if (comando.tipo === 'clr') return { ...estado, sistemas: null }
+  if (comando.tipo !== 'fms') return estado
+  if (comando.knob === 'grande') return { ...estado, sistemas: null }
+
+  const atual = estado.sistemas?.sinotico
+  const indice = atual ? SINOTICOS.indexOf(atual) + comando.giro : 0
+  const sinotico = SINOTICOS[indice]
+  return sinotico ? { ...estado, sistemas: { sinotico } } : estado
+}
+
 function apertarTecla(dados: Dados, estado: Estado, tecla: Tecla): Estado {
   if (!teclasDisponiveis(dados, estado)[tecla]) return estado
 
   switch (tecla) {
+    case 'SYSTEM':
+      return { ...estado, sistemas: { sinotico: null } }
+    case 'STATUS':
+    case 'FUEL':
+      return { ...estado, sistemas: { sinotico: tecla } }
+    case 'BACK':
+      return { ...estado, sistemas: null }
     case 'CHKLIST':
-      return { ...estado, aberta: true }
+      return { ...estado, aberta: true, sistemas: null }
     case 'EXIT':
       return { ...estado, aberta: false }
     case 'CHECK':

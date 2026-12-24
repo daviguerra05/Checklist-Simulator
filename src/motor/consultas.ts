@@ -40,12 +40,17 @@ export function proximoChecklist(dados: Dados, local: Local): Checklist | null {
 }
 
 export function teclasDisponiveis(dados: Dados, estado: Estado): Record<Tecla, boolean> {
-  const { aberta, local, retorno } = estado
+  const { aberta, sistemas, local, retorno } = estado
+  const noChecklist = aberta && !sistemas
   return {
-    CHKLIST: !aberta && dados.cartao === 'valido',
-    CHECK: aberta && local.cursor.em === 'item',
-    RETURN: aberta && retorno !== null,
-    EXIT: aberta,
-    EMERGCY: aberta && dados.grupos.some((g) => g.emergencia),
+    CHKLIST: !noChecklist && dados.cartao === 'valido',
+    CHECK: noChecklist && local.cursor.em === 'item',
+    RETURN: noChecklist && retorno !== null,
+    EXIT: noChecklist,
+    EMERGCY: noChecklist && dados.grupos.some((g) => g.emergencia),
+    SYSTEM: !sistemas,
+    BACK: !!sistemas,
+    STATUS: !!sistemas,
+    FUEL: !!sistemas,
   }
 }

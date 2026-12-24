@@ -46,6 +46,10 @@ export type Cursor =
   /** GO TO NEXT CHECKLIST? ou EXIT CHECKLISTS? */
   | { readonly em: 'fim' }
 
+/** Páginas de sistemas que o simulador mostra, na ordem das teclas do MFD. */
+export const SINOTICOS = ['STATUS', 'FUEL'] as const
+export type Sinotico = (typeof SINOTICOS)[number]
+
 export type Local = {
   readonly grupo: string
   readonly checklist: string
@@ -57,6 +61,11 @@ export type Cabine = Readonly<Record<string, string>>
 export type Estado = {
   /** Página de checklist na tela. */
   readonly aberta: boolean
+  /**
+   * Nível de teclas aberto por SYSTEM, por cima da página atual. null: fora dele.
+   * `sinotico` é a página de sistema na tela, ainda null logo depois de SYSTEM.
+   */
+  readonly sistemas: { readonly sinotico: Sinotico | null } | null
   /** Mantido após EXIT: é a volta ao último item. */
   readonly local: Local
   /** Para onde RETURN volta. Só existe dentro da emergência. */
@@ -69,7 +78,15 @@ export type Estado = {
 
 // Comandos: tudo o que o usuário, ou a Demonstração, pode fazer.
 
-export type Tecla = 'CHKLIST' | 'CHECK' | 'RETURN' | 'EXIT' | 'EMERGCY'
+export type Tecla =
+  | 'CHKLIST'
+  | 'CHECK'
+  | 'RETURN'
+  | 'EXIT'
+  | 'EMERGCY'
+  | 'SYSTEM'
+  | 'BACK'
+  | Sinotico
 
 export type Comando =
   | { readonly tipo: 'fms'; readonly knob: 'grande' | 'pequeno'; readonly giro: 1 | -1 }
@@ -93,7 +110,11 @@ export type LinhaVista<L extends Linha = Linha> = {
 export type Visao<L extends Linha = Linha> = {
   /** Teclas que respondem agora. */
   readonly teclas: Readonly<Record<Tecla, boolean>>
-  /** null com a página de checklist fechada. */
+  /** Nível de teclas de SYSTEM. */
+  readonly sistemas: boolean
+  /** Página de sistema na tela. */
+  readonly sinotico: Sinotico | null
+  /** null com a página de checklist fechada ou atrás de uma página de sistema. */
   readonly pagina: {
     readonly grupo: { readonly nome: string; readonly selecionado: boolean }
     readonly checklist: { readonly nome: string; readonly selecionado: boolean }

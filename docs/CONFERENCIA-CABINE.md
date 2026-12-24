@@ -35,4 +35,6 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 | ELT em TEST/RESET volta ao soltar? | Não volta | |
 | PARKING BRAKE: puxa e gira 90° para travar? | Puxa e gira | |
 | INSP LIGHT fica no painel ICE PROTECTION? | Sim | |
+| No MFD, SYSTEM leva a STATUS e FUEL, e BACK volta? | Sim, como no guia Garmin | |
+| O título dessas páginas é SYSTEM - STATUS e SYSTEM - FUEL? | Sim, deduzido do pôster | |
 | Falta algum controle que você usa nos checklists? | | |

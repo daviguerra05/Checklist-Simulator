@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import type { LinhaCadastrada } from '../../conteudo/esquema'
 import type { LinhaVista, Visao } from '../motor/tipos'
+import { Sinotico } from './Sinotico'
 import type { TeclaDaTela } from './teclas'
 
 type Props = {
@@ -11,8 +12,11 @@ type Props = {
 export function Tela({ visao, teclas }: Props) {
   return (
     <div className="tela">
-      <div className="tela-titulo">{visao.pagina && '✓LST - CHECKLIST'}</div>
-      <div className="tela-corpo">{visao.pagina && <Pagina pagina={visao.pagina} />}</div>
+      <div className="tela-titulo">{visao.sinotico ? `SYSTEM - ${visao.sinotico}` : visao.pagina && '✓LST - CHECKLIST'}</div>
+      <div className="tela-corpo">
+        {visao.pagina && <Pagina pagina={visao.pagina} />}
+        {visao.sinotico && <Sinotico qual={visao.sinotico} />}
+      </div>
       <div className="tela-teclas">
         {teclas.map((t, i) => (
           <span key={i} data-apagada={t?.apagada}>

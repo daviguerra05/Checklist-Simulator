@@ -151,6 +151,32 @@ test('teclado: setas, Enter e Backspace', async ({ page }) => {
   await expect(page.getByTestId('campo-checklist')).toHaveAttribute('data-selecionado', 'true')
 })
 
+test('lê FUEL e STATUS por SYSTEM e volta ao mesmo item do checklist', async ({ page }) => {
+  await abrirBeforeStart(page)
+  await controle(page, 'ENT').click()
+
+  await controle(page, 'SYSTEM').click()
+  await controle(page, 'FUEL').click()
+  const sinotico = page.getByTestId('sinotico')
+  await expect(sinotico).toContainText('TOTAL')
+  await expect(sinotico).toContainText('1000')
+  await expect(sinotico.getByText('500')).toHaveCount(2)
+
+  await controle(page, 'STATUS').click()
+  await expect(sinotico).toContainText('OXY')
+  await expect(sinotico).toContainText('DOORS')
+  await expect(page.getByTestId('oxy')).toHaveAttribute('data-cor', 'verde')
+
+  await controle(page, 'CHKLIST').click()
+  await expect(selecionada(page)).toContainText(nome(1))
+  await expect(marcadas(page)).toHaveCount(1)
+
+  await controle(page, 'SYSTEM').click()
+  await controle(page, 'FUEL').click()
+  await controle(page, 'BACK').click()
+  await expect(selecionada(page)).toContainText(nome(1))
+})
+
 test('RETURN e EMERGCY aparecem apagadas e não respondem', async ({ page }) => {
   await abrirBeforeStart(page)
   for (const tecla of ['RETURN', 'EMERGCY']) {

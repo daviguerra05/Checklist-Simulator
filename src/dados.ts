@@ -24,7 +24,7 @@ export function montarDados(
   for (const { id, linhas } of checklists) {
     for (const linha of linhas) {
       if (linha.tipo !== 'item') continue
-      for (const { controle, posicao } of linha.acoes ?? []) {
+      for (const { controle, posicao } of linha.acoes) {
         const posicoes = controles[controle]
         const erro = `${id}, "${linha.desafio}"`
         if (!posicoes) throw new Error(`${erro}: controle inexistente, ${controle}`)
@@ -61,7 +61,7 @@ export const cabineInicial: Cabine = Object.fromEntries(
     .flatMap((p) => p.controles)
     .map(({ id, tipo, posicoes, mola = {} }) => {
       const pedida = inspecao.linhas
-        .flatMap((l) => (l.tipo === 'item' ? (l.acoes ?? []) : []))
+        .flatMap((l) => (l.tipo === 'item' ? l.acoes : []))
         .find((a) => a.controle === id)?.posicao
       const fixas = posicoes.filter((p) => !mola[p])
       const repouso = tipo.startsWith('botao') ? fixas[0]! : fixas[fixas.length - 1]!
