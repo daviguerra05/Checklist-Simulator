@@ -1,0 +1,115 @@
+.visoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 8px 12px 28px;
+  color: #e8eaec;
+  font-size: 14px;
+}
+
+.visoes header,
+.visoes nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: center;
+}
+
+.visoes strong {
+  min-width: 170px;
+  font-size: 17px;
+}
+
+.visoes span {
+  color: #a3a8ae;
+}
+
+.visoes button {
+  padding: 7px 12px;
+  background: #2b2e31;
+  border: 1px solid #54595e;
+  border-radius: 6px;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.visoes button:hover {
+  border-color: #9aa0a6;
+}
+
+.visoes button[aria-pressed='true'] {
+  background: #e8eaec;
+  color: #15171a;
+}
+
+.visoes-plana {
+  width: min(100%, (100vh - 90px) * 1100 / 1560);
+  margin: 0 auto;
+}
+
+.cena-moldura {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.cena {
+  position: relative;
+  flex: 1;
+  container-type: size;
+  overflow: hidden;
+  background: #0d0f11;
+  border-radius: 10px;
+  user-select: none;
+}
+
+/* cqh é medido pela .cena, então a perspectiva fica nesta camada interna. */
+.lente {
+  position: absolute;
+  inset: 0;
+  perspective: var(--foco);
+  transition: perspective 350ms ease-in-out;
+}
+
+/* O olho fica na origem do mundo: a cena recua a mesma distância focal da perspectiva. */
+.mundo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-style: preserve-3d;
+  transition: transform 350ms ease-in-out;
+}
+
+.superficie {
+  position: absolute;
+  overflow: visible;
+}
+
+.superficie .corpo {
+  fill: #34383c;
+  stroke: #4c5156;
+  stroke-width: 2;
+}
+
+.superficie .tela-apagada {
+  fill: #0a0b0c;
+  stroke: #50555a;
+  stroke-width: 2;
+}
+
+.superficie .chapa-vazia {
+  fill: #1b1d1f;
+  stroke: #4a4e52;
+  stroke-width: 0.8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mundo {
+    transition: none;
+  }
+}
