@@ -53,24 +53,13 @@ Depois de instalado, funciona sem internet.
 
 ## Usar no tablet
 
-O tablet e o computador precisam estar na mesma rede Wi-Fi.
+O simulador já abre em `0.0.0.0`, ou seja, aceita outros aparelhos da mesma rede Wi-Fi.
 
-1. Gere a versão final:
+1. No computador, rode `npm run dev`, como acima.
+2. No tablet, abra o endereço que aparece em `Network`, por exemplo `http://192.168.0.10:5173`.
 
-   ```powershell
-   npm run build
-   ```
-
-2. Abra para a rede:
-
-   ```powershell
-   npx vite preview --host
-   ```
-
-3. No tablet, abra o endereço que aparece em `Network`, por exemplo `http://192.168.0.10:4173`.
-
-Se o Windows perguntar sobre o firewall, permita só em redes privadas.
-**Não use `npm run dev -- --host`:** nesse modo, quem estiver na rede consegue abrir os PDFs dos manuais.
+Se o Windows perguntar sobre o firewall, permita só em redes privadas. Evite usar em Wi-Fi público: qualquer
+pessoa na rede consegue abrir o simulador, que traz texto dos manuais. Os PDFs e o pôster ficam bloqueados.
 
 ## Como treinar
 
