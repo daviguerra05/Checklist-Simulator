@@ -7,7 +7,11 @@ Treino pessoal de checklists: você lê o item no MFD, acha a chave na cabine, a
 ## Jeito mais fácil
 
 No Windows, com o Node.js instalado, dê dois cliques em `abrir-simulador.bat`, na pasta do projeto.
-Ele instala o que faltar, inicia o simulador e abre o navegador. Para fechar, feche a janela preta.
+Ele busca a versão nova no GitHub, instala o que faltar, inicia o simulador e abre o navegador.
+Para fechar, feche a janela preta.
+
+Sem internet, ou se a versão nova conflitar com algo que você mudou na pasta, ele avisa e abre a versão atual.
+Para buscar atualizações, a pasta precisa ter sido baixada com `git clone`, como abaixo, e não em ZIP.
 
 Se o Windows mostrar um aviso de segurança, confira se o arquivo veio deste projeto antes de permitir.
 
@@ -29,7 +33,7 @@ node -v
 
 ## Instalar (só na primeira vez)
 
-1. Baixe o projeto. O repositório é privado, então o Git pode pedir seu login do GitHub:
+1. Baixe o projeto:
 
    ```powershell
    git clone https://github.com/daviguerra05/Checklist-Simulator.git
@@ -113,6 +117,8 @@ O histórico dos treinos fica só no navegador em que você treinou.
 | Erro depois de atualizar o projeto | Rode `npm install` de novo |
 
 ## Atualizar
+
+O `abrir-simulador.bat` já faz isso ao abrir. Para fazer à mão:
 
 ```powershell
 git pull
