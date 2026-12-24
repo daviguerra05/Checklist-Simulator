@@ -32,126 +32,11 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
-    },
-    {
-      "tipo": "item",
-      "desafio": "Fire Protection",
-      "resposta": "CKD",
-      "acoes": [
-        {
-          "controle": "test",
-          "posicao": "FIRE"
-        },
-        {
-          "controle": "test-start",
-          "posicao": "PUSHED IN"
-        }
-      ],
-      "motivo": {
-        "texto": "Testar a proteção contra fogo no solo, porque em voo não dá.",
-        "trecho": "It is not possible to test the systems in flight.",
-        "fonte": {
-          "doc": "SOP-4590",
-          "rev": 7,
-          "pagina": "3-00, p. 41"
-        },
-        "conferido": false
-      },
-      "memoria": false,
-      "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
-      },
-      "conferido": true
-    },
-    {
-      "tipo": "item",
-      "desafio": "Annunciator",
-      "resposta": "CKD",
-      "acoes": [
-        {
-          "controle": "test",
-          "posicao": "ANN"
-        },
-        {
-          "controle": "test-start",
-          "posicao": "PUSHED IN"
-        }
-      ],
-      "motivo": {
-        "texto": "Ver se todas as luzes dos botões acendem.",
-        "trecho": "All push buttons illuminate.",
-        "fonte": {
-          "doc": "SOP-4590",
-          "rev": 7,
-          "pagina": "3-00, p. 40"
-        },
-        "conferido": false
-      },
-      "memoria": false,
-      "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
-      },
-      "conferido": true
-    },
-    {
-      "tipo": "item",
-      "desafio": "Stall Protection",
-      "resposta": "CKD",
-      "acoes": [
-        {
-          "controle": "test",
-          "posicao": "STALL PROT"
-        },
-        {
-          "controle": "test-start",
-          "posicao": "PUSHED IN"
-        }
-      ],
-      "motivo": {
-        "texto": "Confirmar que o aviso de estol soa e o pusher atua.",
-        "trecho": "Aural \"STALL, STALL\" sounds three times and the stick pusher actuates.",
-        "fonte": {
-          "doc": "SOP-4590",
-          "rev": 7,
-          "pagina": "3-00, p. 41"
-        },
-        "conferido": false
-      },
-      "memoria": false,
-      "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
-      },
-      "conferido": true
-    },
-    {
-      "tipo": "item",
-      "desafio": "TEST Panel",
-      "resposta": "OFF",
-      "acoes": [
-        {
-          "controle": "test",
-          "posicao": "OFF"
-        }
-      ],
-      "motivo": null,
-      "memoria": false,
-      "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
-      },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -166,16 +51,16 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
       "desafio": "External Lights",
-      "resposta": "AS REQ",
+      "resposta": "AS REQUIRED",
       "acoes": [
         {
           "controle": "ldg-taxi",
@@ -193,25 +78,11 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
-    },
-    {
-      "tipo": "item",
-      "desafio": "SPD Selector Knob (if applicable)",
-      "resposta": "MAN",
-      "acoes": [],
-      "motivo": null,
-      "memoria": false,
-      "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 42"
-      },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -231,11 +102,11 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -255,11 +126,63 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 9"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "TEST Panel",
+      "resposta": "TEST",
+      "acoes": [
+        {
+          "controle": "test",
+          "posicao": "FIRE"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        },
+        {
+          "controle": "test",
+          "posicao": "ANN"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        },
+        {
+          "controle": "test",
+          "posicao": "STALL PROT"
+        },
+        {
+          "controle": "test-start",
+          "posicao": "PUSHED IN"
+        },
+        {
+          "controle": "test",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": {
+        "texto": "Testar fogo, luzes e estol no solo, porque em voo não dá.",
+        "trecho": "It is not possible to test the systems in flight.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 41"
+        },
+        "conferido": false
+      },
+      "memoria": false,
+      "fonte": {
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
+      },
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -278,11 +201,11 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 10"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -301,11 +224,11 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 10"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -320,11 +243,11 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 10"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
@@ -344,11 +267,11 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 10"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     }
   ]
 }

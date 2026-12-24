@@ -28,10 +28,8 @@ A mesma linha pode aparecer em mais de uma etapa.
 | COCKPIT/CABIN SAFETY INSPECTION | ENG FIRE EXTINGUISHER Panel |
 | COCKPIT/CABIN SAFETY INSPECTION | Seats and Belts |
 | POWER UP | BATT 1 & 2 Switches |
-| BEFORE START | TEST Panel |
 | BEFORE START | SIGNS/OUTLET Switch |
 | BEFORE START | External Lights |
-| BEFORE START | SPD Selector Knob (if applicable) |
 | BEFORE START | ENG IGNITION Switches |
 | BEFORE START | Thrust Levers |
 | BEFORE START | Parking Brake |
@@ -68,3 +66,6 @@ A mesma linha pode aparecer em mais de uma etapa.
 | LEAVING THE AIRPLANE | Oxygen Bottle Valve Handle |
 | LEAVING THE AIRPLANE | BATT 1 & 2 Switches |
 | LEAVING THE AIRPLANE | Gust Lock Pin |
+| TURBULENT AIR PENETRATION | SIGNS/OUTLET Switch |
+| TURBULENT AIR PENETRATION | - At or below 28000 ft |
+| TURBULENT AIR PENETRATION | - Above 28000 ft |

@@ -19,16 +19,16 @@
       "motivo": null,
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 8"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
-      "desafio": "GPU Button (if applicable)",
-      "resposta": "AS REQ",
+      "desafio": "GPU Button",
+      "resposta": "AS REQUIRED",
       "acoes": [
         {
           "controle": "gpu",
@@ -47,16 +47,16 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 8"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
-      "desafio": "VOICE/DATA RECORDER",
-      "resposta": "TEST",
+      "desafio": "CVDR Panel (if operative)",
+      "resposta": "CKD",
       "acoes": [
         {
           "controle": "voice-data-recorder",
@@ -75,16 +75,17 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 8"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
       "desafio": "Transponder/TCAS II (if applicable)",
-      "resposta": "AS REQ",
+      "resposta": "CKD",
+      "detalhe": "Verify transponder in ALT mode and TCAS II in STBY mode.",
       "acoes": [],
       "motivo": {
         "texto": "Deixar o transponder em ALT onde o ADS-B Out é exigido.",
@@ -98,15 +99,15 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 8"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     },
     {
       "tipo": "item",
-      "desafio": "Electronic Check List",
+      "desafio": "Electronic Checklist (if operative)",
       "resposta": "CKD",
       "acoes": [],
       "motivo": {
@@ -121,11 +122,11 @@
       },
       "memoria": false,
       "fonte": {
-        "doc": "SOP-4590",
-        "rev": 7,
-        "pagina": "3-00, p. 8"
+        "doc": "QRH-2658",
+        "rev": 12,
+        "pagina": "NP1-2"
       },
-      "conferido": true
+      "conferido": false
     }
   ]
 }

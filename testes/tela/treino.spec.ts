@@ -129,7 +129,7 @@ test('Motivo: três opções, com o trecho do manual depois da resposta', async 
   await escolher(page, 'POWER UP')
   await botao(page, 'Motivo').click()
   await botao(page, 'Começar').click()
-  await expect(page.getByTestId('pergunta')).toContainText('GPU Button (if applicable): AS REQ')
+  await expect(page.getByTestId('pergunta')).toContainText('GPU Button: AS REQUIRED')
   for (let i = 0; i < 4; i++) {
     await expect(page.locator('.opcoes button')).toHaveCount(3)
     await expect(page.getByTestId('resposta')).toHaveCount(0)

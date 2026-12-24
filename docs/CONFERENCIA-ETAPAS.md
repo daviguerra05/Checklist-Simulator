@@ -44,30 +44,26 @@ As já conferidas com o PDF têm "sim" na coluna PDF.
 
 | Visto | Item | Resposta | Fonte | PDF |
 | --- | --- | --- | --- | --- |
-| [ ] | BATT 1 & 2 Switches | ON | SOP-4590 rev. 7, 3-00, p. 8 | sim |
-| [ ] | GPU Button (if applicable) | AS REQ | SOP-4590 rev. 7, 3-00, p. 8 | sim |
-| [ ] | VOICE/DATA RECORDER | TEST | SOP-4590 rev. 7, 3-00, p. 8 | sim |
-| [ ] | Transponder/TCAS II (if applicable) | AS REQ | SOP-4590 rev. 7, 3-00, p. 8 | sim |
-| [ ] | Electronic Check List | CKD | SOP-4590 rev. 7, 3-00, p. 8 | sim |
+| [ ] | BATT 1 & 2 Switches | ON | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | GPU Button | AS REQUIRED | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | CVDR Panel (if operative) | CKD | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Transponder/TCAS II (if applicable)<br>Verify transponder in ALT mode and TCAS II in STBY mode. | CKD | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Electronic Checklist (if operative) | CKD | QRH-2658 rev. 12, NP1-2 |  |
 
 ## BEFORE START
 
 | Visto | Item | Resposta | Fonte | PDF |
 | --- | --- | --- | --- | --- |
-| [ ] | Oxygen Mask Flow and Microphone | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | Fire Protection | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | Annunciator | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | Stall Protection | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | TEST Panel | OFF | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | SIGNS/OUTLET Switch | BELTS/ON | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | External Lights | AS REQ | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | SPD Selector Knob (if applicable) | MAN | SOP-4590 rev. 7, 3-00, p. 42 | sim |
-| [ ] | Fuel Quantity and Balance | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | Oxygen Pressure for Dispatch | CKD | SOP-4590 rev. 7, 3-00, p. 9 | sim |
-| [ ] | ENG IGNITION Switches | AUTO | SOP-4590 rev. 7, 3-00, p. 10 | sim |
-| [ ] | Thrust Levers | IDLE | SOP-4590 rev. 7, 3-00, p. 10 | sim |
-| [ ] | Parking Brake | SET | SOP-4590 rev. 7, 3-00, p. 10 | sim |
-| [ ] | Doors | CLOSED | SOP-4590 rev. 7, 3-00, p. 10 | sim |
+| [ ] | Oxygen Mask Flow and Microphone | CKD | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | SIGNS/OUTLET Switch | BELTS/ON | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | External Lights | AS REQUIRED | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Fuel Quantity and Balance | CKD | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Oxygen Pressure for Dispatch | CKD | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | TEST Panel | TEST | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | ENG IGNITION Switches | AUTO | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Thrust Levers | IDLE | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Parking Brake | SET | QRH-2658 rev. 12, NP1-2 |  |
+| [ ] | Doors | CLOSED | QRH-2658 rev. 12, NP1-2 |  |
 
 ## AFTER START
 
@@ -179,3 +175,15 @@ As já conferidas com o PDF têm "sim" na coluna PDF.
 | [ ] | BATT 1 & 2 Switches | OFF | AFM-2655-02 rev. 35, 3-03, p. 3 |  |
 | [ ] | Gust Lock Pin | INSTALL | AFM-2655-02 rev. 35, 3-03, p. 3 |  |
 | [ ] | Rudder Gust Lock | LOCK | AFM-2655-02 rev. 35, 3-03, p. 3 |  |
+
+## TURBULENT AIR PENETRATION
+
+| Visto | Item | Resposta | Fonte | PDF |
+| --- | --- | --- | --- | --- |
+| [ ] | SIGNS/OUTLET Switch | PED-BELTS/OFF | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | *Set the airspeed as follows:* | | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | - At or below 28000 ft | 230 KIAS | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | - Above 28000 ft | 230 KIAS/0.59 M | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | *Set thrust for penetration and avoid large thrust variations. Set trim for target speed and do not change it.* | | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | *Use attitude indicator as the primary instrument. Allow altitude and airspeed to vary and maintain attitude. Avoid abrupt and large control inputs.* | | QRH-2658 rev. 12, NP1-6 |  |
+| [ ] | *NOTE: Do not extend flap except for approach and landing.* | | QRH-2658 rev. 12, NP1-6 |  |
