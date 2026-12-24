@@ -12,7 +12,16 @@
           "posicao": null
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Garantir a luz de cortesia para quem pousa depois do pôr do sol.",
+        "trecho": "The courtesy light check is only required for flights with landings after sunset.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 1"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -64,7 +73,16 @@
       "desafio": "Water Barrier",
       "resposta": "AS REQUIRED",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "A barreira é obrigatória com um só piloto ou em voo sobre a água.",
+        "trecho": "It must be installed for single pilot operation or if the flight is going to be conducted over water.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 19"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -78,7 +96,16 @@
       "desafio": "Documents, Manuals and Charts",
       "resposta": "CHECK ON BOARD",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que todos os documentos exigidos estão a bordo.",
+        "trecho": "Check all required documents on board",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 19"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -107,7 +134,16 @@
       "resposta": "CHECK",
       "detalhe": "Verify Fire Extinguisher, Flashlight, First Aid Kit, and the following optional items, if installed: Protective Breathing Equipment (PBE), Smoke Goggles, Overwater Life Vest and Survival Kit.",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Saber que o equipamento de emergência existe, está em ordem e no lugar certo.",
+        "trecho": "Check for availability, status and proper location of the following equipments",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 20"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -126,7 +162,16 @@
           "posicao": "PUSHED"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Liberar o oxigênio para o sistema de distribuição.",
+        "trecho": "Push oxygen supply handle to restore oxygen distribution.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 20"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -238,7 +283,16 @@
       "resposta": "CHECK",
       "detalhe": "If any circuit breaker is not IN, investigate the cause prior to resetting.",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Um disjuntor aberto indica um problema, que se investiga antes de rearmar.",
+        "trecho": "If any circuit breaker is not IN, investigate the cause prior to resetting.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 1"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -365,7 +419,16 @@
       "desafio": "Rudder Gust Lock",
       "resposta": "RELEASE",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Destravar o leme, que fica preso com o avião estacionado.",
+        "trecho": "Pull the control wheel backwards to unlock the rudder gust lock.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 22"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -541,7 +604,16 @@
           "posicao": "SET"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Manter o avião preso no solo.",
+        "trecho": "If parking brake pressure is suspected to be low, use wheel chocks to secure the airplane.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 2"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

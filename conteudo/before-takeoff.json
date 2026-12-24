@@ -13,7 +13,16 @@
           "posicao": "PUSHED IN"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Descobrir, ainda no solo, se algo está fora da configuração de decolagem.",
+        "trecho": "If any other announcement is heard, the airplane is out of the normal configuration and must be properly configured prior to takeoff.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 51"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

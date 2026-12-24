@@ -39,7 +39,16 @@
           "posicao": null
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Apagar as luzes externas que já não são necessárias.",
+        "trecho": "RSP turns off the unnecessary external lights.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 65"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -54,7 +63,16 @@
       "resposta": "AS REQUIRED",
       "detalhe": "For operations requiring ADS-B Out, the transponder should be in ALT mode.",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Deixar o transponder em ALT onde o ADS-B Out é exigido.",
+        "trecho": "For operations requiring ADS-B Out, the transponder should be in ALT mode.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-03, p. 3"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

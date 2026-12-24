@@ -7,6 +7,9 @@ type Props = {
   paineis: readonly Painel[]
   posicoes: Readonly<Record<string, string>>
   aoMover: (controle: string, posicao: string) => void
+  aoConferir?: (controle: string) => void
+  /** Só na Demonstração: ilumina o controle e amplia o painel dele. */
+  destaque?: string | null
 }
 
 /** Trecho da cabine que aparece, na escala dos JSON de painel. O lado direito não tem controles. */
@@ -14,9 +17,11 @@ const VISTA = { x: -20, y: 365, largura: 1100, altura: 1560 }
 const MARGEM = 10
 const AMPLIACAO_MAXIMA = 8.5
 
-export function Cabine({ paineis, posicoes, aoMover }: Props) {
+export function Cabine({ paineis, posicoes, aoMover, aoConferir, destaque }: Props) {
   const [ampliado, setAmpliado] = useState<string | null>(null)
-  const painel = paineis.find((p) => p.id === ampliado)
+  const painel =
+    paineis.find((p) => p.controles.some((c) => c.id === destaque)) ??
+    paineis.find((p) => p.id === ampliado)
 
   useEffect(() => {
     const fechar = (e: KeyboardEvent) => e.key === 'Escape' && setAmpliado(null)
@@ -52,7 +57,13 @@ export function Cabine({ paineis, posicoes, aoMover }: Props) {
       ))}
       {painel && (
         <g key={painel.id} className="ampliado" data-testid="ampliado" style={ampliar(painel)}>
-          <PainelDaCabine painel={painel} posicoes={posicoes} aoMover={aoMover} />
+          <PainelDaCabine
+            painel={painel}
+            posicoes={posicoes}
+            aoMover={aoMover}
+            aoConferir={aoConferir}
+            destaque={destaque}
+          />
         </g>
       )}
     </svg>

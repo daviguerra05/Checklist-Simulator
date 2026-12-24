@@ -9,6 +9,16 @@ const esquemaFonte = z.strictObject({
   pagina: texto,
 })
 
+/** Por que o item existe. Sem trecho de manual que o sustente, o motivo é null. */
+const esquemaMotivo = z.strictObject({
+  texto,
+  /** Literal, no idioma do manual. */
+  trecho: texto,
+  fonte: esquemaFonte,
+  /** Só o usuário muda para true. */
+  conferido: z.boolean(),
+})
+
 const esquemaItem = z.strictObject({
   tipo: z.literal('item'),
   desafio: texto,
@@ -22,7 +32,7 @@ const esquemaItem = z.strictObject({
   acoes: z.array(z.strictObject({ controle: texto, posicao: texto.nullable() })),
   /** Página do MFD em que se lê o item. */
   consulta: z.enum(SINOTICOS).optional(),
-  motivo: texto.nullable(),
+  motivo: esquemaMotivo.nullable(),
   memoria: z.boolean(),
   fonte: esquemaFonte,
   /** Só o usuário muda para true. */

@@ -46,7 +46,16 @@
       "resposta": "CHECK",
       "acoes": [],
       "consulta": "ELEC",
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que cada bateria tem a tensão mínima.",
+        "trecho": "EACH BATTERY VOLTAGE MUST BE AT LEAST 23.8 VOLTS.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 9"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -99,7 +108,16 @@
       "desafio": "Altimeters (pilots and IESI)",
       "resposta": "SET & X-CHECK",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Todos os altímetros com o mesmo ajuste de pressão, conferidos entre si.",
+        "trecho": "Set altimeters barometric pressure and cross check.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 49"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -140,7 +158,16 @@
       "desafio": "AFCS Control Unit",
       "resposta": "SET",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Deixar a proa da pista e a altitude de saída prontas antes de decolar.",
+        "trecho": "It is recommended to set the heading bug to the runway heading on the HDG SEL, and the departure altitude on the ALT SEL.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 48"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -155,7 +182,16 @@
       "resposta": "SET",
       "detalhe": "Set transponder CODE and Flight ID.\nFor operations requiring ADS-B Out, the transponder should be in ALT mode.",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Deixar o transponder em ALT onde o ADS-B Out é exigido.",
+        "trecho": "For operations requiring ADS-B Out, the transponder should be in ALT mode.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 9"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -169,7 +205,16 @@
       "desafio": "Takeoff Speeds (V1, VR, V2, VFS)",
       "resposta": "SET",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Ter na tela as velocidades calculadas para esta pista.",
+        "trecho": "Set speed bugs for V1, VR, V2 and VFS as per runway analysis.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 48"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -194,7 +239,16 @@
       "resposta": "SET",
       "detalhe": "OAT SET\nATR ON OR OFF",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Informar a temperatura e a reserva automática de potência para a decolagem.",
+        "trecho": "Set outside air temperature and automatic thrust reserve (ON or OFF)",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 48"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -208,7 +262,16 @@
       "desafio": "Landing Field Elevation",
       "resposta": "SET",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Informar a elevação do aeródromo de pouso.",
+        "trecho": "Enter manually or use the flight plan data.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 48"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -254,7 +317,16 @@
           "posicao": null
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que os três compensadores funcionam nos dois sentidos.",
+        "trecho": "Verify that Roll, Yaw and Pitch (NORM and BKP) trims are operating properly in both directions.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 10"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -300,7 +372,16 @@
           "posicao": null
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Decidir antes de decolar se há ou se é prevista formação de gelo.",
+        "trecho": "IF ICING CONDITIONS EXIST OR ARE FORECAST, REFER TO OPERATION IN ICING CONDITIONS PROCEDURE.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-01, p. 10"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

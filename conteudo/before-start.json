@@ -20,7 +20,16 @@
           "posicao": "OFF"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar, pelo indicador e pelo som, que a máscara tem fluxo e o microfone funciona.",
+        "trecho": "The flow indicator star momentarily illuminates and oxygen flow will be audible through cabin speakers.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 40"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -43,7 +52,16 @@
           "posicao": "PUSHED IN"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Testar a proteção contra fogo no solo, porque em voo não dá.",
+        "trecho": "It is not possible to test the systems in flight.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 41"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -66,7 +84,16 @@
           "posicao": "PUSHED IN"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Ver se todas as luzes dos botões acendem.",
+        "trecho": "All push buttons illuminate.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 40"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -89,7 +116,16 @@
           "posicao": "PUSHED IN"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que o aviso de estol soa e o pusher atua.",
+        "trecho": "Aural \"STALL, STALL\" sounds three times and the stick pusher actuates.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 41"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -183,7 +219,16 @@
       "resposta": "CKD",
       "acoes": [],
       "consulta": "FUEL",
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que há combustível para o voo previsto.",
+        "trecho": "Confirm if onboard fuel quantity matches required fuel for the intended flight.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 42"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -198,7 +243,16 @@
       "resposta": "CKD",
       "acoes": [],
       "consulta": "STATUS",
-      "motivo": null,
+      "motivo": {
+        "texto": "Em verde, há a pressão mínima de oxigênio para o despacho.",
+        "trecho": "If on normal operating range (GREEN), the airplane has the minimum oxygen pressure for dispatch.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 42"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -278,7 +332,16 @@
       "resposta": "CLOSED",
       "acoes": [],
       "consulta": "STATUS",
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar na tela que nenhuma porta ficou aberta.",
+        "trecho": "Check that all doors are closed on status page on MFD.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 44"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",

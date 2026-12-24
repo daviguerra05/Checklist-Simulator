@@ -5,6 +5,7 @@ import {
   type LinhaCadastrada,
 } from '../conteudo/esquema'
 import type { Cabine, Dados } from './motor/tipos'
+import type { Molas } from './treino/passos'
 
 const DE_PAINEL = import.meta.glob('../cabine/*.json', { eager: true, import: 'default' })
 const DE_ETAPA = import.meta.glob('../conteudo/*.json', { eager: true, import: 'default' })
@@ -65,14 +66,25 @@ const inspecao = etapas[0]!
 
 export const dados = montarDados(etapas, paineis)
 
+const controles = paineis.flatMap((p) => p.controles)
+
+export const molas: Molas = Object.fromEntries(controles.map((c) => [c.id, c.mola ?? {}]))
+
+/** Nome gravado. Quando dois controles têm o mesmo nome, leva junto o do painel. */
+export function nomeDoControle(id: string): string {
+  const controle = controles.find((c) => c.id === id)
+  if (!controle) return id
+  const repetido = controles.filter((c) => c.nome === controle.nome).length > 1
+  const painel = paineis.find((p) => p.controles.includes(controle))
+  return repetido ? `${controle.nome} (${painel?.nome})` : controle.nome
+}
+
 /**
  * Todo controle cobrado na inspeção começa fora da posição pedida, para precisar ser acionado.
  * Os demais começam em repouso: botão solto, mola no meio, chave na última posição.
  */
 export const cabineInicial: Cabine = Object.fromEntries(
-  paineis
-    .flatMap((p) => p.controles)
-    .map(({ id, tipo, posicoes, mola = {} }) => {
+  controles.map(({ id, tipo, posicoes, mola = {} }) => {
       const pedida = inspecao.linhas
         .flatMap((l) => (l.tipo === 'item' ? l.acoes : []))
         .find((a) => a.controle === id)?.posicao

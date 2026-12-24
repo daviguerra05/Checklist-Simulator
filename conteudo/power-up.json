@@ -35,7 +35,16 @@
           "posicao": null
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Só ligar a fonte externa quando ela está disponível e é necessária.",
+        "trecho": "When the GPU is not available or is not necessary, maintain the GPU button pushed out.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 36"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -54,7 +63,16 @@
           "posicao": "TEST HOLD 5 SEC"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar que o gravador de voz e dados não tem falha.",
+        "trecho": "Verify no fail indications on the cockpit voice and data recorder panel annunciators.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 37"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -68,7 +86,16 @@
       "desafio": "Transponder/TCAS II (if applicable)",
       "resposta": "AS REQ",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Deixar o transponder em ALT onde o ADS-B Out é exigido.",
+        "trecho": "For operations requiring ADS-B Out, the transponder should be in ALT mode.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 37"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",
@@ -82,7 +109,16 @@
       "desafio": "Electronic Check List",
       "resposta": "CKD",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Garantir que o checklist da tela é da mesma revisão do QRH em papel.",
+        "trecho": "Verify that the ECL database corresponds to the paper QRH revision present in the cockpit.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 37"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "SOP-4590",

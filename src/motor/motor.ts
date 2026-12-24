@@ -43,6 +43,20 @@ export function estadoInicial(dados: Dados, cabine: Cabine): Estado {
   }
 }
 
+/** Começo de um treino: no primeiro item do checklist, sem nada marcado. */
+export function estadoNoChecklist(
+  dados: Dados,
+  cabine: Cabine,
+  checklist: string,
+  aberta: boolean,
+): Estado {
+  const inicial = estadoInicial(dados, cabine)
+  const grupo = dados.grupos.find((g) => g.checklists.some((c) => c.id === checklist))
+  const alvo = grupo?.checklists.find((c) => c.id === checklist)
+  if (!grupo || !alvo) throw new Error(`Checklist inexistente: ${checklist}`)
+  return { ...inicial, aberta, local: abrirChecklist(grupo, alvo) }
+}
+
 /** Devolve o novo estado. Comando sem efeito devolve o estado recebido. */
 export function executar(dados: Dados, estado: Estado, comando: Comando): Estado {
   if (comando.tipo === 'mover') {

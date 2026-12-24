@@ -63,7 +63,16 @@
       "desafio": "Rudder Gust Lock",
       "resposta": "LOCK",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Travar o leme com o avião estacionado.",
+        "trecho": "Pull the external control lever to engage the locking mechanism on the rudder sector.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 68"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

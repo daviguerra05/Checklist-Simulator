@@ -16,7 +16,16 @@
           "posicao": "IDLE"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Dar 2 minutos em IDLE para a temperatura do motor se estabilizar.",
+        "trecho": "It is recommended to keep the engine running at idle during 2 minutes to permit engine thermal stabilization prior to shutdown the engine.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 66"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -35,7 +44,16 @@
           "posicao": "SET"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Prender o avião, mas só depois de parado.",
+        "trecho": "Pull the emergency/parking brake to the set position after airplane has stopped.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 66"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -126,7 +144,16 @@
         }
       ],
       "consulta": "STATUS",
-      "motivo": null,
+      "motivo": {
+        "texto": "Cortar os motores e ver se eles deixaram alguma mensagem.",
+        "trecho": "Check MFD status page for engine message.",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-03, p. 3"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

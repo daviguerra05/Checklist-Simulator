@@ -32,7 +32,16 @@
           "posicao": "0"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Recolher os flapes antes de passar da velocidade máxima com eles estendidos.",
+        "trecho": "Retract flaps prior to the Maximum Flap Extended Speed (VFE).",
+        "fonte": {
+          "doc": "AFM-2655-02",
+          "rev": 35,
+          "pagina": "3-02, p. 2"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -69,7 +78,16 @@
       "desafio": "Altimeters (pilots and IESI)",
       "resposta": "SET & X-CHECK",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Na altitude de transição, passar para o ajuste padrão.",
+        "trecho": "At transition altitude both pilots set the altimeters to standard pressure (29.92 inHg or 1013 hPa) as required by local regulations.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 56"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -97,7 +115,16 @@
       "desafio": "Icing Conditions",
       "resposta": "VERIFY",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Reconhecer cedo a combinação de frio e umidade visível, que forma gelo.",
+        "trecho": "Icing conditions may exist whenever the Total Air Temperature (TAT) in flight is 10°C (50°F) or below and visible moisture in any form is present",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 56"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

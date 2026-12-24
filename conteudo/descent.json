@@ -30,7 +30,16 @@
       "desafio": "Pressurization",
       "resposta": "CHECK LFE",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Conferir se a elevação do aeródromo de pouso está certa na pressurização.",
+        "trecho": "Check landing field elevation.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 58"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",
@@ -68,7 +77,16 @@
       "desafio": "Icing Conditions",
       "resposta": "VERIFY",
       "acoes": [],
-      "motivo": null,
+      "motivo": {
+        "texto": "Reconhecer cedo a combinação de frio e umidade visível, que forma gelo.",
+        "trecho": "Icing conditions may exist whenever the Total Air Temperature (TAT) in flight is 10°C (50°F) or below and visible moisture in any form is present",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 56"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

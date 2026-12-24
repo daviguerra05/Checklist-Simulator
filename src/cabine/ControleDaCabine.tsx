@@ -14,7 +14,7 @@ type Props = PropsDoControle & {
   /** Curso da alavanca, já na escala do desenho. */
   curso?: number
   /** Clique no nome: o usuário conferiu, sem mover. */
-  aoConferir?: () => void
+  aoConferir?: (() => void) | undefined
 }
 
 /** Um controle da cabine, centrado na origem. A escala é a do painel: 1500 na largura da cabine. */

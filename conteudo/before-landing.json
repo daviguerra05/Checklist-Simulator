@@ -26,7 +26,16 @@
           "posicao": "DN"
         }
       ],
-      "motivo": null,
+      "motivo": {
+        "texto": "Confirmar trem embaixo e travado, não só a alavanca.",
+        "trecho": "PM commands landing gear lever down when requested by PF and confirms gear down and locked indication.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 61"
+        },
+        "conferido": false
+      },
       "memoria": false,
       "fonte": {
         "doc": "AFM-2655-02",

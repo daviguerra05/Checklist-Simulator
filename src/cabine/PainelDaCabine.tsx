@@ -9,11 +9,12 @@ type Props = {
   painel: Painel
   posicoes: Readonly<Record<string, string>>
   aoMover: (controle: string, posicao: string) => void
-  aoConferir?: (controle: string) => void
+  aoConferir?: ((controle: string) => void) | undefined
+  destaque?: string | null | undefined
 }
 
 /** Um painel plano, com o canto na origem. Não sabe onde está na cabine nem de câmera. */
-export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir }: Props) {
+export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir, destaque }: Props) {
   const { largura, altura, secoes = [], controles } = painel
   const x = (porcento: number) => (porcento / 100) * largura
   const y = (porcento: number) => (porcento / 100) * altura
@@ -34,6 +35,7 @@ export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir }: Props)
       })}
       {controles.map((c) => (
         <g key={c.id} transform={`translate(${x(c.x)} ${y(c.y)}) scale(${escala})`}>
+          {c.id === destaque && <circle className="destaque" data-testid="destaque" r="17" />}
           <ControleDaCabine
             controle={c}
             posicao={posicoes[c.id]!}

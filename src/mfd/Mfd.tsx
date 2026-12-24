@@ -39,6 +39,8 @@ export function Mfd({ visao, enviar }: Props) {
   }
 
   const aoTeclar = useEffectEvent((e: KeyboardEvent) => {
+    // Lista, botão ou janela do treino em foco: a tecla é deles.
+    if (e.target instanceof Element && e.target.closest('select, button, dialog')) return
     const comando = TECLADO[e.key]
     if (!comando || e.ctrlKey || e.altKey || e.metaKey) return
     e.preventDefault()
