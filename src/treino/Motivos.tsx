@@ -1,21 +1,22 @@
 import { useState } from 'react'
-import type { ChecklistCadastrado, LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaDeRoteiro } from '../../conteudo/esquema'
+import type { Treinavel } from '../dados'
 import { anteriores, guardar } from './historico'
 import { Janela } from './Janela'
 import { nomearLinha } from './Revisao'
 
-type ComMotivo = Extract<LinhaCadastrada, { tipo: 'item' }> & {
-  motivo: NonNullable<Extract<LinhaCadastrada, { tipo: 'item' }>['motivo']>
+type ComMotivo = Extract<LinhaDeRoteiro, { tipo: 'item' }> & {
+  motivo: NonNullable<Extract<LinhaDeRoteiro, { tipo: 'item' }>['motivo']>
 }
 
-const comMotivo = (etapa: ChecklistCadastrado): readonly ComMotivo[] =>
+const comMotivo = (etapa: Treinavel): readonly ComMotivo[] =>
   etapa.linhas.filter((l): l is ComMotivo => l.tipo === 'item' && l.motivo !== null)
 
 type Pergunta = { item: ComMotivo; opcoes: readonly string[] }
 
 type Props = {
-  etapa: ChecklistCadastrado
-  etapas: readonly ChecklistCadastrado[]
+  etapa: Treinavel
+  etapas: readonly Treinavel[]
   aoFechar: () => void
 }
 
@@ -120,8 +121,8 @@ export function Motivos({ etapa, etapas, aoFechar }: Props) {
 }
 
 function montar(
-  etapa: ChecklistCadastrado,
-  etapas: readonly ChecklistCadastrado[],
+  etapa: Treinavel,
+  etapas: readonly Treinavel[],
 ): readonly Pergunta[] {
   const daEtapa = comMotivo(etapa)
   const doVoo = etapas.flatMap(comMotivo)

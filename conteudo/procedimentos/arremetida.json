@@ -1,0 +1,393 @@
+{
+  "id": "arremetida",
+  "nome": "GO-AROUND",
+  "tipo": "procedimento",
+  "depoisDe": "before-landing",
+  "cabine": {
+    "flap": "FULL",
+    "ldg-gear": "DN"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "GO-AROUND",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Go-Around",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "TO/GA Buttons",
+      "resposta": "PRESS",
+      "quem": "PF",
+      "acoes": [
+        {
+          "controle": "toga",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": {
+        "texto": "Pedir ao Flight Director os modos de arremetida.",
+        "trecho": "When the TO/GA Button is pressed, the Flight Director activates GA and ROL (Wings Level) modes.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 62"
+        },
+        "conferido": false
+      },
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: When the TO/GA Button is pressed, the Flight Director activates GA and ROL (Wings Level) modes.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "TO/GA",
+      "quem": "PF",
+      "detalhe": "PF rotates the airplane following the flight director guidance or according to the table below:",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "TO/GA"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "TO/GA"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "LANDING FLAP POSITION",
+        "GO-AROUND PITCH ANGLE"
+      ],
+      "linhas": [
+        [
+          "3",
+          "7.5°"
+        ],
+        [
+          "FULL",
+          "5.5°"
+        ]
+      ],
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "FLAP _",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "GA FLAP",
+      "quem": "PM",
+      "detalhe": "Select GA FLAP according to the table below:",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "2"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "tabela",
+      "colunas": [
+        "LANDING FLAP POSITION",
+        "GO-AROUND FLAP POSITION"
+      ],
+      "linhas": [
+        [
+          "3",
+          "1"
+        ],
+        [
+          "FULL",
+          "2"
+        ]
+      ],
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "caution",
+      "texto": "CAUTION: DO NOT PRESS THE TO/GA BUTTON AFTER SELECTING GO-AROUND FLAPS.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 62"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PM",
+      "texto": "Positive Rate",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Gear UP",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "UP",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "UP"
+        }
+      ],
+      "motivo": {
+        "texto": "Recolher o trem com subida positiva e confirmar que travou em cima.",
+        "trecho": "PM commands landing gear lever up when requested by PF and confirms gear up and locked indication.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 63"
+        },
+        "conferido": false
+      },
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed (minimum)",
+      "resposta": "VAC",
+      "quem": "PF",
+      "detalhe": "Approach climb speed.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Lateral Mode",
+      "resposta": "AS REQ",
+      "quem": "PF",
+      "detalhe": "Select lateral mode according to missed approach profile.",
+      "acoes": [
+        {
+          "controle": "afcs-hdg",
+          "posicao": null,
+          "ou": [
+            "afcs-nav"
+          ]
+        }
+      ],
+      "motivo": {
+        "texto": "Seguir lateralmente o perfil da aproximação perdida.",
+        "trecho": "Select lateral mode according to missed approach profile.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 63"
+        },
+        "conferido": false
+      },
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "momento",
+      "texto": "At acceleration altitude:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PM",
+      "texto": "Acceleration Altitude",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Climb Sequence",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Flight Level Change",
+      "resposta": "PRESS",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "afcs-flc",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "160 KIAS",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "afcs-spd-sel",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "UP",
+      "quem": "PM",
+      "detalhe": "Retract FLAPS on schedule.",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "0"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ATC",
+      "resposta": "CONTACT",
+      "quem": "PM",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 63"
+      },
+      "conferido": false
+    }
+  ]
+}

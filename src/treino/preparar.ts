@@ -1,8 +1,12 @@
-import type { LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaDeRoteiro } from '../../conteudo/esquema'
 import type { Cabine } from '../motor/tipos'
 import type { Molas, Passo } from './passos'
 
-type Etapa = { readonly linhas: readonly LinhaCadastrada[] }
+type Etapa = {
+  readonly linhas: readonly LinhaDeRoteiro[]
+  /** O que muda na cabine entre a etapa anterior e esta, fora de qualquer checklist. */
+  readonly antes?: Cabine
+}
 
 /** Cabine como as etapas anteriores a deixam. A primeira do voo começa como a última do voo passado. */
 export function cabineAntes(
@@ -12,7 +16,8 @@ export function cabineAntes(
   molas: Molas,
 ): Cabine {
   const cabine: Record<string, string> = { ...repouso }
-  for (const { linhas } of [...etapas, ...etapas.slice(0, indice)]) {
+  for (const { linhas, antes } of [...etapas, ...etapas.slice(0, indice)]) {
+    Object.assign(cabine, antes)
     for (const l of linhas) {
       if (l.tipo !== 'item') continue
       for (const { controle, posicao } of l.acoes) {
@@ -20,7 +25,7 @@ export function cabineAntes(
       }
     }
   }
-  return cabine
+  return Object.assign(cabine, etapas[indice]?.antes)
 }
 
 /** Tira da posição algumas das chaves que a etapa cobra e que já estariam certas. */

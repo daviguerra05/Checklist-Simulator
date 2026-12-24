@@ -84,9 +84,12 @@ test('BEFORE LANDING abre em scan flow; a ordem trocada aparece, e a repetição
   await escolher(page, 'BEFORE LANDING')
   await expect(botao(page, 'Scan flow')).toHaveAttribute('aria-pressed', 'true')
 
-  const fazer = async (ordem: readonly ('trem' | 'flap')[]) => {
+  const fazer = async (ordem: readonly ('yd' | 'trem' | 'flap')[]) => {
     for (const o of ordem) {
-      if (o === 'flap') {
+      if (o === 'yd') {
+        await abrirPainel(page, 'afcs')
+        await controle(page, 'afcs-yd').locator('.acionavel').click()
+      } else if (o === 'flap') {
         await abrirPainel(page, 'thrust-flap')
         await ampliado(page).getByRole('button', { name: 'Conferir FLAP', exact: true }).click()
       } else {
@@ -109,13 +112,13 @@ test('BEFORE LANDING abre em scan flow; a ordem trocada aparece, e a repetição
 
   await botao(page, 'Começar').click()
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
-  await fazer(['flap', 'trem'])
+  await fazer(['yd', 'flap', 'trem'])
   await expect(page.getByTestId('placar')).toContainText('1 erro')
-  await expect(page.getByTestId('feita').locator('li')).toHaveCount(2)
+  await expect(page.getByTestId('feita').locator('li')).toHaveCount(3)
   await expect(page.getByTestId('correta')).toContainText('fora de ordem')
 
   await botao(page, 'Repetir a etapa').click()
-  await fazer(['trem', 'flap'])
+  await fazer(['yd', 'trem', 'flap'])
   await expect(page.getByTestId('placar')).toContainText('Sem erros')
   await expect(page.getByTestId('placar')).toContainText('Da última vez: 1 erro')
 })

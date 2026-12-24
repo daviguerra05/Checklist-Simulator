@@ -1,0 +1,101 @@
+{
+  "id": "decolagem-rejeitada",
+  "nome": "REJECTED TAKEOFF (RTO)",
+  "tipo": "emergencia",
+  "depoisDe": "before-takeoff",
+  "cabine": {
+    "flap": "1",
+    "parking-brake": "RELEASED",
+    "thrust-1": "TO/GA",
+    "thrust-2": "TO/GA"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "REJECTED TAKEOFF",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "CPT",
+      "texto": "Reject",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "Below V1.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "IDLE",
+      "quem": "PF",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Brakes",
+      "resposta": "APPLY MAXIMUM",
+      "quem": "PF",
+      "detalhe": "Apply maximum brakes.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Directional Control",
+      "resposta": "MAINTAIN",
+      "quem": "PF",
+      "detalhe": "Maintain directional control of the airplane using rudder.",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 8"
+      },
+      "conferido": false
+    }
+  ]
+}

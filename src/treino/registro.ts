@@ -9,4 +9,6 @@ export type Evento = { readonly instante: number } & (
   | { readonly tipo: 'marcar'; readonly linha: number; readonly cabine: Readonly<Record<string, string>> }
   /** No scan flow, daqui em diante já não é de memória. */
   | { readonly tipo: 'abrir-checklist' }
+  /** Nos procedimentos, segue para o próximo momento do voo. */
+  | { readonly tipo: 'avancar' }
 )

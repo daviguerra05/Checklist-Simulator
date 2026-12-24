@@ -1,0 +1,223 @@
+{
+  "id": "descida-de-emergencia",
+  "nome": "EMERGENCY DESCENT",
+  "tipo": "emergencia",
+  "depoisDe": "after-takeoff-climb",
+  "cabine": {
+    "signs-outlet": "BELTS/ON"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "EMERGENCY DESCENT",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Emergency Descent",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "condicao",
+      "texto": "If depressurization is an issue:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Crew Oxygen Masks",
+      "resposta": "DON, 100%",
+      "quem": "PF/PM",
+      "acoes": [
+        {
+          "controle": "mask-regulator",
+          "posicao": "100%"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Crew Communication",
+      "resposta": "ESTABLISH",
+      "quem": "PF/PM",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Memory Items",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "SIGNS/OUTLET Switch",
+      "resposta": "PED-BELTS/OFF",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "signs-outlet",
+          "posicao": "PED-BELTS/OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Altitude",
+      "resposta": "10000 ft or MEA",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "IDLE",
+      "quem": "PF",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed (maximum)",
+      "resposta": "250 KIAS/MMO",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Landing Gear Down",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "DOWN",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "DN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 31"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Transponder",
+      "resposta": "7700",
+      "quem": "PM",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 32"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ATC",
+      "resposta": "NOTIFY",
+      "quem": "PM",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 32"
+      },
+      "conferido": false
+    }
+  ]
+}

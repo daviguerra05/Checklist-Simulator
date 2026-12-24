@@ -40,3 +40,17 @@ body {
   left: 0;
   padding: 6px;
 }
+
+.para-toque {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .para-toque {
+    display: block;
+  }
+
+  .para-mouse {
+    display: none;
+  }
+}

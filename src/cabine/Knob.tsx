@@ -7,12 +7,12 @@ const RAIO_DA_MARCA = 9.6
 /** Gira entre as marcas. */
 export function Knob(props: PropsDoControle) {
   const { controle, posicao } = props
-  const { posicoes } = controle
+  const { posicoes, marcas } = controle
   const angulo = anguloDoKnob(controle, posicoes.indexOf(posicao))
 
   return (
     <>
-      {posicoes.map((p, i) => {
+      {(marcas === 'nenhuma' ? [] : posicoes).map((p, i) => {
         const a = anguloDoKnob(controle, i)
         const x = Math.sin((a * Math.PI) / 180)
         const y = -Math.cos((a * Math.PI) / 180)

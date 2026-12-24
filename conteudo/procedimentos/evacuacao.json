@@ -1,0 +1,223 @@
+{
+  "id": "evacuacao",
+  "nome": "EMERGENCY EVACUATION",
+  "tipo": "emergencia",
+  "depoisDe": "before-takeoff",
+  "cabine": {
+    "parking-brake": "RELEASED",
+    "thrust-1": "IDLE",
+    "thrust-2": "IDLE"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "EMERGENCY EVACUATION",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "LSP",
+      "texto": "Emergency Evacuation",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "IDLE",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Emergency Parking Brake",
+      "resposta": "SET",
+      "quem": "LSP",
+      "detalhe": "After complete stop of the airplane.",
+      "acoes": [
+        {
+          "controle": "parking-brake",
+          "posicao": "SET"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ENG START/STOP Knobs",
+      "resposta": "STOP",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "start-stop-1",
+          "posicao": "STOP"
+        },
+        {
+          "controle": "start-stop-2",
+          "posicao": "STOP"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "SHUTOFF 1 & 2 Buttons",
+      "resposta": "PUSH IN",
+      "quem": "LSP",
+      "detalhe": "ENG FIRE EXTINGUISHER panel.",
+      "acoes": [
+        {
+          "controle": "shutoff-1",
+          "posicao": "PUSHED IN"
+        },
+        {
+          "controle": "shutoff-2",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "PRESN MODE Switch",
+      "resposta": "MAN",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "press-mode",
+          "posicao": "MAN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Pressurization DUMP Button",
+      "resposta": "PUSH IN",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "dump",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ATC",
+      "resposta": "NOTIFY",
+      "quem": "RSP",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Emergency Evacuation",
+      "resposta": "PERFORM",
+      "quem": "LSP",
+      "acoes": [],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 4"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "BATT 1 & 2 Switches",
+      "resposta": "OFF",
+      "quem": "LSP",
+      "detalhe": "Before leaving the airplane the LSP must turn off the batteries.",
+      "acoes": [
+        {
+          "controle": "batt-1",
+          "posicao": "OFF"
+        },
+        {
+          "controle": "batt-2",
+          "posicao": "OFF"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 5"
+      },
+      "conferido": false
+    }
+  ]
+}

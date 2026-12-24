@@ -32,7 +32,7 @@ const esquemaControle = z
     eixo: z.literal('horizontal').optional(),
     /** Curso da alavanca, em % da altura do painel. */
     curso: porcentagem.optional(),
-    /** Lado das posições gravadas na chave e na alavanca. O padrão é a direita. */
+    /** Lado das posições gravadas na chave e na alavanca; o padrão é a direita. Nenhuma: nada gravado. */
     marcas: z.enum(['esquerda', 'nenhuma']).optional(),
     /** Desenho do punho. O de barra trava girando, como o do parking brake. */
     forma: z.enum(['redondo', 'barra']).optional(),

@@ -1,0 +1,148 @@
+{
+  "id": "fogo-no-solo",
+  "nome": "ENGINE FIRE ON GROUND",
+  "tipo": "emergencia",
+  "depoisDe": "before-takeoff",
+  "cabine": {
+    "parking-brake": "RELEASED",
+    "thrust-1": "IDLE",
+    "thrust-2": "IDLE"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "ENGINE # FIRE",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "CAS Indication: FIRE icon on the associated ITT indicator is displayed;",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "Light: Associated SHUTOFF button illuminated;",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "Aural Warning: FIRE, FIRE.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "LSP/RSP",
+      "texto": "Engine 1 (2) Fire",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Both Thrust Levers",
+      "resposta": "IDLE",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ENG START/STOP Knob (affected engine)",
+      "resposta": "STOP",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "start-stop-#",
+          "posicao": "STOP"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fire SHUTOFF Button (affected engine)",
+      "resposta": "PUSH IN",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "shutoff-#",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "BOTTLE Switch",
+      "resposta": "DISCH",
+      "quem": "LSP",
+      "acoes": [
+        {
+          "controle": "bottle",
+          "posicao": "DISCH"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 3"
+      },
+      "conferido": false
+    }
+  ]
+}

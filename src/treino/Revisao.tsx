@@ -1,4 +1,4 @@
-import type { LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaDeRoteiro } from '../../conteudo/esquema'
 import { molas, nomeDoControle } from '../dados'
 import { avaliarLeitura, avaliarScan, type Gesto } from './avaliar'
 import type { Resultado } from './historico'
@@ -38,7 +38,11 @@ export function Revisao(props: Props) {
         )}
       </p>
       <div className="janela-corpo">
-        {treino.modo === 'scan' ? <Ordem treino={treino} /> : <Itens treino={treino} />}
+        {treino.modo === 'scan' || treino.etapa.tipo !== 'etapa' ? (
+          <Ordem treino={treino} />
+        ) : (
+          <Itens treino={treino} />
+        )}
       </div>
       <div className="janela-botoes">
         <button type="button" onClick={props.aoFechar}>
@@ -56,10 +60,13 @@ export function Revisao(props: Props) {
 }
 
 /** Scan flow: a sequência feita ao lado da correta. */
-function Ordem({ treino }: { treino: Treino }) {
+export function Ordem({ treino }: { treino: Treino }) {
   const { linhas } = treino.etapa
   const { correta, feita } = avaliarScan(passosDe(linhas, molas), treino.eventos, molas)
   let desde = treino.inicio
+  const semControle = linhas.filter(
+    (l) => l.tipo === 'item' && l.acoes.length === 0 && !('consulta' in l && l.consulta),
+  )
 
   return (
     <div className="lado-a-lado">
@@ -94,6 +101,9 @@ function Ordem({ treino }: { treino: Treino }) {
           })}
         </ol>
       </section>
+      {semControle.length > 0 && (
+        <p>Sem controle na cabine, não entram na ordem: {semControle.map(nomearLinha).join('; ')}.</p>
+      )}
     </div>
   )
 }
@@ -126,7 +136,7 @@ function Itens({ treino }: { treino: Treino }) {
   )
 }
 
-function Motivo({ linha }: { linha: LinhaCadastrada | undefined }) {
+function Motivo({ linha }: { linha: LinhaDeRoteiro | undefined }) {
   if (linha?.tipo !== 'item' || !linha.motivo) return null
   const { texto, trecho, fonte } = linha.motivo
   return (
@@ -136,7 +146,7 @@ function Motivo({ linha }: { linha: LinhaCadastrada | undefined }) {
   )
 }
 
-export function nomearLinha(linha: LinhaCadastrada | undefined): string {
+export function nomearLinha(linha: LinhaDeRoteiro | undefined): string {
   return linha?.tipo === 'item' ? `${linha.desafio}: ${linha.resposta}` : ''
 }
 

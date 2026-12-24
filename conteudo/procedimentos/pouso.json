@@ -1,0 +1,72 @@
+{
+  "id": "pouso",
+  "nome": "LANDING",
+  "tipo": "procedimento",
+  "depoisDe": "before-landing",
+  "cabine": {
+    "flap": "FULL",
+    "ldg-gear": "DN"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "LANDING",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 64"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Lever",
+      "resposta": "IDLE",
+      "quem": "PF",
+      "detalhe": "At runway threshold reduce thrust levers to idle.\nMaintain attitude until MLG touchdown.",
+      "acoes": [
+        {
+          "controle": "thrust-1",
+          "posicao": "IDLE"
+        },
+        {
+          "controle": "thrust-2",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 64"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Brakes",
+      "resposta": "APPLY",
+      "quem": "PF",
+      "detalhe": "After main wheel touches down, apply main brakes as required.",
+      "acoes": [],
+      "motivo": {
+        "texto": "Frear só depois de o trem principal tocar a pista.",
+        "trecho": "After main wheel touches down, apply main brakes as required.",
+        "fonte": {
+          "doc": "SOP-4590",
+          "rev": 7,
+          "pagina": "3-00, p. 64"
+        },
+        "conferido": false
+      },
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 64"
+      },
+      "conferido": false
+    }
+  ]
+}

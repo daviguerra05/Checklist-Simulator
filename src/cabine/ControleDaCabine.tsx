@@ -57,9 +57,9 @@ function desenhar(props: PropsDoControle, curso: number): ReactNode {
   }
 }
 
-function alturaDoNome({ tipo, mola, posicoes, forma }: Controle, curso: number): number {
+function alturaDoNome({ tipo, mola, posicoes, forma, marcas }: Controle, curso: number): number {
   if (tipo === 'alavanca') return -curso / 2 - 12
-  if (tipo === 'knob') return posicoes.length === 2 ? -11.5 : -17
+  if (tipo === 'knob') return posicoes.length === 2 || marcas === 'nenhuma' ? -11.5 : -17
   if (tipo === 'punho') return forma === 'barra' ? -15 : -13
   if (tipo === 'botao' && mola) return -6.5
   return -12.5

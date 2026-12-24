@@ -100,7 +100,12 @@
       "tipo": "item",
       "desafio": "Yaw Damper",
       "resposta": "ON",
-      "acoes": [],
+      "acoes": [
+        {
+          "controle": "afcs-yd",
+          "posicao": "PUSHED IN"
+        }
+      ],
       "motivo": null,
       "memoria": false,
       "fonte": {

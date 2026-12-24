@@ -1,9 +1,15 @@
-import type { LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaDeRoteiro } from '../../conteudo/esquema'
 import type { Sinotico } from '../motor/tipos'
 
 /** O que o item pede na cabine ou no MFD. Posição null: a que o voo exigir, mas o piloto precisa olhar. */
 export type Exigencia =
-  | { readonly tipo: 'controle'; readonly controle: string; readonly posicao: string | null }
+  | {
+      readonly tipo: 'controle'
+      readonly controle: string
+      readonly posicao: string | null
+      /** Controles que também servem. */
+      readonly ou?: readonly string[] | undefined
+    }
   | { readonly tipo: 'pagina'; readonly pagina: Sinotico }
 
 export type Passo = {
@@ -20,7 +26,7 @@ export type Passo = {
 export type Molas = Readonly<Record<string, Readonly<Record<string, string>>>>
 
 /** Passos que entram na ordem. Item fora da cabine não gera passo. */
-export function passosDe(linhas: readonly LinhaCadastrada[], molas: Molas): readonly Passo[] {
+export function passosDe(linhas: readonly LinhaDeRoteiro[], molas: Molas): readonly Passo[] {
   return linhas.flatMap((l, linha) => {
     if (l.tipo !== 'item') return []
     const exigencias: Exigencia[] = l.acoes.map((a) => ({ tipo: 'controle', ...a }))

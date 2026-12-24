@@ -1,4 +1,4 @@
-import type { LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaDeRoteiro } from '../../conteudo/esquema'
 import type { Exigencia, Molas, Passo } from './passos'
 import type { Evento } from './registro'
 
@@ -53,9 +53,7 @@ export function avaliarScan(
   const naOrdem = maiorSequencia(alvoDoGesto.map((a) => a?.vez))
   const errado = (g: Gesto) =>
     g.tipo !== 'ler' &&
-    alvos.some(
-      (a) => a.gesto < 0 && a.exigencia.tipo === 'controle' && a.exigencia.controle === g.controle,
-    )
+    alvos.some((a) => a.gesto < 0 && mesmoControle(g, a.exigencia))
 
   const feita = gestos.map((gesto, i) => {
     if (!alvoDoGesto[i]) {
@@ -92,7 +90,7 @@ function gestosDe(eventos: readonly Evento[], molas: Molas): readonly Gesto[] {
       anterior.controle === e.controle &&
       molas[e.controle]?.[anterior.posicao] === e.posicao
     anterior = e
-    if (soltou || e.tipo === 'marcar' || e.tipo === 'abrir-checklist') continue
+    if (soltou || e.tipo === 'marcar' || e.tipo === 'abrir-checklist' || e.tipo === 'avancar') continue
 
     const ultimo = gestos.at(-1)
     const passagem =
@@ -106,13 +104,14 @@ function gestosDe(eventos: readonly Evento[], molas: Molas): readonly Gesto[] {
   return gestos
 }
 
-function atende(g: Gesto, x: Exigencia): boolean {
+export function atende(g: Gesto, x: Exigencia): boolean {
   if (g.tipo === 'ler') return x.tipo === 'pagina' && x.pagina === g.pagina
   return mesmoControle(g, x) && x.tipo === 'controle' && [null, g.posicao].includes(x.posicao)
 }
 
 function mesmoControle(g: Gesto, x: Exigencia): boolean {
-  return g.tipo !== 'ler' && x.tipo === 'controle' && x.controle === g.controle
+  if (g.tipo === 'ler' || x.tipo === 'pagina') return false
+  return x.controle === g.controle || !!x.ou?.includes(g.controle)
 }
 
 /** Índices da maior sequência que não volta: quem fica fora dela é que está fora de ordem. */
@@ -143,7 +142,7 @@ export type ItemLido = {
 
 /** Vale a primeira marcação de cada item. O tempo conta desde a marcação anterior. */
 export function avaliarLeitura(
-  linhas: readonly LinhaCadastrada[],
+  linhas: readonly LinhaDeRoteiro[],
   passos: readonly Passo[],
   eventos: readonly Evento[],
   inicio: number,

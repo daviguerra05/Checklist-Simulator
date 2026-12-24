@@ -1,4 +1,4 @@
-import type { ChecklistCadastrado, LinhaCadastrada } from '../../conteudo/esquema'
+import type { LinhaCadastrada, LinhaDeRoteiro } from '../../conteudo/esquema'
 import { executar } from '../motor/motor'
 import type { Comando, Dados, Estado } from '../motor/tipos'
 import type { Molas } from './passos'
@@ -19,12 +19,13 @@ const MARCAR = 500
 
 /**
  * Monta a demonstração enviando ao motor os mesmos comandos que o usuário enviaria.
- * A chave se ilumina antes de se mover.
+ * A chave se ilumina antes de se mover. Procedimento não tem página no MFD: só a cabine se move.
  */
 export function roteiro(
   dados: Dados<LinhaCadastrada>,
   inicial: Estado,
-  etapa: ChecklistCadastrado,
+  linhas: readonly LinhaDeRoteiro[],
+  noMfd: boolean,
   molas: Molas,
 ): readonly Quadro[] {
   const quadros: Quadro[] = []
@@ -40,7 +41,7 @@ export function roteiro(
     mostrar(controle, MOVER)
   }
 
-  for (const [i, l] of etapa.linhas.entries()) {
+  for (const [i, l] of linhas.entries()) {
     if (l.tipo !== 'item') continue
     linha = i
     if (l.acoes.length === 0) mostrar(null, VER)
@@ -71,6 +72,7 @@ export function roteiro(
       mostrar(null, 2 * VER)
       enviar({ tipo: 'tecla', tecla: 'CHKLIST' })
     }
+    if (!noMfd) continue
     enviar({ tipo: 'ent' })
     mostrar(null, MARCAR)
   }

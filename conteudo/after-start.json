@@ -157,7 +157,16 @@
       "tipo": "item",
       "desafio": "AFCS Control Unit",
       "resposta": "SET",
-      "acoes": [],
+      "acoes": [
+        {
+          "controle": "afcs-hdg-sel",
+          "posicao": null
+        },
+        {
+          "controle": "afcs-alt-sel",
+          "posicao": null
+        }
+      ],
       "motivo": {
         "texto": "Deixar a proa da pista e a altitude de saída prontas antes de decolar.",
         "trecho": "It is recommended to set the heading bug to the runway heading on the HDG SEL, and the departure altitude on the ALT SEL.",

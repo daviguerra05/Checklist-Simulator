@@ -1,17 +1,21 @@
 import { describe, expect, test } from 'vitest'
-import { cabineInicial, dados, etapas, molas } from '../../src/dados'
-import { estadoNoChecklist } from '../../src/motor/motor'
+import { dados, molas, preparar, treinaveis } from '../../src/dados'
+import { estadoInicial, estadoNoChecklist } from '../../src/motor/motor'
 import { ver } from '../../src/motor/ver'
 import { pularItem, roteiro } from '../../src/treino/demonstracao'
 import { avaliarLeitura, avaliarScan } from '../../src/treino/avaliar'
 import { passosDe } from '../../src/treino/passos'
 import { reduzirSessao, type Sessao } from '../../src/treino/sessao'
 
-describe.each(etapas.map((e) => [e.nome, e] as const))('demonstração de %s', (_nome, etapa) => {
-  const inicio = estadoNoChecklist(dados, cabineInicial, etapa.id, true)
-  const quadros = roteiro(dados, inicio, etapa, molas)
+describe.each(treinaveis.map((t) => [t.nome, t.id] as const))('demonstração de %s', (_nome, id) => {
+  const { alvo: etapa, cabine } = preparar(id, 2)
+  const noMfd = etapa.tipo === 'etapa'
+  const inicio = noMfd
+    ? estadoNoChecklist(dados, cabine, id, true)
+    : estadoInicial(dados, cabine)
+  const quadros = roteiro(dados, inicio, etapa.linhas, noMfd, molas)
 
-  test('termina com o checklist completo', () => {
+  test.runIf(noMfd)('termina com o checklist completo', () => {
     expect(ver(dados, quadros.at(-1)!.estado).pagina?.mensagem?.texto).toBe('*Checklist Finished*')
   })
 
@@ -46,7 +50,7 @@ describe.each(etapas.map((e) => [e.nome, e] as const))('demonstração de %s', (
       if (
         q.controle &&
         antes.cabine === q.estado.cabine &&
-        proximo?.estado.cabine === q.estado.cabine &&
+        (!proximo || proximo.estado.cabine === q.estado.cabine) &&
         !conferidos.has(chave)
       ) {
         conferidos.add(chave)
@@ -65,6 +69,7 @@ describe.each(etapas.map((e) => [e.nome, e] as const))('demonstração de %s', (
     const passos = passosDe(etapa.linhas, molas)
     const eventos = sessao.treino!.eventos
     expect(avaliarScan(passos, eventos, molas).correta.filter((c) => c.situacao !== 'certo')).toEqual([])
+    if (!noMfd) return
     expect(
       avaliarLeitura(etapa.linhas, passos, eventos, 0, molas).filter((i) => i.situacao !== 'certo'),
     ).toEqual([])

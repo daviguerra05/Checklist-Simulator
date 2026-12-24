@@ -1,0 +1,376 @@
+{
+  "id": "aproximacao-visual",
+  "nome": "VISUAL APPROACH",
+  "tipo": "procedimento",
+  "depoisDe": "approach",
+  "cabine": {
+    "flap": "0",
+    "ldg-gear": "UP"
+  },
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "At abeam runway midpoint:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "UP",
+      "quem": "PF",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "UP"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "FLAP 1",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "1",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "1"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "150 KIAS",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "momento",
+      "texto": "At abeam threshold:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Start Chronometer",
+      "resposta": "PERFORM",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "LANDING GEAR DOWN",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "LDG GEAR Lever",
+      "resposta": "DN",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "ldg-gear",
+          "posicao": "DN"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "FLAP 2",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "2",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "2"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "130 KIAS",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "Turning base leg, approximately 30 seconds after passing abeam of the threshold with maximum bank angle of 30°.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "momento",
+      "texto": "At base leg:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Airspeed",
+      "resposta": "130 KIAS",
+      "quem": "PF",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "2",
+      "quem": "PF",
+      "detalhe": "Maintain FLAP 2.",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": "2"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 59"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "momento",
+      "texto": "At final:",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "FLAP 3 or FLAP FULL",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "FLAP",
+      "resposta": "LND",
+      "quem": "PM",
+      "detalhe": "PM set landing FLAP as required by PF.",
+      "acoes": [
+        {
+          "controle": "flap",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Before Landing Checklist",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Before Landing Checklist",
+      "resposta": "PERFORM",
+      "quem": "PF/PM",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Set Go-Around Altitude",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ALT SEL",
+      "resposta": "SET(1)",
+      "quem": "PM",
+      "acoes": [
+        {
+          "controle": "afcs-alt-sel",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "nota",
+      "texto": "NOTE: (1) If the approach chart specifies the approach in QFE, set go-around height.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "caution",
+      "texto": "CAUTION: FOR AIRPLANES WITH G3000 SYSTEM VERSION PRIOR TO 3305.00 AND G1000 SYSTEM, THE QFE ALTIMETER SETTING IS PROHIBITED.",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Landing",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "4-00, p. 60"
+      },
+      "conferido": false
+    }
+  ]
+}

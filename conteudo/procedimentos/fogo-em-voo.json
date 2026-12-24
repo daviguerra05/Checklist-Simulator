@@ -1,0 +1,169 @@
+{
+  "id": "fogo-em-voo",
+  "nome": "ENGINE FIRE, SEVERE DAMAGE OR SEPARATION",
+  "tipo": "emergencia",
+  "depoisDe": "after-takeoff-climb",
+  "cabine": {},
+  "linhas": [
+    {
+      "tipo": "momento",
+      "texto": "ENGINE # FIRE",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF/PM",
+      "texto": "Engine 1 (2) Fire",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Memory Items",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Thrust Lever 1 (2) Idle Confirm?",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PM",
+      "texto": "Confirmed",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Lever (affected engine)",
+      "resposta": "IDLE",
+      "quem": "PF",
+      "acoes": [
+        {
+          "controle": "thrust-#",
+          "posicao": "IDLE"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PM",
+      "texto": "ENG START/STOP 1 (2) Confirm?",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Confirmed",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ENG START/STOP 1 (2) Knob",
+      "resposta": "STOP",
+      "quem": "PM",
+      "detalhe": "Affected engine.",
+      "acoes": [
+        {
+          "controle": "start-stop-#",
+          "posicao": "STOP"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PM",
+      "texto": "SHUTOFF 1 (2) Button Confirm?",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "chamada",
+      "quem": "PF",
+      "texto": "Confirmed",
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "SHUTOFF 1 (2) Button",
+      "resposta": "PUSH IN",
+      "quem": "PM",
+      "detalhe": "Affected engine.",
+      "acoes": [
+        {
+          "controle": "shutoff-#",
+          "posicao": "PUSHED IN"
+        }
+      ],
+      "motivo": null,
+      "memoria": true,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "5-00, p. 24"
+      },
+      "conferido": false
+    }
+  ]
+}

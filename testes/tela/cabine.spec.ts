@@ -41,7 +41,7 @@ test('cada painel ampliado fica sobre o próprio lugar, dentro da cabine e sem c
   const mfd = await caixa(page.getByTestId('mfd'))
   const cabine = await caixa(page.getByTestId('cabine'))
   const ids = await paineis(page)
-  expect(ids).toHaveLength(14)
+  expect(ids).toHaveLength(15)
 
   for (const id of ids) {
     const antes = await caixa(botao(page, id))

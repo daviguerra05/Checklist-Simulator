@@ -1,0 +1,20 @@
+{
+  "id": "afcs",
+  "nome": "AFCS",
+  "regiao": "painel-principal",
+  "x": 700,
+  "y": 617,
+  "largura": 203,
+  "altura": 54,
+  "conferido": false,
+  "controles": [
+    { "id": "afcs-nav", "nome": "NAV", "tipo": "botao", "x": 17, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "afcs-hdg", "nome": "HDG", "tipo": "botao", "x": 25, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "afcs-hdg-sel", "nome": "HDG SEL", "tipo": "knob", "x": 25, "y": 74, "posicoes": ["-", "NEUTRO", "+"], "mola": { "-": "NEUTRO", "+": "NEUTRO" }, "marcas": "nenhuma" },
+    { "id": "afcs-ap", "nome": "AP", "tipo": "botao", "x": 33.5, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "afcs-yd", "nome": "YD", "tipo": "botao", "x": 41, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "afcs-alt-sel", "nome": "ALT SEL", "tipo": "knob", "x": 49.5, "y": 74, "posicoes": ["-", "NEUTRO", "+"], "mola": { "-": "NEUTRO", "+": "NEUTRO" }, "marcas": "nenhuma" },
+    { "id": "afcs-flc", "nome": "FLC", "tipo": "botao", "x": 74.5, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "afcs-spd-sel", "nome": "SPD SEL", "tipo": "knob", "x": 74.5, "y": 74, "posicoes": ["-", "NEUTRO", "+"], "mola": { "-": "NEUTRO", "+": "NEUTRO" }, "marcas": "nenhuma" }
+  ]
+}

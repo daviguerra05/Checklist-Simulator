@@ -19,6 +19,7 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 | [ ] | PRESSURIZATION, AIR CONDITIONING | Painel principal, abaixo do PFD direito | |
 | [ ] | ENG FIRE, START/STOP, IGNITION, TRIM | Pedestal, no alto | |
 | [ ] | Thrust levers, FLAP, T/O CONFIG, PARKING BRAKE | Pedestal, embaixo | |
+| [ ] | AFCS, só os controles que os procedimentos usam | Acima do MFD | |
 | [ ] | LIGHTS | Teto | |
 
 ## Dúvidas sobre controles
@@ -37,4 +38,5 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 | INSP LIGHT fica no painel ICE PROTECTION? | Sim | |
 | No MFD, SYSTEM leva a STATUS e FUEL, e BACK volta? | Sim, como no guia Garmin | |
 | O título dessas páginas é SYSTEM - STATUS e SYSTEM - FUEL? | Sim, deduzido do pôster | |
+| O TO/GA fica nas manetes? Na tela é um botão ao lado delas | Botão entre as manetes e o FLAP | |
 | Falta algum controle que você usa nos checklists? | | |
