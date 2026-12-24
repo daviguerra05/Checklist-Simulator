@@ -4,6 +4,12 @@ Docs Painel Garmin 1000 Prodigy/
 *.pdf
 *.PDF
 
+# Imagens: os paineis sao SVG originais. Evita versionar o poster se ele for movido ou copiado
+*.jpg
+*.jpeg
+*.png
+*.webp
+
 # Projeto
 node_modules/
 dist/
