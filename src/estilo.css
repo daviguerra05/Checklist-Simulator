@@ -4,11 +4,21 @@ body {
   font-family: system-ui, sans-serif;
 }
 
-.cabine {
+/* A cabine e o MFD ficam lado a lado: ampliar um painel nunca cobre o MFD. */
+.posto {
+  --altura: calc(100vh - 44px);
+  --largura-da-cabine: min(36.6vw, var(--altura) * 1100 / 1560);
+
+  display: grid;
+  grid-template-columns: var(--largura-da-cabine) minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 12px 30px;
+}
+
+.posto-mfd {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 12px 16px 32px;
 }
 
 .ajuda,

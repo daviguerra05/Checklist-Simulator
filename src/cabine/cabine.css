@@ -1,0 +1,61 @@
+.cabine {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1100 / 1560;
+  border-radius: 10px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.cabine .vazio {
+  fill: #101214;
+}
+
+.cabine .corpo {
+  fill: #34383c;
+  stroke: #4c5156;
+  stroke-width: 2;
+}
+
+.cabine .tela-apagada {
+  fill: #0a0b0c;
+  stroke: #50555a;
+  stroke-width: 2;
+}
+
+.cabine .tela-apagada + text {
+  fill: #6c7277;
+  font: 600 30px system-ui, sans-serif;
+  text-anchor: middle;
+}
+
+.cabine .miniatura {
+  pointer-events: none;
+}
+
+.cabine .abrir {
+  fill: transparent;
+  cursor: zoom-in;
+}
+
+.cabine .abrir:hover {
+  stroke: #ffffff;
+  stroke-width: 3;
+}
+
+.cabine .ampliado {
+  filter: drop-shadow(0 1px 3px #000000);
+  animation: ampliar 160ms ease-out;
+}
+
+@keyframes ampliar {
+  from {
+    transform: var(--de);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cabine .ampliado {
+    animation: none;
+  }
+}

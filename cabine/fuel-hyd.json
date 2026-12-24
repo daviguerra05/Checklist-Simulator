@@ -7,6 +7,10 @@
   "largura": 155,
   "altura": 73,
   "conferido": false,
+  "secoes": [
+    { "titulo": "FUEL", "x": 34, "y": 5, "largura": 58 },
+    { "titulo": "PUSHER", "x": 80, "y": 5, "largura": 28 }
+  ],
   "controles": [
     { "id": "fuel-pump-1", "nome": "PUMP 1", "tipo": "chave", "x": 15, "y": 32, "posicoes": ["ON", "AUTO", "OFF"] },
     { "id": "fuel-xfr", "nome": "XFR", "tipo": "botao", "x": 34, "y": 32, "posicoes": ["PUSHED OUT", "PUSHED IN"] },

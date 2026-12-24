@@ -16,10 +16,13 @@
 .controle .nome {
   font-size: 3.8px;
   text-anchor: middle;
+}
+
+.controle .nome[role] {
   cursor: pointer;
 }
 
-.controle .nome:hover {
+.controle .nome[role]:hover {
   text-decoration: underline;
 }
 

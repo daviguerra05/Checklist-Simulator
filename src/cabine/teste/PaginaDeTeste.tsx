@@ -9,12 +9,12 @@ import './teste.css'
 const GRUPOS = [
   {
     titulo: 'Chave',
-    como: 'Clique avança, clique direito volta. YAW volta ao meio ao soltar.',
+    como: 'Botão esquerdo volta uma posição, direito avança. YAW volta ao meio ao soltar.',
     ids: ['gen-1', 'signs-outlet', 'yaw-trim'],
   },
   {
     titulo: 'Knob seletor',
-    como: 'Clique avança, clique direito volta. START volta para RUN ao soltar.',
+    como: 'Botão esquerdo gira para a esquerda, direito para a direita. START volta para RUN ao soltar.',
     ids: ['bus-tie', 'test', 'start-stop-1'],
   },
   {

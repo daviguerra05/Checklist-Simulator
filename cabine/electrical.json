@@ -7,6 +7,9 @@
   "largura": 127,
   "altura": 128,
   "conferido": false,
+  "secoes": [
+    { "titulo": "ELECTRICAL", "x": 50, "y": 3.5, "largura": 90 }
+  ],
   "controles": [
     { "id": "gen-1", "nome": "GEN 1", "tipo": "chave", "x": 16, "y": 20, "posicoes": ["AUTO", "OFF"] },
     { "id": "gpu", "nome": "GPU", "tipo": "botao", "x": 49, "y": 20, "posicoes": ["PUSHED OUT", "PUSHED IN"] },

@@ -2,7 +2,7 @@
 
 .mfd {
   position: relative;
-  width: min(100%, (100vh - 78px) * 1000 / 680);
+  width: min(100%, (100vh - 92px) * 1000 / 680);
   aspect-ratio: 1000 / 680;
   container-type: inline-size;
   user-select: none;

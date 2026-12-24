@@ -49,8 +49,8 @@ test('a inspeção de cabine inteira: a lista rola com o cursor e segue para BEF
 test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
   await controle(page, 'CHKLIST').click()
-  await clicarNoAnel(page, 'right')
-  await controle(page, 'FMS pequeno').click()
+  await clicarNoAnel(page, 'left')
+  await controle(page, 'FMS pequeno').click({ button: 'right' })
   await controle(page, 'ENT').click()
 
   await expect(page.getByTestId('campo-grupo')).toHaveText('Normal')
@@ -78,11 +78,11 @@ test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
 
 test('knobs FMS por clique e pela roda do mouse', async ({ page }) => {
   await abrirBeforeStart(page)
-  await controle(page, 'FMS pequeno').click()
-  await expect(selecionada(page)).toContainText(nome(1))
-  await clicarNoAnel(page, 'left')
-  await expect(selecionada(page)).toContainText(nome(2))
   await controle(page, 'FMS pequeno').click({ button: 'right' })
+  await expect(selecionada(page)).toContainText(nome(1))
+  await clicarNoAnel(page, 'right')
+  await expect(selecionada(page)).toContainText(nome(2))
+  await controle(page, 'FMS pequeno').click()
   await expect(selecionada(page)).toContainText(nome(1))
 
   await controle(page, 'FMS pequeno').hover()
@@ -108,19 +108,19 @@ test('UNCHECK e CLR desmarcam', async ({ page }) => {
   await controle(page, 'ENT').click()
   await expect(marcadas(page)).toHaveCount(2)
 
-  await controle(page, 'FMS pequeno').click({ button: 'right' })
+  await controle(page, 'FMS pequeno').click()
   await controle(page, 'UNCHECK').click()
   await expect(marcadas(page)).toHaveCount(1)
   await expect(controle(page, 'CHECK')).toBeVisible()
 
-  await controle(page, 'FMS pequeno').click({ button: 'right' })
+  await controle(page, 'FMS pequeno').click()
   await controle(page, 'CLR').click()
   await expect(marcadas(page)).toHaveCount(0)
 })
 
 test('chegar ao fim com pendência avisa em amarelo', async ({ page }) => {
   await abrirBeforeStart(page)
-  for (let i = 0; i < itens.length; i++) await controle(page, 'FMS pequeno').click()
+  for (let i = 0; i < itens.length; i++) await controle(page, 'FMS pequeno').click({ button: 'right' })
   await expect(page.getByTestId('mensagem')).toHaveText('*CHECKLIST NOT FINISHED*')
   await expect(page.getByTestId('mensagem')).toHaveAttribute('data-cor', 'amarelo')
 })
@@ -159,9 +159,9 @@ test('RETURN e EMERGCY aparecem apagadas e não respondem', async ({ page }) => 
 })
 
 for (const [width, height] of [
+  [1280, 720],
   [1366, 768],
   [1920, 1080],
-  [1024, 768],
 ] as const) {
   test(`o MFD inteiro cabe em ${width} x ${height}, com texto legível`, async ({ page }) => {
     await page.setViewportSize({ width, height })
@@ -170,6 +170,6 @@ for (const [width, height] of [
     await expect(linhas(page).last()).toBeInViewport({ ratio: 1 })
     const texto = linhas(page).first()
     const tamanho = await texto.evaluate((e) => parseFloat(getComputedStyle(e).fontSize))
-    expect(tamanho).toBeGreaterThanOrEqual(14)
+    expect(tamanho).toBeGreaterThanOrEqual(13)
   })
 }

@@ -1,9 +1,11 @@
 import { apertar, type PropsDoControle } from './apertar'
+import { Texto } from './Texto'
 
 /** A haste inclina. */
 export function Chave(props: PropsDoControle) {
-  const { posicoes, eixo } = props.controle
+  const { posicoes, eixo, marcas } = props.controle
   const deitada = eixo === 'horizontal'
+  const esquerda = marcas === 'esquerda'
   const inclinacao = (i: number) => (i / (posicoes.length - 1)) * 2 - 1
   const atual = inclinacao(posicoes.indexOf(props.posicao))
 
@@ -25,15 +27,15 @@ export function Chave(props: PropsDoControle) {
         </g>
       </g>
       {posicoes.map((p, i) =>
-        p === 'NEUTRO' ? null : (
-          <text
+        p === 'NEUTRO' || marcas === 'nenhuma' ? null : (
+          <Texto
             key={p}
-            className={deitada ? 'marca centro' : 'marca'}
-            x={deitada ? inclinacao(i) * 13 : 9}
+            texto={p}
+            quebrar={p.length > 10}
+            className={`marca ${deitada ? 'centro' : esquerda ? 'fim' : ''}`}
+            x={deitada ? inclinacao(i) * 13 : esquerda ? -9 : 9}
             y={deitada ? -7.5 : inclinacao(i) * 6}
-          >
-            {p}
-          </text>
+          />
         ),
       )}
     </>

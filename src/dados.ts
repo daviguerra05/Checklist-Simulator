@@ -43,19 +43,24 @@ export function montarDados(
   }
 }
 
-// Na ordem do voo.
-export const dados = montarDados(
-  [esquemaChecklist.parse(safetyInspection), esquemaChecklist.parse(beforeStart)],
-  paineis,
-)
+const inspecao = esquemaChecklist.parse(safetyInspection)
 
-/** Botões soltos, molas em repouso e os demais na última posição. Revisto ao montar a cabine. */
+// Na ordem do voo.
+export const dados = montarDados([inspecao, esquemaChecklist.parse(beforeStart)], paineis)
+
+/**
+ * Todo controle cobrado na inspeção começa fora da posição pedida, para precisar ser acionado.
+ * Os demais começam em repouso: botão solto, mola no meio, chave na última posição.
+ */
 export const cabineInicial: Cabine = Object.fromEntries(
   paineis
     .flatMap((p) => p.controles)
-    .map((c) => {
-      const botao = c.tipo === 'botao' || c.tipo === 'botao-protegido'
-      const ultima = c.posicoes[botao ? 0 : c.posicoes.length - 1]!
-      return [c.id, c.mola?.[ultima] ?? ultima]
+    .map(({ id, tipo, posicoes, mola = {} }) => {
+      const pedida = inspecao.linhas
+        .flatMap((l) => (l.tipo === 'item' ? (l.acoes ?? []) : []))
+        .find((a) => a.controle === id)?.posicao
+      const fixas = posicoes.filter((p) => !mola[p])
+      const repouso = tipo.startsWith('botao') ? fixas[0]! : fixas[fixas.length - 1]!
+      return [id, repouso === pedida ? fixas.find((p) => p !== pedida)! : repouso]
     }),
 )

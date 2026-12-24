@@ -5,6 +5,7 @@ const url = 'http://localhost:5199'
 export default defineConfig({
   testDir: './testes/tela',
   fullyParallel: true,
+  workers: 4,
   use: {
     baseURL: url,
     // Usa o Edge que já vem no Windows, sem baixar outro navegador.

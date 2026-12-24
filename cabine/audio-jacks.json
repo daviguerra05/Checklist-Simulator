@@ -7,6 +7,9 @@
   "largura": 81,
   "altura": 87,
   "conferido": false,
+  "secoes": [
+    { "titulo": "AUDIO JACKS", "x": 50, "y": 6, "largura": 88 }
+  ],
   "controles": [
     { "id": "mask-mic", "nome": "MASK MIC", "tipo": "chave", "x": 74, "y": 77, "posicoes": ["ON", "OFF"], "eixo": "horizontal" }
   ]

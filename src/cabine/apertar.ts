@@ -9,14 +9,14 @@ export type PropsDoControle = {
 }
 
 /**
- * Apertar avança uma posição; com o botão direito, volta uma.
+ * O botão esquerdo do mouse volta uma posição e o direito avança: esquerda e direita, como a mão.
  * Posição com mola só dura enquanto o botão do mouse está apertado.
  */
 export function apertar({ controle, posicao, aoMover }: PropsDoControle) {
   return {
     onPointerDown: (e: PointerEvent) => {
       if (e.button !== 0 && e.button !== 2) return
-      const nova = vizinha(controle, posicao, e.button === 0 ? 1 : -1)
+      const nova = vizinha(controle, posicao, e.button === 0 ? -1 : 1)
       if (nova === posicao) return
       aoMover(nova)
 

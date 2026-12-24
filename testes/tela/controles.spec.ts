@@ -21,46 +21,46 @@ test('chave de 2 posições: cada clique troca', async ({ page }) => {
   await espera(page, 'gen-1', 'OFF')
 })
 
-test('chave de 3 posições: clique avança, clique direito volta, e para nas pontas', async ({
+test('chave de 3 posições: botão direito avança, esquerdo volta, e para nas pontas', async ({
   page,
 }) => {
   const id = 'signs-outlet'
   await espera(page, id, 'OFF/ON')
-  await controle(page, id).click()
+  await controle(page, id).click({ button: 'right' })
   await espera(page, id, 'OFF/ON')
-  await controle(page, id).click({ button: 'right' })
-  await espera(page, id, 'BELTS/ON')
-  await controle(page, id).click({ button: 'right' })
-  await espera(page, id, 'PED-BELTS/OFF')
   await controle(page, id).click()
+  await espera(page, id, 'BELTS/ON')
+  await controle(page, id).click()
+  await espera(page, id, 'PED-BELTS/OFF')
+  await controle(page, id).click({ button: 'right' })
   await espera(page, id, 'BELTS/ON')
 })
 
 test('chave com mola: fica enquanto o botão está apertado e volta ao soltar', async ({ page }) => {
   const id = 'yaw-trim'
   await espera(page, id, 'NEUTRO')
-  await segurar(page, id)
-  await espera(page, id, 'RIGHT')
-  await page.mouse.up()
-  await espera(page, id, 'NEUTRO')
   await segurar(page, id, 'right')
-  await espera(page, id, 'LEFT')
+  await espera(page, id, 'RIGHT')
   await page.mouse.up({ button: 'right' })
+  await espera(page, id, 'NEUTRO')
+  await segurar(page, id)
+  await espera(page, id, 'LEFT')
+  await page.mouse.up()
   await espera(page, id, 'NEUTRO')
 })
 
 test('knob: gira entre as marcas, e START volta para RUN ao soltar', async ({ page }) => {
-  await controle(page, 'bus-tie').click({ button: 'right' })
+  await controle(page, 'bus-tie').click()
   await espera(page, 'bus-tie', 'AUTO')
 
   const id = 'start-stop-1'
-  await controle(page, id).click({ button: 'right' })
-  await espera(page, id, 'STOP')
   await controle(page, id).click()
+  await espera(page, id, 'STOP')
+  await controle(page, id).click({ button: 'right' })
   await espera(page, id, 'RUN')
-  await segurar(page, id)
+  await segurar(page, id, 'right')
   await espera(page, id, 'START')
-  await page.mouse.up()
+  await page.mouse.up({ button: 'right' })
   await espera(page, id, 'RUN')
 })
 
@@ -122,7 +122,7 @@ test('alavanca: é arrastada e encaixa na posição mais próxima', async ({ pag
 test('punho: puxa e empurra', async ({ page }) => {
   for (const [id, a, b] of [
     ['oxygen-bottle', 'PULLED', 'PUSHED'],
-    ['parking-brake', 'SET', 'RELEASED'],
+    ['parking-brake', 'RELEASED', 'SET'],
   ] as const) {
     await espera(page, id, a)
     await controle(page, id).click()

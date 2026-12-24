@@ -118,15 +118,15 @@ export function Mfd({ visao, enviar }: Props) {
         <text x="924" y="474">FMS</text>
         <Botao
           nome="FMS grande"
-          aoClicar={girar('grande', 1)}
-          aoClicarDireito={girar('grande', -1)}
+          aoClicar={girar('grande', -1)}
+          aoClicarDireito={girar('grande', 1)}
         >
           <KnobDesenhado raio={56} marcas={24} angulo={angulo.grande} />
         </Botao>
         <Botao
           nome="FMS pequeno"
-          aoClicar={girar('pequeno', 1)}
-          aoClicarDireito={girar('pequeno', -1)}
+          aoClicar={girar('pequeno', -1)}
+          aoClicarDireito={girar('pequeno', 1)}
         >
           <KnobDesenhado raio={33} marcas={16} angulo={angulo.pequeno} />
         </Botao>

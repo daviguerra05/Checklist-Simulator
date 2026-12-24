@@ -32,6 +32,8 @@ const esquemaControle = z
     eixo: z.literal('horizontal').optional(),
     /** Curso da alavanca, em % da altura do painel. */
     curso: porcentagem.optional(),
+    /** Lado das posições gravadas na chave e na alavanca. O padrão é a direita. */
+    marcas: z.enum(['esquerda', 'nenhuma']).optional(),
     /** Desenho do punho. O de barra trava girando, como o do parking brake. */
     forma: z.enum(['redondo', 'barra']).optional(),
   })
@@ -54,6 +56,10 @@ export const esquemaPainel = z.strictObject({
   altura: z.number().positive(),
   /** Posições conferidas pelo piloto no simulador. Só o usuário muda para true. */
   conferido: z.boolean(),
+  /** Títulos gravados que juntam controles. x e y são o centro; medidas em % do painel. */
+  secoes: z
+    .array(z.strictObject({ titulo: texto, x: porcentagem, y: porcentagem, largura: porcentagem }))
+    .optional(),
   controles: z.array(esquemaControle).min(1),
 })
 

@@ -1,0 +1,17 @@
+.painel .chapa {
+  fill: #1b1d1f;
+  stroke: #4a4e52;
+  stroke-width: 0.8;
+}
+
+.painel .filete {
+  stroke: #a9adb0;
+  stroke-width: 0.5;
+}
+
+.painel .titulo {
+  fill: #eef0f1;
+  font: 700 4px 'Arial Narrow', Arial, sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}

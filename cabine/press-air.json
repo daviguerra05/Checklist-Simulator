@@ -7,10 +7,14 @@
   "largura": 155,
   "altura": 73,
   "conferido": false,
+  "secoes": [
+    { "titulo": "PRESSURIZATION", "x": 22, "y": 5, "largura": 38 },
+    { "titulo": "AIR CONDITIONING", "x": 69, "y": 5, "largura": 52 }
+  ],
   "controles": [
-    { "id": "press-mode", "nome": "MODE", "tipo": "chave", "x": 14, "y": 31, "posicoes": ["MAN", "AUTO"] },
+    { "id": "press-mode", "nome": "MODE", "tipo": "chave", "x": 14, "y": 31, "posicoes": ["MAN", "AUTO"], "marcas": "esquerda" },
     { "id": "bleed", "nome": "BLEED", "tipo": "knob", "x": 30, "y": 34, "posicoes": ["OFF VENT", "1", "BOTH", "2"] },
-    { "id": "cabin-alt", "nome": "CABIN ALT", "tipo": "chave", "x": 14, "y": 70, "posicoes": ["UP", "NEUTRO", "DN"], "mola": { "UP": "NEUTRO", "DN": "NEUTRO" } },
+    { "id": "cabin-alt", "nome": "CABIN ALT", "tipo": "chave", "x": 14, "y": 70, "posicoes": ["UP", "NEUTRO", "DN"], "mola": { "UP": "NEUTRO", "DN": "NEUTRO" }, "marcas": "esquerda" },
     { "id": "dump", "nome": "DUMP", "tipo": "botao-protegido", "x": 30, "y": 69, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
     { "id": "ckpt-fan", "nome": "CKPT FAN", "tipo": "chave", "x": 51, "y": 31, "posicoes": ["HI", "MED", "LO"] },
     { "id": "cabin-fan", "nome": "CABIN FAN", "tipo": "chave", "x": 67, "y": 31, "posicoes": ["HI", "MED", "LO"] },

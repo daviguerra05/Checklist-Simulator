@@ -7,6 +7,9 @@
   "largura": 127,
   "altura": 56,
   "conferido": false,
+  "secoes": [
+    { "titulo": "OXYGEN", "x": 50, "y": 6, "largura": 90 }
+  ],
   "controles": [
     { "id": "supply-control", "nome": "SUPPLY CONTROL", "tipo": "knob", "x": 26, "y": 54, "posicoes": ["CREW ONLY", "PAX AUTO", "PAX OVRD"] },
     { "id": "oxygen-bottle", "nome": "PULL TO CUTOUT / PUSH TO RESTORE", "tipo": "punho", "forma": "redondo", "x": 71, "y": 49, "posicoes": ["PUSHED", "PULLED"] }

@@ -7,9 +7,14 @@
   "largura": 153,
   "altura": 73,
   "conferido": false,
+  "secoes": [
+    { "titulo": "HEATING", "x": 31, "y": 5, "largura": 54 },
+    { "titulo": "TAWS", "x": 31, "y": 51, "largura": 54 },
+    { "titulo": "ICE PROTECTION", "x": 77, "y": 5, "largura": 36 }
+  ],
   "controles": [
     { "id": "wshld-1", "nome": "WSHLD 1", "tipo": "chave", "x": 14, "y": 32, "posicoes": ["ON", "OFF"] },
-    { "id": "wshld-2", "nome": "WSHLD 2", "tipo": "chave", "x": 31, "y": 32, "posicoes": ["ON", "OFF"] },
+    { "id": "wshld-2", "nome": "WSHLD 2", "tipo": "chave", "x": 31, "y": 32, "posicoes": ["ON", "OFF"], "marcas": "nenhuma" },
     { "id": "ads-aoa", "nome": "ADS/AOA", "tipo": "knob", "x": 47, "y": 35, "posicoes": ["OFF", "AUTO", "ON"] },
     { "id": "gs-inhib", "nome": "G/S INHIB", "tipo": "botao", "x": 15, "y": 76, "posicoes": ["PUSHED OUT", "PUSHED IN"] },
     { "id": "flap-ovrd", "nome": "FLAP OVRD", "tipo": "botao-protegido", "x": 31, "y": 76, "posicoes": ["PUSHED OUT", "PUSHED IN"] },

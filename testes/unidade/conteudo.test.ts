@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest'
 import beforeStart from '../../conteudo/before-start.json'
 import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json'
 import { esquemaChecklist } from '../../conteudo/esquema'
-import { montarDados, paineis } from '../../src/dados'
+import { cabineInicial, montarDados, paineis } from '../../src/dados'
 
 test.each([beforeStart, inspecao])('$nome segue o esquema', (checklist) => {
   expect(() => esquemaChecklist.parse(checklist)).not.toThrow()
@@ -29,6 +29,14 @@ describe('ligação dos itens com a cabine', () => {
     expect(comAcao('gpu', null)).not.toThrow()
     expect(comAcao('nao-existe', null)).toThrow('nao-existe')
     expect(comAcao('batt-1', 'AUTO')).toThrow('AUTO')
+  })
+
+  test('todo controle cobrado na inspeção começa fora da posição pedida', () => {
+    const acoes = esquemaChecklist
+      .parse(inspecao)
+      .linhas.flatMap((l) => (l.tipo === 'item' ? (l.acoes ?? []) : []))
+    const prontos = acoes.filter((a) => a.posicao === cabineInicial[a.controle])
+    expect(prontos).toEqual([])
   })
 
   test('todo item da inspeção diz o que pede na cabine', () => {

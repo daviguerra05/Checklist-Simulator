@@ -32,7 +32,7 @@ Página de checklist: 1 SYSTEM, 6 CHECK, 7 RETURN, 11 EXIT, 12 EMERGCY.
 | Alavanca | FLAP, thrust levers, LDG GEAR | Desliza entre as posições |
 | Punho | Válvula de oxigênio, parking brake | Puxa ou empurra |
 
-Interação no computador: clique avança uma posição, clique direito volta, alavanca é arrastada.
+Interação no computador: botão esquerdo do mouse volta uma posição (gira para a esquerda), direito avança (gira para a direita), alavanca é arrastada.
 Clique no nome da chave registra "conferi" sem mover.
 FMS: roda do mouse gira o pequeno, Shift com a roda gira o grande. Teclado: setas, Enter (ENT), Backspace (CLR).
 

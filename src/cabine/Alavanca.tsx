@@ -6,7 +6,8 @@ type Props = PropsDoControle & { curso: number }
 
 /** Desliza entre as posições e encaixa na mais próxima. */
 export function Alavanca({ controle, posicao, aoMover, curso }: Props) {
-  const { posicoes } = controle
+  const { posicoes, marcas } = controle
+  const esquerda = marcas === 'esquerda'
   const trilho = useRef<SVGRectElement>(null)
   /** Distância entre o ponteiro e o centro da manopla no início do arrasto. */
   const pega = useRef<number | null>(null)
@@ -39,8 +40,8 @@ export function Alavanca({ controle, posicao, aoMover, curso }: Props) {
       />
       {posicoes.map((p, i) => (
         <g key={p} transform={`translate(0 ${lugarNoCurso(controle, i, curso)})`}>
-          <rect className="ponto" x="10.5" y="-0.7" width="3" height="1.4" />
-          <text className="marca" x="15">
+          <rect className="ponto" x={esquerda ? -13.5 : 10.5} y="-0.7" width="3" height="1.4" />
+          <text className={esquerda ? 'marca fim' : 'marca'} x={esquerda ? -15 : 15}>
             {p}
           </text>
         </g>

@@ -7,12 +7,15 @@
   "largura": 194,
   "altura": 53,
   "conferido": false,
+  "secoes": [
+    { "titulo": "LIGHTS", "x": 50, "y": 8, "largura": 92 }
+  ],
   "controles": [
     { "id": "ldg-taxi", "nome": "LDG/TAXI", "tipo": "chave", "x": 12, "y": 60, "posicoes": ["LDG", "TAXI", "OFF"] },
     { "id": "nav", "nome": "NAV", "tipo": "chave", "x": 27, "y": 60, "posicoes": ["ON", "OFF"] },
-    { "id": "strobe", "nome": "STROBE", "tipo": "chave", "x": 44, "y": 60, "posicoes": ["ON", "OFF"] },
+    { "id": "strobe", "nome": "STROBE", "tipo": "chave", "x": 44, "y": 60, "posicoes": ["ON", "OFF"], "marcas": "nenhuma" },
     { "id": "ckpt-panel", "nome": "CKPT PANEL", "tipo": "knob", "x": 58, "y": 60, "posicoes": ["OFF", "BRT"] },
     { "id": "up-wash", "nome": "UP WASH", "tipo": "knob", "x": 73, "y": 60, "posicoes": ["OFF", "BRT"] },
-    { "id": "effect", "nome": "EFFECT", "tipo": "chave", "x": 88, "y": 60, "posicoes": ["BRIGHT", "DIM", "OFF"] }
+    { "id": "effect", "nome": "EFFECT", "tipo": "chave", "x": 86, "y": 60, "posicoes": ["BRIGHT", "DIM", "OFF"] }
   ]
 }
