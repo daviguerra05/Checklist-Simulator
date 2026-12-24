@@ -1,0 +1,14 @@
+# Manuais e poster: confidenciais, nunca versionar
+Docs Aeronave Phenom 100/
+Docs Painel Garmin 1000 Prodigy/
+*.pdf
+*.PDF
+
+# Projeto
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.env*
+*.log
