@@ -4,6 +4,15 @@ Treino pessoal de checklists: você lê o item no MFD, acha a chave na cabine, a
 
 **Somente para estudo, não usar em voo.**
 
+## Jeito mais fácil
+
+No Windows, com o Node.js instalado, dê dois cliques em `abrir-simulador.bat`, na pasta do projeto.
+Ele instala o que faltar, inicia o simulador e abre o navegador. Para fechar, feche a janela preta.
+
+Se o Windows mostrar um aviso de segurança, confira se o arquivo veio deste projeto antes de permitir.
+
+O passo a passo abaixo faz o mesmo, comando por comando.
+
 ## Antes de começar
 
 Você precisa de:
@@ -55,8 +64,9 @@ Depois de instalado, funciona sem internet.
 
 O simulador já abre em `0.0.0.0`, ou seja, aceita outros aparelhos da mesma rede Wi-Fi.
 
-1. No computador, rode `npm run dev`, como acima.
+1. No computador, abra o simulador, pelo `.bat` ou com `npm run dev`.
 2. No tablet, abra o endereço que aparece em `Network`, por exemplo `http://192.168.0.10:5173`.
+   Se houver mais de um, use o que tem `Wi-Fi` ao lado.
 
 Se o Windows perguntar sobre o firewall, permita só em redes privadas. Evite usar em Wi-Fi público: qualquer
 pessoa na rede consegue abrir o simulador, que traz texto dos manuais. Os PDFs e o pôster ficam bloqueados.

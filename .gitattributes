@@ -1,0 +1,2 @@
+# O cmd do Windows exige CRLF em .bat.
+*.bat text eol=crlf
