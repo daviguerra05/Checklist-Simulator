@@ -8,3 +8,4 @@
 | Nome da posição de gelo no knob TEST | SOP-4590 (3-00, p. 47): ICE PROT | SOP-4590 (3-00, p. 79) e POH 6-14-05: ICE DET | Provisório: ICE DET. O piloto confere no simulador ao fim da fase 3 |
 | Ordem de HYD PUMP e ELT | SOP-4590, lista (3-00, p. 6): HYD PUMP antes de ELT | SOP-4590, detalhamento (3-00, p. 22): ELT antes de HYD PUMP | Provisório: ordem da lista. Confirmar com o piloto |
 | Posição de AFCS Control Unit | Exemplo do guia Garmin 190-00728-04 (p. 605): BEFORE START | SOP-4590 rev. 7 (3-00, p. 11): AFTER START | Usar o SOP; o guia avisa que é só exemplo |
+| SPD Selector Knob (if applicable) no BEFORE START | SOP-4590, lista (3-00, p. 9): não aparece | SOP-4590, detalhamento (3-00, p. 42): MAN, entre External Lights e Fuel Quantity and Balance | Provisório: seguir a lista, sem o item. Confirmar com o piloto |

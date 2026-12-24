@@ -16,5 +16,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["src", "testes", "vite.config.ts", "playwright.config.ts"]
+  "include": ["src", "conteudo", "testes", "vite.config.ts", "playwright.config.ts"]
 }

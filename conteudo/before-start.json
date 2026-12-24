@@ -1,0 +1,175 @@
+{
+  "id": "before-start",
+  "nome": "BEFORE START",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "Oxygen Mask Flow and Microphone",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fire Protection",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Annunciator",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Stall Protection",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "TEST Panel",
+      "resposta": "OFF",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "SIGNS/OUTLET Switch",
+      "resposta": "BELTS/ON",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "External Lights",
+      "resposta": "AS REQ",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Fuel Quantity and Balance",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Oxygen Pressure for Dispatch",
+      "resposta": "CKD",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 9"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "ENG IGNITION Switches",
+      "resposta": "AUTO",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Thrust Levers",
+      "resposta": "IDLE",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Parking Brake",
+      "resposta": "SET",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 10"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Doors",
+      "resposta": "CLOSED",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 10"
+      },
+      "conferido": false
+    }
+  ]
+}
