@@ -36,11 +36,3 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 | PARKING BRAKE: puxa e gira 90° para travar? | Puxa e gira | |
 | INSP LIGHT fica no painel ICE PROTECTION? | Sim | |
 | Falta algum controle que você usa nos checklists? | | |
-
-## Primeira pessoa
-
-Em `visoes.html`, clique em "Ver em primeira pessoa" e olhe nas quatro direções.
-
-| Pergunta | Resposta |
-| --- | --- |
-| A direção de cada painel é a que você vê do assento esquerdo? | |

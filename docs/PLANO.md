@@ -92,6 +92,10 @@ Testar só com o painel ELECTRICAL, nas duas visões. Adotar se os três critér
 
 Se um falhar, manter a visão plana. A perspectiva é aproximada: o pôster não traz ângulos nem distâncias.
 
+**Decisão do usuário (24/12/2026): manter a visão plana.** O critério 1 falhou em 1366 x 768: nomes com 7 a 9 px
+em primeira pessoa, contra 13 px na plana ampliada. Os critérios 2 e 3 não foram medidos.
+A primeira pessoa não vai para os demais painéis.
+
 ## Procedimentos da fase 6
 
 | Procedimento | Fonte no SOP |
