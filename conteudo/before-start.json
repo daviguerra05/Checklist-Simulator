@@ -95,6 +95,19 @@
     },
     {
       "tipo": "item",
+      "desafio": "SPD Selector Knob (if applicable)",
+      "resposta": "MAN",
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 42"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
       "desafio": "Fuel Quantity and Balance",
       "resposta": "CKD",
       "motivo": null,

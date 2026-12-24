@@ -1,14 +1,14 @@
-import type { Checklist, Dados, Estado, Grupo, Local, Tecla } from './tipos'
+import type { Checklist, Dados, Estado, Grupo, Linha, Local, Tecla } from './tipos'
 
 // Perguntas sobre dados e estado, usadas por executar e por ver.
 
-export function grupoDe(dados: Dados, local: Local): Grupo {
+export function grupoDe<L extends Linha>(dados: Dados<L>, local: Local): Grupo<L> {
   const grupo = dados.grupos.find((g) => g.id === local.grupo)
   if (!grupo) throw new Error(`Grupo inexistente: ${local.grupo}`)
   return grupo
 }
 
-export function checklistDe(dados: Dados, local: Local): Checklist {
+export function checklistDe<L extends Linha>(dados: Dados<L>, local: Local): Checklist<L> {
   const checklist = grupoDe(dados, local).checklists.find((c) => c.id === local.checklist)
   if (!checklist) throw new Error(`Checklist inexistente: ${local.checklist}`)
   return checklist

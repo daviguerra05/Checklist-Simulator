@@ -12,26 +12,26 @@ export type TipoLinha =
   | 'remissao'
   | 'tabela'
 
-/** O motor só precisa do tipo. O conteúdo completo da linha passa por ele sem ser lido. */
+/** O motor só lê o tipo. `L`, nos tipos abaixo, é a linha completa do conteúdo, que passa por ele intacta. */
 export type Linha = { readonly tipo: TipoLinha }
 
 /** O id é único entre todos os grupos: é a chave das marcações. */
-export type Checklist = {
+export type Checklist<L extends Linha = Linha> = {
   readonly id: string
   readonly nome: string
-  readonly linhas: readonly Linha[]
+  readonly linhas: readonly L[]
 }
 
-export type Grupo = {
+export type Grupo<L extends Linha = Linha> = {
   readonly id: string
   readonly nome: string
   readonly emergencia: boolean
-  readonly checklists: readonly Checklist[]
+  readonly checklists: readonly Checklist<L>[]
 }
 
-export type Dados = {
+export type Dados<L extends Linha = Linha> = {
   readonly cartao: 'valido' | 'invalido' | 'ausente'
-  readonly grupos: readonly Grupo[]
+  readonly grupos: readonly Grupo<L>[]
   /** controle -> posições válidas */
   readonly controles: Readonly<Record<string, readonly string[]>>
 }
@@ -82,22 +82,22 @@ export type Comando =
 
 export type Cor = 'azul-claro' | 'branco' | 'verde' | 'cinza' | 'amarelo' | 'vermelho'
 
-export type LinhaVista = {
-  readonly linha: Linha
+export type LinhaVista<L extends Linha = Linha> = {
+  readonly linha: L
   readonly marcada: boolean
   readonly selecionada: boolean
   /** null: o guia Garmin não define cor para este tipo de linha. */
   readonly cor: Cor | null
 }
 
-export type Visao = {
+export type Visao<L extends Linha = Linha> = {
   /** Teclas que respondem agora. */
   readonly teclas: Readonly<Record<Tecla, boolean>>
   /** null com a página de checklist fechada. */
   readonly pagina: {
     readonly grupo: { readonly nome: string; readonly selecionado: boolean }
     readonly checklist: { readonly nome: string; readonly selecionado: boolean }
-    readonly linhas: readonly LinhaVista[]
+    readonly linhas: readonly LinhaVista<L>[]
     readonly rotuloCheck: 'CHECK' | 'UNCHECK'
     readonly mensagem: { readonly texto: string; readonly cor: Cor } | null
     readonly fim: { readonly texto: string; readonly selecionado: boolean }

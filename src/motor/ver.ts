@@ -7,7 +7,7 @@ import {
   proximoChecklist,
   teclasDisponiveis,
 } from './consultas'
-import type { Cor, Dados, Estado, TipoLinha, Visao } from './tipos'
+import type { Cor, Dados, Estado, Linha, TipoLinha, Visao } from './tipos'
 
 // Guia Garmin 190-00728-04 Rev. A, p. 604. O guia não define os demais tipos de linha.
 const COR_DA_LINHA: Partial<Record<TipoLinha, Cor>> = {
@@ -17,12 +17,12 @@ const COR_DA_LINHA: Partial<Record<TipoLinha, Cor>> = {
 }
 
 /** Calcula o que a tela mostra. */
-export function ver(dados: Dados, estado: Estado): Visao {
+export function ver<L extends Linha>(dados: Dados<L>, estado: Estado): Visao<L> {
   const teclas = teclasDisponiveis(dados, estado)
   return { teclas, pagina: estado.aberta ? verPagina(dados, estado) : null }
 }
 
-function verPagina(dados: Dados, estado: Estado): Visao['pagina'] {
+function verPagina<L extends Linha>(dados: Dados<L>, estado: Estado): Visao<L>['pagina'] {
   const { local } = estado
   const { cursor } = local
   const grupo = grupoDe(dados, local)

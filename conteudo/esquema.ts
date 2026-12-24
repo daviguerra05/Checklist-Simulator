@@ -28,3 +28,4 @@ export const esquemaChecklist = z.strictObject({
 })
 
 export type ChecklistCadastrado = z.infer<typeof esquemaChecklist>
+export type LinhaCadastrada = ChecklistCadastrado['linhas'][number]
