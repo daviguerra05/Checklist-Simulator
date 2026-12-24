@@ -26,7 +26,7 @@ Cada painel é um arquivo em `cabine/`: posição errada se corrige só ali.
 
 | Pergunta | Como está na tela | Resposta |
 | --- | --- | --- |
-| Existe SPD Selector Knob com a posição MAN? Onde? | Não aparece na cabine | |
+| Existe SPD Selector Knob com a posição MAN? Onde? | Só o SPD SEL do AFCS, sem MAN | |
 | Ordem das posições do knob TEST | FIRE, ANN, OFF, STALL PROT, ICE DET | |
 | A última se chama ICE DET ou ICE PROT? | ICE DET | |
 | O knob das sondas se chama ADS/AOA ou ADS PROBES? | ADS/AOA | |

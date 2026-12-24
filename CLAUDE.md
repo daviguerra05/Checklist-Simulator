@@ -44,7 +44,9 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
 
 ## Scan flow
 
-- Cobra a ordem exata da lista NORMAL CHECKLIST do SOP (3-00, p. 5 a 18), não a do detalhamento (p. 19 em diante).
+- Cobra a ordem exata dos itens cadastrados, na fonte definida pela regra 3. No SOP, vale a lista NORMAL CHECKLIST
+  (3-00, p. 5 a 18), não o detalhamento (p. 19 em diante).
+- Dentro de um mesmo item, vale qualquer ordem, salvo quando ele repete um controle ou usa mola (TEST e depois START).
 - Ação fora de ordem não é bloqueada nem avisada na hora. A revisão mostra a sequência feita ao lado da correta.
 - Chaves em par (1 & 2) valem em qualquer ordem entre si.
 - Chave já na posição certa conta quando o usuário clica no nome dela.

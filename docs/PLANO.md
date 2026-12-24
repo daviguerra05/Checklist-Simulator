@@ -70,6 +70,9 @@ Só "item" recebe marcação.
 | 9. Em espera | Gelo, Smoke e Non-Annunciated | Depende do QRH do G1000 |
 | 10. Em espera | Annunciated e busca por CAS | Depende do QRH do G1000 |
 
+**Situação em 24/12/2026:** fases 0 a 8 construídas. Falta a conferência do conteúdo pelo usuário e pelo piloto, nos
+arquivos `docs/CONFERENCIA-*.md`. Fases 9 e 10 seguem em espera do QRH do G1000.
+
 Primeira versão completa: fim da fase 5. As fases 0 a 8 usam só o material da pasta.
 
 ## Modos
@@ -94,7 +97,7 @@ Se um falhar, manter a visão plana. A perspectiva é aproximada: o pôster não
 
 **Decisão do usuário (24/12/2026): manter a visão plana.** O critério 1 falhou em 1366 x 768: nomes com 7 a 9 px
 em primeira pessoa, contra 13 px na plana ampliada. Os critérios 2 e 3 não foram medidos.
-A primeira pessoa não vai para os demais painéis.
+A primeira pessoa não vai para os demais painéis. A página do teste foi apagada; está no histórico do Git (`71515ae`).
 
 ## Procedimentos da fase 6
 
