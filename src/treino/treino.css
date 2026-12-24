@@ -7,6 +7,10 @@
   font-size: 14px;
 }
 
+.treino-linha[hidden] {
+  display: none;
+}
+
 .treino-linha {
   display: flex;
   flex-wrap: wrap;
@@ -208,14 +212,16 @@
   align-items: center;
   box-sizing: border-box;
   width: 100%;
-  min-height: 74px;
-  margin-top: 8px;
-  padding: 10px 14px;
+  /* Encolhe até caber: o que passar rola dentro da faixa. */
+  min-height: 52px;
+  overflow: hidden;
+  padding: 6px 14px;
   background: #22272b;
   border: 1px solid #4a4f54;
   border-radius: 8px;
   color: #e8eaec;
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1.3;
 }
 
 .faixa > strong {
@@ -223,15 +229,26 @@
   font-size: 17px;
 }
 
+/* As chamadas ficam lado a lado; cada ação tem a própria linha. */
+
 .faixa ul {
+  display: flex;
+  max-height: 100%;
+  overflow: auto;
   flex: 1;
+  flex-wrap: wrap;
+  column-gap: 18px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .faixa li {
-  padding: 2px 0;
+  padding: 1px 0;
+}
+
+.faixa li:not([data-tipo='chamada']) {
+  flex-basis: 100%;
 }
 
 .faixa li[data-tipo='chamada'] {
@@ -258,18 +275,9 @@
 }
 
 .faixa small {
-  display: block;
-  padding-left: 38px;
+  margin-left: 8px;
   color: #a3a8ae;
-  white-space: pre-line;
-}
-
-.faixa th,
-.faixa td {
-  padding: 1px 14px 1px 0;
-  font-size: 13px;
-  font-weight: normal;
-  text-align: left;
+  font-size: 12px;
 }
 
 .faixa button {

@@ -104,7 +104,7 @@ export function BarraDeTreino(props: Props) {
           </button>
         )}
       </div>
-      <div className="treino-linha">
+      <div className="treino-linha" hidden={semMfd && !!treino}>
         {demo.quadro ? (
           <>
             <button type="button" onClick={soltar(() => demo.pular(-1))}>

@@ -1,4 +1,4 @@
-import { type CSSProperties, useEffect, useState } from 'react'
+import { type CSSProperties, type MouseEvent, useEffect, useRef, useState } from 'react'
 import type { Painel } from '../../cabine/esquema'
 import './cabine.css'
 import { PainelDaCabine } from './PainelDaCabine'
@@ -12,16 +12,34 @@ type Props = {
   destaque?: string | null
 }
 
-/** Trecho da cabine que aparece, na escala dos JSON de painel. O lado direito não tem controles. */
-const VISTA = { x: -20, y: 365, largura: 1100, altura: 1560 }
+/** Trecho mínimo da cabine que aparece, na escala dos JSON. O lado direito não tem controles. */
+const TRECHO = { x: -20, y: 365, largura: 1100, altura: 1560 }
 const MARGEM = 10
 const AMPLIACAO_MAXIMA = 8.5
+/** Com a cabine pequena na tela, amplia mais: um painel nunca precisa passar disto, em px por unidade. */
+const PIXELS_POR_UNIDADE = 4.2
+/** Toque perto de um painel pequeno também vale. */
+const FOLGA_DO_TOQUE = 45
+
+type Vista = typeof TRECHO & { readonly pixels: number }
 
 export function Cabine({ paineis, posicoes, aoMover, aoConferir, destaque }: Props) {
   const [ampliado, setAmpliado] = useState<string | null>(null)
+  const desenho = useRef<SVGSVGElement>(null)
+  const [vista, setVista] = useState<Vista>({ ...TRECHO, pixels: 0.45 })
   const painel =
     paineis.find((p) => p.controles.some((c) => c.id === destaque)) ??
     paineis.find((p) => p.id === ampliado)
+
+  useEffect(() => {
+    const elemento = desenho.current
+    if (!elemento) return
+    const observador = new ResizeObserver(([medida]) => {
+      if (medida) setVista(enquadrar(medida.contentRect.width, medida.contentRect.height))
+    })
+    observador.observe(elemento)
+    return () => observador.disconnect()
+  }, [])
 
   useEffect(() => {
     const fechar = (e: KeyboardEvent) => e.key === 'Escape' && setAmpliado(null)
@@ -29,14 +47,19 @@ export function Cabine({ paineis, posicoes, aoMover, aoConferir, destaque }: Pro
     return () => window.removeEventListener('keydown', fechar)
   }, [])
 
+  const tocarNoFundo = (e: MouseEvent) => {
+    setAmpliado(painel ? null : maisPerto(paineis, desenho.current!, e))
+  }
+
   return (
     <svg
+      ref={desenho}
       className="cabine"
       data-testid="cabine"
-      viewBox={`${VISTA.x} ${VISTA.y} ${VISTA.largura} ${VISTA.altura}`}
+      viewBox={`${vista.x} ${vista.y} ${vista.largura} ${vista.altura}`}
     >
-      <g onClick={() => setAmpliado(null)}>
-        <Fundo />
+      <g onClick={tocarNoFundo}>
+        <Fundo vista={vista} />
       </g>
       {paineis.map((p) => (
         <g key={p.id} transform={`translate(${p.x} ${p.y})`}>
@@ -56,7 +79,7 @@ export function Cabine({ paineis, posicoes, aoMover, aoConferir, destaque }: Pro
         </g>
       ))}
       {painel && (
-        <g key={painel.id} className="ampliado" data-testid="ampliado" style={ampliar(painel)}>
+        <g key={painel.id} className="ampliado" data-testid="ampliado" style={ampliar(painel, vista)}>
           <PainelDaCabine
             painel={painel}
             posicoes={posicoes}
@@ -70,19 +93,46 @@ export function Cabine({ paineis, posicoes, aoMover, aoConferir, destaque }: Pro
   )
 }
 
+/** Abre a vista para os lados ou para baixo até ela ter a forma do espaço na tela. */
+function enquadrar(larguraNaTela: number, alturaNaTela: number): Vista {
+  const pixels = Math.min(larguraNaTela / TRECHO.largura, alturaNaTela / TRECHO.altura)
+  const largura = larguraNaTela / pixels
+  const altura = alturaNaTela / pixels
+  return {
+    x: TRECHO.x - (largura - TRECHO.largura) / 2,
+    y: TRECHO.y - (altura - TRECHO.altura) / 2,
+    largura,
+    altura,
+    pixels,
+  }
+}
+
+function maisPerto(paineis: readonly Painel[], desenho: SVGSVGElement, e: MouseEvent) {
+  const ponto = new DOMPoint(e.clientX, e.clientY).matrixTransform(
+    desenho.getScreenCTM()!.inverse(),
+  )
+  const distancia = ({ x, y, largura, altura }: Painel) =>
+    Math.hypot(
+      Math.max(x - ponto.x, 0, ponto.x - x - largura),
+      Math.max(y - ponto.y, 0, ponto.y - y - altura),
+    )
+  const perto = paineis.toSorted((a, b) => distancia(a) - distancia(b))[0]
+  return perto && distancia(perto) <= FOLGA_DO_TOQUE ? perto.id : null
+}
+
 /** O painel cresce a partir do próprio lugar, só o bastante deslocado para caber na vista. */
-function ampliar({ x, y, largura, altura }: Painel): CSSProperties {
+function ampliar({ x, y, largura, altura }: Painel, vista: Vista): CSSProperties {
   const escala = Math.min(
-    (VISTA.largura - 2 * MARGEM) / largura,
-    (VISTA.altura - 2 * MARGEM) / altura,
-    AMPLIACAO_MAXIMA,
+    (vista.largura - 2 * MARGEM) / largura,
+    (vista.altura - 2 * MARGEM) / altura,
+    Math.max(AMPLIACAO_MAXIMA, PIXELS_POR_UNIDADE / vista.pixels),
   )
   const encaixar = (centro: number, tamanho: number, inicio: number, total: number) => {
     const ideal = centro - tamanho / 2
     return Math.min(Math.max(ideal, inicio + MARGEM), inicio + total - MARGEM - tamanho)
   }
-  const ax = encaixar(x + largura / 2, largura * escala, VISTA.x, VISTA.largura)
-  const ay = encaixar(y + altura / 2, altura * escala, VISTA.y, VISTA.altura)
+  const ax = encaixar(x + largura / 2, largura * escala, vista.x, vista.largura)
+  const ay = encaixar(y + altura / 2, altura * escala, vista.y, vista.altura)
   return {
     '--de': `translate(${x}px, ${y}px)`,
     transform: `translate(${ax}px, ${ay}px) scale(${escala})`,
@@ -90,15 +140,15 @@ function ampliar({ x, y, largura, altura }: Painel): CSSProperties {
 }
 
 /** Contorno da cabine, só para situar os painéis. */
-function Fundo() {
+function Fundo({ vista }: { vista: Vista }) {
   return (
     <>
       <rect
         className="vazio"
-        x={VISTA.x}
-        y={VISTA.y}
-        width={VISTA.largura}
-        height={VISTA.altura}
+        x={vista.x}
+        y={vista.y}
+        width={vista.largura}
+        height={vista.altura}
       />
       <rect className="corpo" x="640" y="368" width="220" height="80" rx="10" />
       <path

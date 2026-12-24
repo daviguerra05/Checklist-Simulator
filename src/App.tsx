@@ -246,6 +246,8 @@ function Ajuda() {
       <p className="ajuda para-toque">
         Cabine: toque no painel para ampliar e fora dele para voltar · Toque no lado da chave ou do
         knob para onde quer mover · Arraste as alavancas · Toque no nome confere sem mover
+        <br />
+        MFD: toque no lado direito ou esquerdo do FMS para girar
       </p>
     </>
   )

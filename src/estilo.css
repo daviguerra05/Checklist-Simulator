@@ -19,6 +19,16 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  height: var(--altura);
+}
+
+.posto-mfd > * {
+  flex-shrink: 0;
+}
+
+.posto-mfd > .faixa {
+  flex-shrink: 1;
+  margin-top: 8px;
 }
 
 .ajuda,
@@ -34,6 +44,7 @@ body {
 }
 
 .aviso {
+  background: #15171a;
   position: fixed;
   right: 0;
   bottom: 0;
@@ -43,6 +54,31 @@ body {
 
 .para-toque {
   display: none;
+}
+
+/* Tablet em pé: MFD em cima, cabine no espaço que sobra. */
+@media (max-aspect-ratio: 1/1) {
+  .posto {
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    box-sizing: border-box;
+    height: 100dvh;
+  }
+
+  /* Altura reservada para a faixa: a cabine não muda de lugar quando ela aparece. */
+  .posto-mfd {
+    order: -1;
+    height: calc(min(100vw - 24px, 740px) * 0.68 + 186px);
+  }
+
+  .posto-mfd .mfd {
+    width: min(100%, 740px);
+  }
+
+  .cabine {
+    height: 100%;
+    aspect-ratio: auto;
+  }
 }
 
 @media (pointer: coarse) {

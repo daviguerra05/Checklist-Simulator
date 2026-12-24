@@ -7,6 +7,7 @@
   "largura": 203,
   "altura": 54,
   "conferido": false,
+  "escala": 1.27,
   "controles": [
     { "id": "afcs-nav", "nome": "NAV", "tipo": "botao", "x": 17, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
     { "id": "afcs-hdg", "nome": "HDG", "tipo": "botao", "x": 25, "y": 27, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },

@@ -7,11 +7,12 @@
   "largura": 149,
   "altura": 192,
   "conferido": false,
+  "escala": 1.2,
   "controles": [
-    { "id": "thrust-1", "nome": "THRUST 1", "tipo": "alavanca", "x": 21, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42, "marcas": "esquerda" },
-    { "id": "thrust-2", "nome": "THRUST 2", "tipo": "alavanca", "x": 39, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42 },
-    { "id": "toga", "nome": "TO/GA", "tipo": "botao", "x": 30, "y": 86, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
-    { "id": "flap", "nome": "FLAP", "tipo": "alavanca", "x": 82, "y": 38, "posicoes": ["0", "1", "2", "3", "FULL"], "curso": 34 },
+    { "id": "thrust-1", "nome": "THRUST 1", "tipo": "alavanca", "x": 24, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42, "marcas": "esquerda" },
+    { "id": "thrust-2", "nome": "THRUST 2", "tipo": "alavanca", "x": 45, "y": 51, "posicoes": ["MAX", "TO/GA", "CON/CLB", "MAX CRZ", "IDLE"], "curso": 42 },
+    { "id": "toga", "nome": "TO/GA", "tipo": "botao", "x": 34.5, "y": 86, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
+    { "id": "flap", "nome": "FLAP", "tipo": "alavanca", "x": 79.5, "y": 38, "posicoes": ["0", "1", "2", "3", "FULL"], "curso": 34 },
     { "id": "to-config", "nome": "T/O CONFIG", "tipo": "botao", "x": 89, "y": 68, "posicoes": ["PUSHED OUT", "PUSHED IN"], "mola": { "PUSHED IN": "PUSHED OUT" } },
     { "id": "parking-brake", "nome": "PARKING BRAKE", "tipo": "punho", "forma": "barra", "x": 81, "y": 88, "posicoes": ["RELEASED", "SET"] }
   ]

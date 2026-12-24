@@ -129,3 +129,35 @@ test('prova: três situações sem ajuda nem resultado parcial, e tudo no fim', 
   await expect(page.getByTestId('placar')).toContainText('0 de 3 situações sem erro')
   await expect(page.locator('details')).toHaveCount(3)
 })
+
+for (const [width, height] of [
+  [1280, 720],
+  [1366, 768],
+] as const) {
+  test(`a faixa cabe em ${width} x ${height} em todos os momentos`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
+    const nomes = await page
+      .getByLabel('Etapa')
+      .locator('optgroup')
+      .evaluateAll((gs) =>
+        gs.slice(1).flatMap((g) => [...g.querySelectorAll('option')].map((o) => o.textContent!)),
+      )
+    expect(nomes).toHaveLength(9)
+    for (const nome of nomes) {
+      await escolher(page, nome)
+      await botao(page, 'Ler e fazer').click()
+      await botao(page, 'Começar').click()
+      while (await momento(page).count()) {
+        const onde = `${nome}, ${await momento(page).innerText()}`
+        const caixa = (await faixa(page).boundingBox())!
+        expect(caixa.y + caixa.height, onde).toBeLessThanOrEqual(height)
+        await expect(faixa(page).locator('li').first()).toBeInViewport()
+        const aviso = (await page.locator('.aviso').boundingBox())!
+        expect(caixa.y + caixa.height, onde).toBeLessThanOrEqual(aviso.y)
+        await page.getByRole('button', { name: /momento$/ }).click()
+      }
+      await botao(page, 'Terminar').click()
+      await botao(page, 'Fechar').click()
+    }
+  })
+}

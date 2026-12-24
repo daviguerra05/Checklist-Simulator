@@ -72,26 +72,7 @@ function Conteudo({ linha }: { linha: LinhaDeRoteiro }) {
         </>
       )
     case 'tabela':
-      return (
-        <table>
-          <thead>
-            <tr>
-              {linha.colunas.map((c) => (
-                <th key={c}>{c}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {linha.linhas.map((celulas) => (
-              <tr key={celulas[0]}>
-                {celulas.map((c, i) => (
-                  <td key={i}>{c}</td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      )
+      return `${linha.colunas.join(' / ')}: ${linha.linhas.map((c) => c.join(' = ')).join(', ')}`
     default:
       return linha.texto
   }

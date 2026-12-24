@@ -17,7 +17,14 @@ export function Botao({ nome, desabilitado = false, aoClicar, aoClicarDireito, c
       aria-disabled={desabilitado}
       tabIndex={0}
       className="botao"
-      onClick={aoClicar}
+      onClick={(e) => {
+        // No toque não há botão direito: a metade direita do knob faz o papel dele.
+        const { pointerType } = e.nativeEvent as PointerEvent
+        const caixa = e.currentTarget.getBoundingClientRect()
+        const direita = e.clientX > caixa.left + caixa.width / 2
+        if (aoClicarDireito && pointerType === 'touch' && direita) aoClicarDireito()
+        else aoClicar()
+      }}
       onContextMenu={(e) => {
         e.preventDefault()
         aoClicarDireito?.()

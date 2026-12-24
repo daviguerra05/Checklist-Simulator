@@ -56,6 +56,8 @@ export const esquemaPainel = z.strictObject({
   altura: z.number().positive(),
   /** Posições conferidas pelo piloto no simulador. Só o usuário muda para true. */
   conferido: z.boolean(),
+  /** Tamanho dos controles neste painel, para o texto ficar legível ampliado. O padrão é 1. */
+  escala: z.number().positive().optional(),
   /** Títulos gravados que juntam controles. x e y são o centro; medidas em % do painel. */
   secoes: z
     .array(z.strictObject({ titulo: texto, x: porcentagem, y: porcentagem, largura: porcentagem }))
