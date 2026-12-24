@@ -18,10 +18,13 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
 
 1. Nunca inventar, completar, corrigir ou traduzir texto de checklist. Se faltar no manual, parar e perguntar.
 2. Toda linha tem documento, revisão e página, e nasce com `"conferido": false`. Só o usuário muda para `true`.
-3. Fonte dos checklists normais: SOP-4590 rev. 7, blocos do Phenom 100 e "AIRPLANES WITH G1000 AVIONICS ONLY".
+3. A referência é sempre o Phenom 100 com G1000. Prioridade das fontes: AFM, POH, QRH e, por último, SOP, na revisão mais nova da pasta.
+   A prioridade só vale para página que se aplica a esse avião. Se a página for só do G3000 (100EV/EX), usar o SOP.
+   Conferir a aplicabilidade página a página: no AFM, pela lista de páginas efetivas, que marca as do G3000.
+   No SOP-4590 rev. 7, usar os blocos do Phenom 100 e "AIRPLANES WITH G1000 AVIONICS ONLY".
    Descartar linhas "PHENOM 300 ONLY" e "G3000 AVIONICS ONLY".
    Operação em gelo e turbulência estão no SOP só como texto explicativo: não transformar em checklist. Esperar o QRH do G1000.
-4. Não usar o QRH, o AFM ou o POH da pasta como texto do G1000: são da versão G3000 (100EV/EX).
+4. O POH da pasta é só do 100EV/EX, e o QRH só cita o G3000: não usar nenhum dos dois como texto do G1000.
    O QRH do G1000 não está disponível: Smoke, Non-Annunciated, Annunciated e gelo ficam em espera. Não improvisar.
    Emergências: só os itens de memória (Φ) da seção 5 do SOP, sem criar página de checklist no MFD para elas.
    Procedimentos por fase de voo: só os do SOP listados em `docs/PLANO.md`, linhas do Phenom 100, com as chamadas literais.
