@@ -1,6 +1,7 @@
 import { esquemaPainel, type Painel } from '../cabine/esquema'
 import beforeStart from '../conteudo/before-start.json'
 import safetyInspection from '../conteudo/cockpit-cabin-safety-inspection.json'
+import powerUp from '../conteudo/power-up.json'
 import {
   type ChecklistCadastrado,
   esquemaChecklist,
@@ -46,7 +47,10 @@ export function montarDados(
 const inspecao = esquemaChecklist.parse(safetyInspection)
 
 // Na ordem do voo.
-export const dados = montarDados([inspecao, esquemaChecklist.parse(beforeStart)], paineis)
+export const dados = montarDados(
+  [inspecao, esquemaChecklist.parse(powerUp), esquemaChecklist.parse(beforeStart)],
+  paineis,
+)
 
 /**
  * Todo controle cobrado na inspeção começa fora da posição pedida, para precisar ser acionado.

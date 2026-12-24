@@ -16,10 +16,11 @@ async function clicarNoAnel(page: Page, button: 'left' | 'right') {
   await page.mouse.click(caixa.x + caixa.width * 0.12, caixa.y + caixa.height / 2, { button })
 }
 
-/** Abre a página e escolhe BEFORE START, o segundo checklist do grupo. */
+/** Abre a página e escolhe BEFORE START, o terceiro checklist do grupo. */
 async function abrirBeforeStart(page: Page) {
   await controle(page, 'CHKLIST').click()
   await page.keyboard.press('ArrowLeft')
+  await page.keyboard.press('ArrowDown')
   await page.keyboard.press('ArrowDown')
   await page.keyboard.press('Enter')
   await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
@@ -29,7 +30,7 @@ test.beforeEach(async ({ page }) => {
   await page.goto('/')
 })
 
-test('a inspeção de cabine inteira: a lista rola com o cursor e segue para BEFORE START', async ({
+test('a inspeção de cabine inteira: a lista rola com o cursor e segue para POWER UP', async ({
   page,
 }) => {
   await controle(page, 'CHKLIST').click()
@@ -43,13 +44,14 @@ test('a inspeção de cabine inteira: a lista rola com o cursor e segue para BEF
   }
   await expect(fim(page)).toHaveText('GO TO NEXT CHECKLIST?')
   await controle(page, 'ENT').click()
-  await expect(page.getByTestId('campo-checklist')).toHaveText('BEFORE START')
+  await expect(page.getByTestId('campo-checklist')).toHaveText('POWER UP')
 })
 
 test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
   await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
   await controle(page, 'CHKLIST').click()
   await clicarNoAnel(page, 'left')
+  await controle(page, 'FMS pequeno').click({ button: 'right' })
   await controle(page, 'FMS pequeno').click({ button: 'right' })
   await controle(page, 'ENT').click()
 

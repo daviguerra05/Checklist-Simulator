@@ -1,0 +1,95 @@
+{
+  "id": "power-up",
+  "nome": "POWER UP",
+  "linhas": [
+    {
+      "tipo": "item",
+      "desafio": "BATT 1 & 2 Switches",
+      "resposta": "ON",
+      "acoes": [
+        {
+          "controle": "batt-1",
+          "posicao": "ON"
+        },
+        {
+          "controle": "batt-2",
+          "posicao": "ON"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "GPU Button (if applicable)",
+      "resposta": "AS REQ",
+      "acoes": [
+        {
+          "controle": "gpu",
+          "posicao": null
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "VOICE/DATA RECORDER",
+      "resposta": "TEST",
+      "acoes": [
+        {
+          "controle": "voice-data-recorder",
+          "posicao": "TEST HOLD 5 SEC"
+        }
+      ],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Transponder/TCAS II (if applicable)",
+      "resposta": "AS REQ",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 8"
+      },
+      "conferido": false
+    },
+    {
+      "tipo": "item",
+      "desafio": "Electronic Check List",
+      "resposta": "CKD",
+      "acoes": [],
+      "motivo": null,
+      "memoria": false,
+      "fonte": {
+        "doc": "SOP-4590",
+        "rev": 7,
+        "pagina": "3-00, p. 8"
+      },
+      "conferido": false
+    }
+  ]
+}

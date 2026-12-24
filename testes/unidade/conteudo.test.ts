@@ -1,10 +1,11 @@
 import { describe, expect, test } from 'vitest'
 import beforeStart from '../../conteudo/before-start.json'
 import inspecao from '../../conteudo/cockpit-cabin-safety-inspection.json'
+import powerUp from '../../conteudo/power-up.json'
 import { esquemaChecklist } from '../../conteudo/esquema'
 import { cabineInicial, montarDados, paineis } from '../../src/dados'
 
-test.each([beforeStart, inspecao])('$nome segue o esquema', (checklist) => {
+test.each([inspecao, powerUp, beforeStart])('$nome segue o esquema', (checklist) => {
   expect(() => esquemaChecklist.parse(checklist)).not.toThrow()
 })
 
@@ -39,8 +40,8 @@ describe('ligação dos itens com a cabine', () => {
     expect(prontos).toEqual([])
   })
 
-  test('todo item da inspeção diz o que pede na cabine', () => {
-    const itens = esquemaChecklist.parse(inspecao).linhas.filter((l) => l.tipo === 'item')
+  test.each([inspecao, powerUp])('todo item de $nome diz o que pede na cabine', (checklist) => {
+    const itens = esquemaChecklist.parse(checklist).linhas.filter((l) => l.tipo === 'item')
     expect(itens.filter((i) => !i.acoes)).toEqual([])
   })
 })
