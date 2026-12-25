@@ -213,7 +213,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -227,7 +232,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -242,7 +252,12 @@
           "desafio": "LDG GEAR Lever",
           "resposta": "AS REQUIRED",
           "detalhe": "If landing is not soon, consider retracting landing gear.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -266,7 +281,12 @@
           "tipo": "item",
           "desafio": "Oxygen SUPPLY CONTROL Knob",
           "resposta": "PAX OVRD",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "supply-control",
+              "posicao": "PAX OVRD"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -290,7 +310,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -304,7 +329,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -319,7 +349,12 @@
           "desafio": "LDG GEAR Lever",
           "resposta": "AS REQUIRED",
           "detalhe": "If landing is not soon, consider retracting landing gear.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -350,7 +385,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "2",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "2"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -374,7 +414,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "BOTH",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "BOTH"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -409,7 +454,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "2",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "2"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -454,7 +504,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "1",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "1"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -478,7 +533,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "BOTH",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "BOTH"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -513,7 +573,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "1",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "1"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -603,7 +668,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "2",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "2"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -673,7 +743,12 @@
           "tipo": "item",
           "desafio": "Oxygen Masks",
           "resposta": "DON, 100%",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -701,7 +776,12 @@
           "tipo": "item",
           "desafio": "Thrust Lever 1",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -715,7 +795,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -753,7 +838,12 @@
           "tipo": "item",
           "desafio": "WINGSTAB Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -791,7 +881,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -926,7 +1021,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "1",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "1"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -996,7 +1096,12 @@
           "tipo": "item",
           "desafio": "Oxygen Masks",
           "resposta": "DON, 100%",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1024,7 +1129,12 @@
           "tipo": "item",
           "desafio": "Thrust Lever 2",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1038,7 +1148,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1076,7 +1191,12 @@
           "tipo": "item",
           "desafio": "WINGSTAB Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1114,7 +1234,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1259,7 +1384,12 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1273,7 +1403,12 @@
           "tipo": "item",
           "desafio": "CABIN ALT Switch",
           "resposta": "UP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "cabin-alt",
+              "posicao": "UP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1297,7 +1432,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1311,7 +1451,12 @@
           "tipo": "item",
           "desafio": "Oxygen Masks",
           "resposta": "DON, 100%",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1395,7 +1540,12 @@
           "tipo": "item",
           "desafio": "AIR COND MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1409,7 +1559,12 @@
           "tipo": "item",
           "desafio": "AIR COND TEMP Switch",
           "resposta": "COLD FOR 5 SECONDS",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-temp",
+              "posicao": "C"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1445,7 +1600,12 @@
           "desafio": "AIR COND MODE Switch",
           "resposta": "MAN",
           "detalhe": "Adjust the temperature as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1469,7 +1629,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "UNAFFECTED SIDE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1508,7 +1673,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1563,7 +1733,12 @@
           "tipo": "item",
           "desafio": "AIR COND MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1577,7 +1752,12 @@
           "tipo": "item",
           "desafio": "AIR COND TEMP Switch",
           "resposta": "COLD FOR 15 SECONDS",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-temp",
+              "posicao": "C"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1626,7 +1806,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1681,7 +1866,12 @@
           "tipo": "item",
           "desafio": "Oxygen Masks",
           "resposta": "DON, 100%",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1733,7 +1923,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1761,7 +1960,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1813,7 +2017,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1827,7 +2036,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1882,7 +2096,16 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN, THEN AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            },
+            {
+              "controle": "press-mode",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1939,7 +2162,12 @@
           "tipo": "item",
           "desafio": "Oxygen Mask",
           "resposta": "DON, NORM",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "NORM"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1967,7 +2195,12 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1982,7 +2215,12 @@
           "desafio": "CABIN ALT Switch",
           "resposta": "AS REQUIRED",
           "detalhe": "Operate the cabin alt controller to set pressurization according to conversion table (EAP2-13).",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "cabin-alt",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2068,7 +2306,12 @@
           "tipo": "item",
           "desafio": "CABIN ALT Switch",
           "resposta": "HOLD UP FOR 15 SECONDS",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "cabin-alt",
+              "posicao": "UP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2092,7 +2335,12 @@
           "tipo": "item",
           "desafio": "Oxygen Masks",
           "resposta": "DON, 100%",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2154,7 +2402,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

@@ -81,13 +81,13 @@ export function avaliarScan(
 
 /**
  * Posições que a etapa pede em seguida no mesmo controle, como WINGSTAB em ON e depois OFF.
- * Ali, passar pela primeira não é caminho: são dois gestos.
+ * Ali, sair da primeira não é caminho: ela já foi um gesto, mesmo que o knob passe por outra no meio.
  */
 function idasEVoltas(passos: readonly Passo[]): ReadonlySet<string> {
-  const pares = new Set<string>()
+  const partidas = new Set<string>()
   const ligar = (a: Exigencia, b: Exigencia) => {
     if (a.tipo === 'controle' && b.tipo === 'controle' && a.controle === b.controle) {
-      pares.add(chaveDoPar(a.controle, a.posicao, b.posicao))
+      partidas.add(`${a.controle}>${a.posicao}`)
     }
   }
   passos.forEach(({ exigencias }, i) => {
@@ -96,17 +96,14 @@ function idasEVoltas(passos: readonly Passo[]): ReadonlySet<string> {
       for (const x of exigencias) ligar(antes, x)
     }
   })
-  return pares
+  return partidas
 }
-
-const chaveDoPar = (controle: string, de: string | null, para: string | null) =>
-  [controle, de, para].join('>')
 
 /** Junta em um gesto só as passagens seguidas pelo mesmo controle e descarta a volta da mola. */
 function gestosDe(
   eventos: readonly Evento[],
   molas: Molas,
-  pares: ReadonlySet<string>,
+  partidas: ReadonlySet<string>,
 ): readonly Gesto[] {
   const gestos: Gesto[] = []
   let anterior: Evento | undefined
@@ -125,7 +122,7 @@ function gestosDe(
       ultimo?.tipo === 'mover' &&
       ultimo.controle === e.controle &&
       !molas[e.controle]?.[ultimo.posicao] &&
-      !pares.has(chaveDoPar(e.controle, ultimo.posicao, e.posicao))
+      !partidas.has(`${e.controle}>${ultimo.posicao}`)
     if (passagem) gestos.pop()
     gestos.push(e)
   }

@@ -12,7 +12,24 @@
           "tipo": "item",
           "desafio": "Generators 1 and 2",
           "resposta": "OFF, THEN AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "gen-2",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "gen-1",
+              "posicao": "AUTO"
+            },
+            {
+              "controle": "gen-2",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -86,7 +103,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -100,7 +122,12 @@
           "tipo": "item",
           "desafio": "ADS/AOA Knob",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -128,7 +155,12 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -142,7 +174,12 @@
           "tipo": "item",
           "desafio": "CABIN ALT Switch",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "cabin-alt",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -296,7 +333,12 @@
           "desafio": "Emergency/Parking Brake",
           "resposta": "APPLY",
           "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required to bring the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -557,7 +599,16 @@
           "tipo": "item",
           "desafio": "Associated BATT Switch",
           "resposta": "OFF, THEN ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-#",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-#",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -581,7 +632,12 @@
           "tipo": "item",
           "desafio": "Associated BATT Switch",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-#",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -643,7 +699,12 @@
           "tipo": "item",
           "desafio": "Associated GEN Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -657,7 +718,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -702,7 +768,12 @@
           "tipo": "item",
           "desafio": "ELEC EMER Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "elec-emer",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -774,7 +845,12 @@
           "tipo": "item",
           "desafio": "Associated GEN Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -788,7 +864,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -833,7 +914,12 @@
           "tipo": "item",
           "desafio": "ELEC EMER Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "elec-emer",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -874,7 +960,16 @@
           "tipo": "item",
           "desafio": "Associated GEN Switch",
           "resposta": "OFF, THEN AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-#",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "gen-#",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -919,7 +1014,12 @@
           "tipo": "item",
           "desafio": "Associated GEN Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -933,7 +1033,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -999,7 +1104,12 @@
           "tipo": "item",
           "desafio": "AIR COND MODE Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "air-mode",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1034,7 +1144,12 @@
           "tipo": "item",
           "desafio": "WSHLD 2 Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wshld-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1065,7 +1180,12 @@
           "tipo": "item",
           "desafio": "BATT 2 Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1079,7 +1199,12 @@
           "tipo": "item",
           "desafio": "ELEC EMER Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "elec-emer",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1164,7 +1289,12 @@
           "tipo": "item",
           "desafio": "ADS/AOA Knob",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1258,7 +1388,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1480,7 +1615,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1508,7 +1648,12 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1522,7 +1667,12 @@
           "tipo": "item",
           "desafio": "CABIN ALT Switch",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "cabin-alt",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1619,7 +1769,12 @@
           "desafio": "Emergency/Parking Brake",
           "resposta": "APPLY",
           "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required to bring the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1750,7 +1905,12 @@
           "tipo": "item",
           "desafio": "ADS/AOA Knob",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ads-aoa",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1832,7 +1992,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "3",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "3"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

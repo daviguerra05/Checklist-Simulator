@@ -25,6 +25,7 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
    Descartar linhas "PHENOM 300 ONLY" e "G3000 AVIONICS ONLY".
    Gelo e turbulência vêm do QRH-2658 rev. 12, não do texto explicativo do SOP.
 4. O POH da pasta é só do 100EV/EX, e o QRH rev. 29 só cita o G3000: não usar nenhum dos dois como texto do G1000.
+   Exceção: a explicação dos sistemas, que não é texto de checklist (ver Arquitetura).
    O QRH do G1000 é o QRH-2658 rev. 12 (18/11/2014), enviado pelo usuário. Dele vêm gelo, Smoke, Non-Annunciated e
    Annunciated, em `conteudo/qrh/`, e o índice CAS, em `conteudo/cas/`. No MFD, cada bloco do QRH é um grupo de EMERGCY.
    As setas de Yes/No são desenho: conferir o destino na imagem da página, nunca deduzir do texto.
@@ -39,7 +40,10 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
 
 - O checklist não se marca sozinho. Acionar a chave e marcar o item são duas ações.
 - Marcar sem a chave na posição certa é permitido e não gera aviso na hora. O erro aparece na revisão da etapa.
-- Sem dicas na cabine: iluminar chave só no modo Demonstração. Decisões Sim/Não do manual são texto corrido.
+- Escolher um checklist, procedimento ou emergência já abre a página dele no MFD.
+- Destaque da próxima ação (painel, chave ou tecla da moldura): opcional, na barra de configurações. Vale em
+  Demonstração, Ler e fazer e consulta livre. Nunca no Scan flow nem na Prova, que são de memória.
+- Decisões Sim/Não do manual são texto corrido. O treino segue o caminho com mais itens.
 - Cada painel fica sempre no mesmo lugar da tela, inclusive quando ampliado.
 - Clicar na chave a move. Clicar no nome da chave registra "conferi", sem mover.
 - Aviso fixo e discreto: "somente para estudo, não usar em voo".
@@ -65,7 +69,11 @@ Leia `docs/PLANO.md` antes de começar qualquer fase.
   A Demonstração envia ao motor os mesmos comandos que o usuário enviaria. Não criar animação paralela.
 - `conteudo/`: um JSON por checklist e por procedimento do SOP. `cabine/`: um JSON por painel. Ambos validados com Zod.
 - Painéis são desenhados planos e não sabem de câmera. A visão em primeira pessoa, se adotada, só os posiciona em volta do piloto.
-- Não simular voo, sistemas nem resposta do piloto automático. O momento do voo é uma faixa de texto.
+- Não simular voo nem resposta do piloto automático. O momento do voo é uma faixa de texto.
+- `src/sistemas/`: esquemas elétrico, pneumático, de combustível, de gelo e hidráulico, calculados só da posição
+  das chaves, sem física nem falhas. Texto em `conteudo/sistemas/`, com página e bloco do POH. Bloco ALL vale para
+  o avião; bloco G3000 aparece como "a conferir". O que o manual não descreve não se deduz.
+- `src/telas/`: PFD e inicialização do G1000, desenhados. Não copiar imagem nem logotipo dos manuais.
 - Item que aponta para controle ou posição inexistente deve quebrar o build.
 - Não publicar no GitHub Pages: o site fica público mesmo com repositório privado.
 

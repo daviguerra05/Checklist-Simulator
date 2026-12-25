@@ -30,6 +30,10 @@ type Props = {
   modo: Modo
   aoEscolherModo: (modo: Modo) => void
   treino: Treino | null
+  /** Motor ou lado sorteado no treino ou na Demonstração. */
+  afetado: 1 | 2 | null
+  /** Onde fica a próxima ação, com o destaque ligado. */
+  onde: string | null
   prova: Prova | null
   demo: Reproducao
   aoComecar: () => void
@@ -50,7 +54,16 @@ export function BarraDeTreino(props: Props) {
   if (prova && treino) return <Situacao {...props} prova={prova} treino={treino} />
 
   const ocupado = !!treino || !!demo.quadro
-  const semMfd = treinaveis[indice]?.tipo !== 'etapa'
+  const escolhido = treinaveis[indice]
+  const semMfd = escolhido?.tipo !== 'etapa'
+  const soTexto = !escolhido?.linhas.some((l) => l.tipo === 'item')
+  const comDecisao = !semMfd && escolhido?.linhas.some((l) => l.tipo === 'decisao')
+  const como = soTexto
+    ? 'Este checklist é só texto: leia no MFD.'
+    : semMfd
+      ? (MODOS[modo].semMfd ?? MODOS[modo].como)
+      : MODOS[modo].como
+  const lado = props.afetado && ocupado ? <b className="afetado">Lado afetado: {props.afetado}</b> : null
 
   return (
     <section className="treino" aria-label="Treino">
@@ -90,6 +103,7 @@ export function BarraDeTreino(props: Props) {
         <button
           type="button"
           className="principal"
+          disabled={soTexto && !ocupado}
           onClick={soltar(ocupado ? props.aoTerminar : props.aoComecar)}
         >
           {demo.quadro ? 'Sair' : treino ? 'Terminar' : 'Começar'}
@@ -112,10 +126,15 @@ export function BarraDeTreino(props: Props) {
             <button type="button" onClick={soltar(() => demo.pular(1))}>
               Próximo item
             </button>
+            {lado}
           </>
         ) : (
           <>
-            <p>{semMfd ? (MODOS[modo].semMfd ?? MODOS[modo].como) : MODOS[modo].como}</p>
+            {lado}
+            <p data-testid="como">
+              {props.onde ? `Agora: ${props.onde}` : como}
+              {comDecisao && !props.onde && ' O treino segue o caminho com mais itens.'}
+            </p>
             {!treino && <BuscaCas aoAbrir={props.aoAbrirCas} />}
           </>
         )}

@@ -12,7 +12,12 @@
           "tipo": "item",
           "desafio": "Oxygen Bottle Valve Handle",
           "resposta": "PRESS TO RESTORE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PUSHED"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -88,7 +93,12 @@
           "tipo": "item",
           "desafio": "Oxygen SUPPLY CONTROL Knob",
           "resposta": "PAX OVRD",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "supply-control",
+              "posicao": "PAX OVRD"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

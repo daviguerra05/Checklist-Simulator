@@ -8,7 +8,7 @@ test('o aviso de estudo fica visível, e a página abre sem erros', async ({ pag
   await page.goto('/')
   const aviso = page.getByText('somente para estudo, não usar em voo')
   await expect(aviso).toBeInViewport({ ratio: 1 })
-  await page.getByRole('button', { name: 'CHKLIST', exact: true }).click()
+  await page.getByLabel('Etapa').selectOption({ label: 'POWER UP' })
   await expect(aviso).toBeInViewport({ ratio: 1 })
   expect(erros).toEqual([])
 })

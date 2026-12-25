@@ -29,6 +29,79 @@
   text-anchor: middle;
 }
 
+.cabine .tela-apagada[data-fase='ligada'] {
+  fill: #23282a;
+  stroke: #86dfe0;
+}
+
+.cabine .tela-apagada[data-fase='ligando'] {
+  animation: mfd-acende 1.4s ease-in-out infinite;
+}
+
+@keyframes mfd-acende {
+  50% {
+    fill: #3b4a63;
+  }
+}
+
+.lado-da-cabine {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+/* Só as janelas recebem clique: o resto passa para a cabine. */
+.sobre-a-cabine {
+  position: absolute;
+  inset: 6px;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.sobre-a-cabine[data-lugar='base'] {
+  flex-direction: column-reverse;
+}
+
+.pfds-ligando {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.pfds-ligando svg {
+  display: block;
+  width: 100%;
+}
+
+.area {
+  pointer-events: none;
+}
+
+.area .contorno {
+  fill: rgb(255 214 64 / 10%);
+  stroke: #ffd640;
+  stroke-width: 5;
+  animation: pulsar 1.4s ease-in-out infinite;
+}
+
+.area .etiqueta {
+  fill: #ffd640;
+}
+
+.area text {
+  fill: #15171a;
+  font: inherit;
+  font-family: system-ui, sans-serif;
+  text-anchor: middle;
+}
+
+.area .chaves {
+  font-weight: 700;
+}
+
 .cabine .miniatura {
   pointer-events: none;
 }

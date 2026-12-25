@@ -22,7 +22,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "REDUCE TO LONG RANGE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": null
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -129,7 +138,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -160,7 +174,12 @@
           "tipo": "item",
           "desafio": "Associated FUEL PUMP Switch",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-pump-#",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -174,7 +193,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "ADVANCE AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -288,7 +312,12 @@
           "tipo": "item",
           "desafio": "Associated FUEL PUMP Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-pump-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -302,7 +331,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -382,7 +416,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -420,7 +459,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -451,7 +495,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -517,7 +566,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -532,7 +586,16 @@
           "desafio": "Thrust Levers",
           "resposta": "ADJUST",
           "detalhe": "Use asymmetric thrust to improve or maintain fuel balance.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": null
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

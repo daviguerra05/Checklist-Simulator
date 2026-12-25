@@ -16,7 +16,6 @@ test.beforeEach(async ({ page }) => {
 })
 
 test('busca por mensagem CAS abre o procedimento, e RETURN volta', async ({ page }) => {
-  await botao(page, 'CHKLIST').click()
   await busca(page).fill('hyd')
   await expect(page.getByTestId('achadas').getByRole('button')).toHaveText([
     /HYD HI TEMP/,

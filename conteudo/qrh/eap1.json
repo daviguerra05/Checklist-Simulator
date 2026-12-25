@@ -12,7 +12,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -77,7 +82,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -135,7 +145,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -149,7 +164,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

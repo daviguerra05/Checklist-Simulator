@@ -11,7 +11,9 @@ const posicao = (page: Page, id: string) =>
 async function abrirPainel(page: Page, id: string) {
   await page.keyboard.press('Escape')
   await page.locator(`[data-painel="${id}"]`).click()
-  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+  await page.waitForFunction(() => document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity))
 }
 
 test.beforeEach(async ({ page }) => {
@@ -27,6 +29,10 @@ test('Demonstração: ilumina a chave antes de mover, pausa, avança, volta e co
   await botao(page, 'Demonstração').click()
   await botao(page, 'Começar').click()
 
+  // Primeiro, onde fica na cabine; depois, o painel ampliado.
+  await expect(page.getByTestId('area')).toHaveAttribute('data-area', 'electrical')
+  await expect(ampliado(page)).toHaveCount(0)
+  await page.clock.runFor(1500)
   await expect(controle(page, 'batt-1')).toHaveAttribute('data-posicao', 'OFF')
   await expect(page.getByTestId('destaque')).toHaveCount(1)
   await page.clock.runFor(1100)

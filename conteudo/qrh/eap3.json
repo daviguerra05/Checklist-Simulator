@@ -105,7 +105,12 @@
           "tipo": "item",
           "desafio": "Autopilot",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "afcs-ap",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -129,7 +134,12 @@
           "tipo": "item",
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -170,7 +180,12 @@
           "tipo": "item",
           "desafio": "Roll Trim",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "roll-trim",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -249,7 +264,12 @@
           "tipo": "item",
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -325,7 +345,12 @@
           "tipo": "item",
           "desafio": "Yaw Trim",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "yaw-trim",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

@@ -230,7 +230,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -254,7 +259,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -292,7 +302,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -320,7 +339,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -403,7 +427,12 @@
           "tipo": "item",
           "desafio": "GEN 2 Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -417,7 +446,12 @@
           "tipo": "item",
           "desafio": "BUS TIE Knob",
           "resposta": "2 OPEN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "2 OPEN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -502,7 +536,12 @@
           "tipo": "item",
           "desafio": "GEN 2 Switch",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-2",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -516,7 +555,12 @@
           "tipo": "item",
           "desafio": "GEN 1 Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-1",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -530,7 +574,12 @@
           "tipo": "item",
           "desafio": "BUS TIE Knob",
           "resposta": "1 OPEN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "1 OPEN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -605,7 +654,12 @@
           "tipo": "item",
           "desafio": "GEN 1 Switch",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "gen-1",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -619,7 +673,16 @@
           "tipo": "item",
           "desafio": "BATT 1 & 2 Switches",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -704,7 +767,12 @@
           "tipo": "item",
           "desafio": "BUS TIE Knob",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -718,7 +786,16 @@
           "tipo": "item",
           "desafio": "BATT 1 & 2 Switches",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -916,7 +993,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -954,7 +1036,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -982,7 +1073,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1045,7 +1141,12 @@
           "desafio": "Oxygen SUPPLY CONTROL Knob",
           "resposta": "AS REQUIRED",
           "detalhe": "If there is no evidence of fire in the cabin, set the oxygen SUPPLY CONTROL Knob to PAX AUTO.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "supply-control",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

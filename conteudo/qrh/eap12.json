@@ -85,7 +85,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "CYCLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -121,7 +126,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -238,7 +248,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -337,7 +352,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "FULL",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "FULL"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -402,7 +422,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "FULL",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "FULL"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -493,7 +518,12 @@
           "desafio": "Emergency/Parking Brake",
           "resposta": "APPLY",
           "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required to bring the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -696,7 +726,12 @@
           "tipo": "item",
           "desafio": "Emergency/Parking Brake",
           "resposta": "RELEASE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "RELEASED"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

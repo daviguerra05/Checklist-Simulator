@@ -91,7 +91,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -129,7 +134,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -153,7 +163,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "UP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -167,7 +182,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "MAXIMUM AVAILABLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -181,7 +201,12 @@
           "tipo": "item",
           "desafio": "Oxygen Bottle Valve Handle",
           "resposta": "PULL TO CUTOUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PULLED"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -285,7 +310,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -299,7 +333,16 @@
           "tipo": "item",
           "desafio": "START/STOP Knobs",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -341,7 +384,16 @@
           "tipo": "item",
           "desafio": "BATT 1 & 2 Switches",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -498,7 +550,16 @@
           "tipo": "item",
           "desafio": "START/STOP Knobs",
           "resposta": "START, THEN RUN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "START"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "START"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1049,7 +1110,12 @@
           "tipo": "item",
           "desafio": "ENG IGNITION Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ignition-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1063,7 +1129,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "START, THEN RUN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "START"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1087,7 +1158,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1101,7 +1177,12 @@
           "tipo": "item",
           "desafio": "ENG IGNITION Switch",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ignition-#",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1282,7 +1363,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "UNAFFECTED SIDE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1457,7 +1543,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1471,7 +1562,12 @@
           "tipo": "item",
           "desafio": "ELT",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "elt",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1509,7 +1605,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1533,7 +1634,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1547,7 +1653,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "MAXIMUM AVAILABLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1617,7 +1728,12 @@
           "tipo": "item",
           "desafio": "Oxygen Bottle Valve Handle",
           "resposta": "PULL TO CUTOUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PULLED"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1665,7 +1781,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1679,7 +1804,16 @@
           "tipo": "item",
           "desafio": "START/STOP Knobs",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1693,7 +1827,16 @@
           "tipo": "item",
           "desafio": "SHUTOFF 1 & 2 Buttons",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "shutoff-1",
+              "posicao": "PUSHED IN"
+            },
+            {
+              "controle": "shutoff-2",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1721,7 +1864,16 @@
           "tipo": "item",
           "desafio": "BATT 1 & 2 Switches",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1762,7 +1914,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1776,7 +1933,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "SAME N1 SET ON BOTH ENGINES",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": null
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1801,7 +1967,16 @@
           "desafio": "Thrust Levers",
           "resposta": "ADJUST",
           "detalhe": "Use asymmetric thrust to improve or maintain fuel balance.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": null
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1873,7 +2048,12 @@
           "tipo": "item",
           "desafio": "Affected SHUTOFF Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "shutoff-#",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1928,7 +2108,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2394,7 +2579,12 @@
           "tipo": "item",
           "desafio": "Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2503,7 +2693,12 @@
           "tipo": "item",
           "desafio": "Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2517,7 +2712,12 @@
           "tipo": "item",
           "desafio": "ENG IGNITION Switch",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ignition-#",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2531,7 +2731,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "START, THEN RUN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "START"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2556,7 +2761,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": null
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2594,7 +2808,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2687,7 +2906,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "REDUCE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2762,7 +2986,12 @@
           "tipo": "item",
           "desafio": "Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -2776,7 +3005,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3029,7 +3263,12 @@
           "tipo": "item",
           "desafio": "DN LCK REL Button",
           "resposta": "PRESS",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dn-lck-rel",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3043,7 +3282,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "UP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3122,7 +3366,12 @@
           "tipo": "item",
           "desafio": "Affected WSHLD Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wshld-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3184,7 +3433,12 @@
           "tipo": "item",
           "desafio": "PRESN MODE Switch",
           "resposta": "MAN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "press-mode",
+              "posicao": "MAN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3232,7 +3486,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3522,7 +3781,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3536,7 +3800,12 @@
           "tipo": "item",
           "desafio": "Roll Trim",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "roll-trim",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3918,7 +4187,12 @@
           "tipo": "item",
           "desafio": "SIGNS/OUTLET Switch (below 10000 ft)",
           "resposta": "PED-BELTS/OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "signs-outlet",
+              "posicao": "PED-BELTS/OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -3960,7 +4234,12 @@
           "tipo": "item",
           "desafio": "FUEL XFR Button",
           "resposta": "PUSHED OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "fuel-xfr",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4012,7 +4291,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "DN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "DN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4026,7 +4310,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "3",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "3"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4074,7 +4363,12 @@
           "tipo": "item",
           "desafio": "TO/GA Button",
           "resposta": "PRESS",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "toga",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4088,7 +4382,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "TO/GA",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "TO/GA"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "TO/GA"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4122,7 +4425,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "1",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "1"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4146,7 +4454,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "UP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": "UP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4239,7 +4552,12 @@
           "tipo": "item",
           "desafio": "Oxygen Bottle Valve Handle",
           "resposta": "PULL TO CUTOUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "oxygen-bottle",
+              "posicao": "PULLED"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4314,7 +4632,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4328,7 +4651,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "AS REQUIRED",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4352,7 +4680,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "FULL",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "FULL"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4410,7 +4743,16 @@
           "tipo": "item",
           "desafio": "Thrust Levers",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-1",
+              "posicao": "IDLE"
+            },
+            {
+              "controle": "thrust-2",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4424,7 +4766,16 @@
           "tipo": "item",
           "desafio": "START/STOP Knobs",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-1",
+              "posicao": "STOP"
+            },
+            {
+              "controle": "start-stop-2",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4476,7 +4827,12 @@
           "tipo": "item",
           "desafio": "LDG GEAR Lever",
           "resposta": "MAINTAIN CONFIGURATION",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ldg-gear",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4576,7 +4932,12 @@
           "tipo": "item",
           "desafio": "DUMP Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "dump",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -4590,7 +4951,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "OFF VENT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": "OFF VENT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

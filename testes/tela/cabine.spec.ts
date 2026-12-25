@@ -9,7 +9,9 @@ async function ampliar(page: Page, id: string) {
   await page.keyboard.press('Escape')
   await botao(page, id).click()
   await page.waitForFunction(() =>
-    document.getAnimations().every((a) => a.playState !== 'running'),
+    document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity),
   )
 }
 
@@ -91,7 +93,6 @@ test('nomes legíveis, sem se sobrepor e sem sair do painel', async ({ page }) =
 
 test('a inspeção inteira: aciona cada chave na cabine e marca cada item no MFD', async ({ page }) => {
   test.setTimeout(60_000)
-  await page.getByRole('button', { name: 'CHKLIST', exact: true }).click()
 
   // Em que painel está cada controle.
   const painelDe = new Map<string, string>()
@@ -151,7 +152,6 @@ async function acionar(controle: Locator, posicao: string) {
 test('acionar a chave não marca o item, e marcar não exige a chave certa nem avisa', async ({
   page,
 }) => {
-  await page.getByRole('button', { name: 'CHKLIST', exact: true }).click()
   await ampliar(page, 'electrical')
   await ampliado(page).locator('[data-controle="gen-1"] .acionavel').click()
   await expect(page.locator('[data-marcada=true]')).toHaveCount(0)

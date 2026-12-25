@@ -7,7 +7,9 @@ const controle = (page: Page, id: string) => ampliado(page).locator(`[data-contr
 async function abrirPainel(page: Page, id: string) {
   await page.keyboard.press('Escape')
   await page.locator(`[data-painel="${id}"]`).tap()
-  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+  await page.waitForFunction(() => document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity))
 }
 
 /** Toca em um ponto do elemento, em fração da largura e da altura. */
@@ -28,7 +30,6 @@ for (const [nome, largura, altura] of [
     })
 
     test('tudo cabe na tela, com MFD e nomes legíveis em todos os painéis', async ({ page }) => {
-      await botao(page, 'CHKLIST').tap()
       const linha = page.getByTestId('linha').first()
       const corpo = await linha.evaluate((e) => parseFloat(getComputedStyle(e).fontSize))
       expect(corpo).toBeGreaterThanOrEqual(12)
@@ -80,8 +81,22 @@ for (const [nome, largura, altura] of [
       await expect(hyd).toHaveAttribute('data-posicao', 'ON')
     })
 
+    test('a janela do sistema não cobre o painel nem o botão de começar', async ({ page }) => {
+      await page.getByLabel('Etapa').selectOption({ label: 'POWER UP' })
+      await abrirPainel(page, 'electrical')
+      await controle(page, 'batt-1').locator('.acionavel').tap()
+      const j = (await page.getByTestId('sistema').boundingBox())!
+      for (const alvo of [ampliado(page).locator('.chapa'), botao(page, 'Começar'), botao(page, 'ENT')]) {
+        const c = (await alvo.boundingBox())!
+        const separados =
+          j.x + j.width <= c.x + 1 || c.x + c.width <= j.x + 1 || j.y + j.height <= c.y + 1 || c.y + c.height <= j.y + 1
+        expect(separados).toBe(true)
+      }
+      await controle(page, 'batt-2').locator('.acionavel').tap()
+      await expect(page.getByTestId('inicio-do-mfd')).toBeVisible()
+    })
+
     test('o checklist se faz só com toques no MFD', async ({ page }) => {
-      await botao(page, 'CHKLIST').tap()
       await tocar(page, botao(page, 'FMS pequeno'), 0.8, 0.5)
       const selecionada = page.locator('[data-testid=linha][data-selecionada=true]')
       await expect(selecionada).toContainText('Emergency Door Locking Pin')

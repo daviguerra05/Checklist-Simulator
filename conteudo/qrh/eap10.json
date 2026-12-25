@@ -12,7 +12,12 @@
           "tipo": "item",
           "desafio": "HYD PUMP Knob",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -36,7 +41,12 @@
           "tipo": "item",
           "desafio": "BUS TIE Knob",
           "resposta": "2 OPEN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "2 OPEN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -50,7 +60,12 @@
           "tipo": "item",
           "desafio": "BATT 2 Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -74,7 +89,12 @@
           "tipo": "item",
           "desafio": "BUS TIE Knob",
           "resposta": "AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bus-tie",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -88,7 +108,12 @@
           "tipo": "item",
           "desafio": "BATT 2 Switch",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "batt-2",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -102,7 +127,12 @@
           "tipo": "item",
           "desafio": "HYD PUMP Knob",
           "resposta": "CHECK IN AUTO",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "AUTO"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -143,7 +173,12 @@
           "tipo": "item",
           "desafio": "HYD PUMP Knob",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -178,7 +213,12 @@
           "tipo": "item",
           "desafio": "HYD PUMP Knob",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -252,7 +292,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "FULL",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "FULL"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -280,7 +325,12 @@
           "tipo": "item",
           "desafio": "HYD PUMP Knob",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "hyd-pump",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -326,7 +376,12 @@
           "desafio": "Emergency/Parking Brake",
           "resposta": "APPLY",
           "detalhe": "Pull the handle gently and progressively until an airplane deceleration is felt. Stop pulling handle and hold this lever position. Check if the emergency parking brake light is on. Use brake as required bringing the airplane to a stop, evaluating the runway conditions and the amount of landing field length remaining.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "parking-brake",
+              "posicao": "SET"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

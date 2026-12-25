@@ -69,8 +69,9 @@ Só "item" recebe marcação.
 | 8. Prova e tablet | Situações sorteadas e toque | Um piloto usa no tablet sem explicação |
 | 9. Gelo, Smoke e Non-Annunciated | Blocos do QRH-2658 rev. 12 no MFD, com EMERGCY e RETURN | Toda linha aparece girando o FMS |
 | 10. Annunciated e busca por CAS | 14 sistemas do QRH e as 162 mensagens do índice | Cada mensagem abre o próprio procedimento |
+| 11. Estudo guiado | Destaque da próxima ação, energização das telas, janelas dos sistemas e intervalo da Demonstração | Os barramentos seguem as figuras do POH 6-04-40 |
 
-**Situação em 24/12/2026:** todas as fases construídas. Falta a conferência do conteúdo pelo usuário e pelo piloto, nos
+**Situação em 25/12/2026:** todas as fases construídas. Falta a conferência do conteúdo pelo usuário e pelo piloto, nos
 arquivos `docs/CONFERENCIA-*.md`.
 
 Primeira versão completa: fim da fase 5. As fases 0 a 8 usam só o material da pasta.

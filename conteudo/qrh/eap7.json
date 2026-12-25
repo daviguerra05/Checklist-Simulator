@@ -33,7 +33,12 @@
           "desafio": "Flap Lever",
           "resposta": "CYCLE",
           "detalhe": "Up to three cycles may be attempted.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -275,7 +280,12 @@
           "tipo": "item",
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -323,7 +333,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "3",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "3"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -392,7 +407,12 @@
           "tipo": "item",
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -421,7 +441,12 @@
           "tipo": "item",
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -505,7 +530,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -593,7 +623,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

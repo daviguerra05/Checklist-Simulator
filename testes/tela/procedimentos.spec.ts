@@ -11,7 +11,9 @@ const momento = (page: Page) => page.getByTestId('momento')
 async function abrirPainel(page: Page, id: string) {
   await page.keyboard.press('Escape')
   await page.locator(`[data-painel="${id}"]`).click()
-  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+  await page.waitForFunction(() => document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity))
 }
 
 /** Arrasta a alavanca até a posição, pela marca gravada ao lado dela. */
@@ -99,7 +101,9 @@ test('emergência abre de memória e cobra o motor certo', async ({ page }) => {
   await controle(page, `start-stop-${motor}`).locator('.acionavel').click()
   const shutoff = controle(page, `shutoff-${motor}`)
   await shutoff.getByTestId('capa').click()
-  await page.waitForFunction(() => document.getAnimations().every((a) => a.playState !== 'running'))
+  await page.waitForFunction(() => document
+      .getAnimations()
+      .every((a) => a.playState !== 'running' || a.effect?.getComputedTiming().iterations === Infinity))
   await shutoff.getByTestId('botao').click()
 
   await botao(page, 'Terminar').click()
@@ -141,7 +145,7 @@ for (const [width, height] of [
       .getByLabel('Etapa')
       .locator('optgroup')
       .evaluateAll((gs) =>
-        gs.slice(2).flatMap((g) => [...g.querySelectorAll('option')].map((o) => o.value)),
+        gs.slice(2, 5).flatMap((g) => [...g.querySelectorAll('option')].map((o) => o.value)),
       )
     expect(nomes).toHaveLength(18)
     for (const nome of nomes) {

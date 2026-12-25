@@ -162,7 +162,12 @@
           "tipo": "item",
           "desafio": "BLEED Knob",
           "resposta": "UNAFFECTED SIDE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "bleed",
+              "posicao": null
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

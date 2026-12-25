@@ -2,7 +2,7 @@
 
 .mfd {
   position: relative;
-  width: min(100%, (100vh - 168px) * 1000 / 680);
+  width: min(100%, (100vh - 178px) * 1000 / 680);
   aspect-ratio: 1000 / 680;
   container-type: inline-size;
   user-select: none;
@@ -81,6 +81,19 @@
 .mfd .botao:active .tecla,
 .mfd .botao:active .tecla ~ * {
   transform: translateY(2px);
+}
+
+.mfd .botao[data-realcado='true'] .tecla,
+.mfd .botao[data-realcado='true'] .knob {
+  stroke: #ffd640;
+  stroke-width: 3;
+  animation: realce 1.4s ease-in-out infinite;
+}
+
+@keyframes realce {
+  50% {
+    fill: #7a6410;
+  }
 }
 
 /* Tela */

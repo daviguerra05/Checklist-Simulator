@@ -37,6 +37,19 @@
   cursor: pointer;
 }
 
+.treino select {
+  width: 250px;
+}
+
+.treino button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.treino .afetado {
+  color: #ffd640;
+}
+
 .treino button:hover,
 .janela button:hover {
   border-color: #9aa0a6;

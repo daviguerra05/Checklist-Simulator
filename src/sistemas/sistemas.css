@@ -1,0 +1,135 @@
+.sistema {
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / 1.9fr 1fr;
+  gap: 0 calc(1.6cqw);
+  box-sizing: border-box;
+  /* A faixa livre acima do maior painel de sistema ampliado, o ELECTRICAL. */
+  height: 39.4cqw;
+  padding: 1cqw 1.4cqw;
+  background: #16191b;
+  border: 1px solid #86dfe0;
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgb(0 0 0 / 60%);
+  color: #e8eaec;
+  font-size: max(11px, 2.25cqw);
+  line-height: 1.25;
+  pointer-events: auto;
+}
+
+.sistema header {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 1.6cqw;
+  align-items: center;
+  color: #86dfe0;
+}
+
+.sistema header span {
+  flex: 1;
+  color: #ffffff;
+}
+
+.sistema button {
+  padding: 0 8px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.sistema-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1cqw;
+  min-height: 0;
+  overflow: auto;
+}
+
+.sistema-texto p,
+.sistema-texto ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sistema-texto li b {
+  color: #ffd640;
+  font-weight: 600;
+}
+
+.sistema-texto small,
+.sem-mudanca {
+  color: #a3a8ae;
+}
+
+.esquema {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.esquema text {
+  fill: #ffffff;
+  font: 600 9.2px Consolas, 'DejaVu Sans Mono', monospace;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.esquema .caixa-do-no {
+  fill: #101315;
+  stroke: #c3c7cb;
+}
+
+.esquema [data-ativo='true'] > .caixa-do-no {
+  stroke: #62d63c;
+  stroke-width: 1.4;
+}
+
+.esquema [data-ativo='true'] > .valor {
+  fill: #62d63c;
+}
+
+.esquema [data-mudou='true'] > .caixa-do-no {
+  animation: mudou 900ms ease-in-out 3;
+}
+
+@keyframes mudou {
+  50% {
+    fill: #5a4a08;
+    stroke: #ffd640;
+  }
+}
+
+.esquema .ligacao {
+  fill: none;
+  stroke: #5b6166;
+  stroke-width: 1.6;
+}
+
+.esquema .ligacao[data-ativo='true'] {
+  stroke: #62d63c;
+  stroke-width: 2;
+  stroke-dasharray: 5 2;
+  animation: fluxo 900ms linear infinite;
+}
+
+@keyframes fluxo {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+
+.esquema .tanque,
+.esquema .silhueta {
+  fill: #23282b;
+  stroke: #596064;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .esquema * {
+    animation: none !important;
+  }
+}

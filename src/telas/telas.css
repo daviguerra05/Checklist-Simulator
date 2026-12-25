@@ -1,0 +1,210 @@
+.pfd .fundo-da-tela {
+  fill: #0a0b0c;
+  stroke: #50555a;
+  stroke-width: 2;
+}
+
+.pfd text {
+  font: 600 12px Consolas, 'DejaVu Sans Mono', monospace;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.cabine .pfd .apagado,
+.pfd .apagado {
+  fill: #6c7277;
+  font: 600 30px system-ui, sans-serif;
+}
+
+.pfd .alinhando {
+  fill: #ffe11a;
+}
+
+.pfd .barra {
+  fill: #20262a;
+}
+
+.pfd .ceu {
+  fill: #1c62b8;
+}
+
+.pfd .terra {
+  fill: #6b4420;
+}
+
+.pfd .horizonte {
+  stroke: #ffffff;
+  stroke-width: 1.4;
+}
+
+.pfd .arco,
+.pfd .rosa {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.4;
+}
+
+.pfd .rosa {
+  fill: rgb(0 0 0 / 55%);
+}
+
+.pfd .simbolo {
+  fill: #ffe11a;
+}
+
+.pfd .fita {
+  fill: rgb(0 0 0 / 45%);
+  stroke: #9aa0a6;
+}
+
+.pfd .falha {
+  stroke: #ff4a3d;
+  stroke-width: 1.6;
+}
+
+.pfd .acende {
+  animation: acender 1400ms ease-in both;
+}
+
+/* Preta, clareia, pisca no autoteste e fica. */
+@keyframes acender {
+  0%,
+  30% {
+    opacity: 0;
+  }
+
+  55% {
+    opacity: 0.7;
+  }
+
+  65% {
+    opacity: 0.15;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.inicio-do-mfd {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: calc(18 * var(--u));
+  padding: calc(18 * var(--u));
+  background: #1b1e20;
+  animation: fundo-acende 900ms ease-in both;
+}
+
+@keyframes fundo-acende {
+  0%,
+  45% {
+    background: #000000;
+  }
+}
+
+.inicio-do-mfd > * {
+  animation: acender 1600ms ease-in both;
+}
+
+.capa-do-mfd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(#3b4a63, #d08a4a 62%, #2b2f38);
+  color: #ffffff;
+  font-family: system-ui, sans-serif;
+}
+
+.capa-do-mfd svg {
+  width: 70%;
+  fill: #eef0f2;
+}
+
+.capa-do-mfd strong {
+  font-size: calc(54 * var(--u));
+  letter-spacing: 0.12em;
+}
+
+.capa-do-mfd span {
+  font-size: calc(22 * var(--u));
+  letter-spacing: 0.16em;
+}
+
+.capa-do-mfd em {
+  position: absolute;
+  bottom: calc(12 * var(--u));
+  left: calc(16 * var(--u));
+  font: 700 calc(18 * var(--u)) system-ui, sans-serif;
+}
+
+.bancos-do-mfd {
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+}
+
+.bancos-do-mfd b {
+  font-size: calc(30 * var(--u));
+  letter-spacing: 0.2em;
+}
+
+.bancos-do-mfd h4 {
+  margin: calc(8 * var(--u)) 0 0;
+  border-bottom: 1px solid #596064;
+  color: var(--azul-claro);
+  font-size: inherit;
+}
+
+.bancos-do-mfd ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bancos-do-mfd li {
+  padding: calc(3 * var(--u)) 0;
+  animation: aparecer 200ms both;
+}
+
+.bancos-do-mfd li::before {
+  color: var(--verde);
+  content: '✓ ';
+}
+
+.bancos-do-mfd p {
+  margin: auto 0 0;
+  color: var(--azul-claro);
+  animation: aparecer 300ms 4700ms both;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+  }
+}
+
+/* As teclas da moldura se acendem por um instante (guia Garmin, p. 26). */
+.mfd[data-ligando='true'] .tecla {
+  animation: teclas-acendem 2200ms ease-in-out;
+}
+
+@keyframes teclas-acendem {
+  30%,
+  70% {
+    fill: #dfe9ee;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pfd .acende,
+  .inicio-do-mfd,
+  .inicio-do-mfd *,
+  .mfd[data-ligando='true'] .tecla {
+    animation: none;
+  }
+}

@@ -76,7 +76,12 @@
           "tipo": "item",
           "desafio": "PUSHER CUTOUT Button",
           "resposta": "PUSH IN",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pusher-cutout",
+              "posicao": "PUSHED IN"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -137,7 +142,12 @@
           "tipo": "item",
           "desafio": "PUSHER CUTOUT Button",
           "resposta": "PUSH OUT",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pusher-cutout",
+              "posicao": "PUSHED OUT"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

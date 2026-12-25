@@ -6,13 +6,14 @@ body {
 
 /* A cabine e o MFD ficam lado a lado: ampliar um painel nunca cobre o MFD. */
 .posto {
-  --altura: calc(100vh - 44px);
+  --barra: 42px;
+  --altura: calc(100vh - var(--barra) - 14px);
   --largura-da-cabine: min(36.6vw, var(--altura) * 1100 / 1560);
 
   display: grid;
   grid-template-columns: var(--largura-da-cabine) minmax(0, 1fr);
   gap: 12px;
-  padding: 10px 12px 30px;
+  padding: 10px 12px calc(var(--barra) + 4px);
 }
 
 .posto-mfd {
@@ -43,13 +44,84 @@ body {
   padding-top: 8px;
 }
 
-.aviso {
-  background: #15171a;
+.configuracoes {
   position: fixed;
   right: 0;
   bottom: 0;
   left: 0;
-  padding: 6px;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 42px;
+  padding: 4px 12px;
+  background: #1c1f22;
+  border-top: 1px solid #3a3f44;
+  color: #e8eaec;
+  font-size: 12.5px;
+}
+
+.configuracoes button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 4px;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.configuracoes button i {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  background: #54595e;
+  border-radius: 9px;
+}
+
+.configuracoes button i::after {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  background: #ffffff;
+  border-radius: 50%;
+  content: '';
+  transition: left 120ms;
+}
+
+.configuracoes button[aria-checked='true'] i {
+  background: #2f8f58;
+}
+
+.configuracoes button[aria-checked='true'] i::after {
+  left: 16px;
+}
+
+.configuracoes button b {
+  width: 26px;
+  text-align: left;
+}
+
+.intervalo {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.intervalo input {
+  width: 120px;
+  accent-color: #3f9c69;
+}
+
+.intervalo output {
+  width: 30px;
 }
 
 .para-toque {
@@ -59,6 +131,8 @@ body {
 /* Tablet em pé: MFD em cima, cabine no espaço que sobra. */
 @media (max-aspect-ratio: 1/1) {
   .posto {
+    --barra: 35px;
+
     grid-template-rows: auto minmax(0, 1fr);
     grid-template-columns: minmax(0, 1fr);
     box-sizing: border-box;
@@ -73,6 +147,38 @@ body {
 
   .posto-mfd .mfd {
     width: min(100%, 740px);
+  }
+
+  .lado-da-cabine {
+    min-height: 0;
+  }
+
+  /* Aqui o painel ampliado ocupa a cabine toda: as janelas ficam acima dela, à esquerda. */
+  .posto .sobre-a-cabine {
+    inset: auto 42% calc(100% + 6px) 0;
+  }
+
+  .posto .sobre-a-cabine[data-lugar] {
+    flex-direction: column;
+  }
+
+  /* Sem espaço para as telas grandes: elas ligam só no desenho da cabine. */
+  .posto .pfds-ligando {
+    display: none;
+  }
+
+  .configuracoes {
+    gap: 2px 12px;
+    min-height: 34px;
+    padding: 1px 8px;
+  }
+
+  .configuracoes .longo {
+    display: none;
+  }
+
+  .intervalo input {
+    width: 90px;
   }
 
   .cabine {

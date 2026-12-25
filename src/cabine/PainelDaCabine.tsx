@@ -8,10 +8,12 @@ type Props = {
   aoMover: (controle: string, posicao: string) => void
   aoConferir?: ((controle: string) => void) | undefined
   destaque?: string | null | undefined
+  /** Controles da próxima ação do checklist. */
+  alvos?: readonly string[] | undefined
 }
 
 /** Um painel plano, com o canto na origem. Não sabe onde está na cabine nem de câmera. */
-export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir, destaque }: Props) {
+export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir, destaque, alvos }: Props) {
   const { largura, altura, escala = 1, secoes = [], controles } = painel
   const x = (porcento: number) => (porcento / 100) * largura
   const y = (porcento: number) => (porcento / 100) * altura
@@ -34,6 +36,7 @@ export function PainelDaCabine({ painel, posicoes, aoMover, aoConferir, destaque
       {controles.map((c) => (
         <g key={c.id} transform={`translate(${x(c.x)} ${y(c.y)}) scale(${escala})`}>
           {c.id === destaque && <circle className="destaque" data-testid="destaque" r="17" />}
+          {alvos?.includes(c.id) && <circle className="proxima" data-testid="alvo" data-alvo={c.id} r="17" />}
           <ControleDaCabine
             controle={c}
             posicao={posicoes[c.id]!}

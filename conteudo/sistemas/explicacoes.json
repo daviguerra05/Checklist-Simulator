@@ -1,0 +1,597 @@
+{
+  "batt-1": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "ON": {
+        "texto": "Liga a HOT BATT BUS 1 à EMERGENCY BUS. Com as duas baterias ligadas no solo, elas alimentam tudo, menos a SHED BUS.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 4",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Separa a bateria 1 da EMERGENCY BUS. Sem outra fonte, só as HOT BATT BUS ficam com energia.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "batt-2": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "ON": {
+        "texto": "Liga a HOT BATT BUS 2 à CENTRAL BUS. É a bateria que dá energia para a partida.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 4 e 11",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Separa a bateria 2 da CENTRAL BUS. Sem outra fonte, só as HOT BATT BUS ficam com energia.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "gpu": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "PUSHED IN": {
+        "texto": "Liga a fonte externa à CENTRAL BUS. Ela alimenta todos os barramentos, inclusive a SHED BUS.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 6",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "PUSHED OUT": {
+        "texto": "Separa a fonte externa da CENTRAL BUS. Só então os geradores podem entrar.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "gen-#": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "AUTO": {
+        "texto": "Com o motor girando, liga o gerador # à DC BUS #.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Tira o gerador # da linha. Em voo, o outro assume os barramentos e a SHED BUS é desligada.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-40, p. 2, 8 e 9",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "bus-tie": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "AUTO": {
+        "texto": "Se uma fonte falhar, as bus ties unem as duas redes sozinhas.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-00, p. 2",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "1 OPEN": {
+        "texto": "Abre a BTC1 e isola a DC BUS 1 da CENTRAL BUS.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "2 OPEN": {
+        "texto": "Abre a BTC2 e isola a DC BUS 2 da CENTRAL BUS.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "elec-emer": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "PUSHED IN": {
+        "texto": "Liga as baterias direto à EMERGENCY BUS, sem depender da transferência automática.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "PUSHED OUT": {
+        "texto": "A distribuição volta a seguir a lógica automática.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "start-stop-#": {
+    "sistema": "eletrico",
+    "posicoes": {
+      "START": {
+        "texto": "Inicia a partida do motor #. Depois dela, o gerador # entra na linha sozinho, se a GPU não estiver ligada.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-04-15, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "RUN": {
+        "texto": "Posição normal com o motor em funcionamento.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-05-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "STOP": {
+        "texto": "Comanda o FADEC a cortar o motor #, com a manete em IDLE. O gerador # sai da linha.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-05-05, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "bleed": {
+    "sistema": "pneumatico",
+    "posicoes": {
+      "1": {
+        "texto": "Usa só a sangria do motor 1. Uma linha sozinha dá conta da pressurização.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-10, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "2": {
+        "texto": "Usa só a sangria do motor 2. Uma linha sozinha dá conta da pressurização.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-10, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "OFF VENT": {
+        "texto": "Fecha as duas PRSOV. Em voo, abre a entrada de ar externo para ventilação de emergência.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-15, p. 6",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "BOTH": {
+        "texto": "Usa a sangria dos dois motores, em dois caminhos independentes.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-10, p. 1",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "dump": {
+    "sistema": "pneumatico",
+    "posicoes": {
+      "PUSHED IN": {
+        "texto": "Abre a outflow valve para despressurizar rápido e desliga os recirculation fans.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "PUSHED OUT": {
+        "texto": "Encerra o DUMP: o sistema volta ao normal.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "press-mode": {
+    "sistema": "pneumatico",
+    "posicoes": {
+      "AUTO": {
+        "texto": "A pressurização se controla sozinha.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "MAN": {
+        "texto": "O piloto controla a outflow valve pela chave CABIN ALT.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "cabin-alt": {
+    "sistema": "pneumatico",
+    "posicoes": {
+      "UP": {
+        "texto": "Abre a outflow valve aos poucos: a altitude da cabine sobe. Só funciona com PRESN MODE em MAN.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "DN": {
+        "texto": "Fecha a outflow valve aos poucos: a altitude da cabine desce. Só funciona com PRESN MODE em MAN.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-02-05, p. 5",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "fuel-pump-#": {
+    "sistema": "combustivel",
+    "posicoes": {
+      "ON": {
+        "texto": "Liga a bomba elétrica (booster) do tanque #.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-05, p. 1",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "AUTO": {
+        "texto": "A booster entra na partida ou se a ejetora falhar. No normal, a ejetora alimenta o motor sem eletricidade.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-10, p. 4",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Desliga a booster #. Com o motor girando, a bomba ejetora não depende de eletricidade.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-10, p. 4",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "fuel-xfr": {
+    "sistema": "combustivel",
+    "posicoes": {
+      "PUSHED IN": {
+        "texto": "Abre a válvula entre as asas para corrigir o desbalanceamento, por gravidade.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-10, p. 4",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "PUSHED OUT": {
+        "texto": "Fecha a válvula entre as asas.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-05, p. 1",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "shutoff-#": {
+    "sistema": "combustivel",
+    "posicoes": {
+      "PUSHED IN": {
+        "texto": "Fecha a válvula de corte: o combustível não chega mais à zona de fogo do motor #.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-10, p. 6",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      },
+      "PUSHED OUT": {
+        "texto": "A válvula de corte fica aberta, como no normal.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-09-10, p. 6",
+          "bloco": "ALL"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "wshld-#": {
+    "sistema": "gelo",
+    "posicoes": {
+      "ON": {
+        "texto": "Aquece o para-brisa # entre 35 °C e 43 °C. Com um gerador só, aquece metade do lado esquerdo.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-10, p. 9",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Desliga o aquecimento do para-brisa #.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "ads-aoa": {
+    "sistema": "gelo",
+    "posicoes": {
+      "OFF": {
+        "texto": "Desliga o aquecimento das sondas.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "AUTO": {
+        "texto": "O aquecimento das sondas funciona sozinho.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "ON": {
+        "texto": "Liga o aquecimento das sondas.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "ice-eng-#": {
+    "sistema": "gelo",
+    "posicoes": {
+      "ON": {
+        "texto": "Leva ar quente do motor # à própria entrada de ar. Um motor não supre o outro.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-10, p. 7",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Desliga o anti-ice do motor #.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-05, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "wingstab": {
+    "sistema": "gelo",
+    "posicoes": {
+      "ON": {
+        "texto": "Infla os boots em ciclos de 60 s: estabilizador, asa externa e asa interna, 6 s cada.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-10, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "OFF": {
+        "texto": "Encerra o ciclo dos boots.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-11-10, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "hyd-pump": {
+    "sistema": "hidraulico",
+    "posicoes": {
+      "OFF": {
+        "texto": "Desliga a bomba elétrica, única fonte de pressão do sistema.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-05, p. 1",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "AUTO": {
+        "texto": "A bomba liga e desliga conforme a demanda de pressão.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-10, p. 3",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "ON": {
+        "texto": "A bomba funciona sem parar, fora da lógica automática.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-05, p. 1",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "ldg-gear": {
+    "sistema": "hidraulico",
+    "posicoes": {
+      "UP": {
+        "texto": "A pressão hidráulica recolhe o trem.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-10, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "DN": {
+        "texto": "A pressão hidráulica baixa o trem.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-10, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  },
+  "parking-brake": {
+    "sistema": "hidraulico",
+    "posicoes": {
+      "SET": {
+        "texto": "O freio de emergência e estacionamento usa a pressão guardada no acumulador.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-10, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      },
+      "RELEASED": {
+        "texto": "Solta o freio de emergência e estacionamento.",
+        "fonte": {
+          "doc": "POH-2761",
+          "rev": 26,
+          "pagina": "6-10-10, p. 2",
+          "bloco": "G3000"
+        },
+        "conferido": false
+      }
+    }
+  }
+}

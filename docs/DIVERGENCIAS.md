@@ -26,3 +26,8 @@
 | Speed brake e spoiler no QRH | QRH-2658 rev. 12: SPEED BRAKE Switch, GSPLR OPEN Light, INADVERTENT GROUND SPOILER DEPLOYMENT, GND SPLR OPEN, SPDBRK SW DISAG, SPOILER FAULT | Usuário: avião sem speed brake | Fora. As notas "If speed brake is not deployed" ficam, porque valem para este avião |
 | Desenhos do QRH | QRH-2658 rev. 12: envelope de partida em voo (NAP1-14 e NAP1-15) e painéis de disjuntores (EAP4-18 e EAP4-19) | - | Não copiados. No lugar do envelope, um aviso manda consultar o QRH |
 | Nome dos grupos de emergência no MFD | Guia Garmin (p. 606): mostra o grupo "Emergency" | QRH-2658 rev. 12: blocos por sistema | Blocos do QRH. O piloto confere no avião |
+| Fonte da explicação dos sistemas | POH-2761 rev. 26: blocos 6-02-10, 6-02-15, 6-04-00, 6-04-40 e 6-09-10 valem para todos (ALL) | POH-2761 rev. 26: blocos 6-02-05, 6-04-05, 6-04-15, 6-05-05, 6-09-05, 6-10 e 6-11 são só do G3000 | Usados só na janela dos sistemas. O texto do G3000 aparece com o aviso "a conferir" |
+| Uma bateria só ligada | POH-2761, 6-04-40: só há figura com as duas | - | A janela mostra apenas a ligação que a própria chave faz |
+| Barramento do MFD e dos PFD | QRH-2658 rev. 12: PFD 2 na DC BUS 2 (EAP4-15); PFD 2 e MFD apagam na emergência elétrica (EAP4-7) | POH-2761, 6-04-35 (G3000): PFD 1 na EMERGENCY BUS, MFD nas duas DC BUS | Concordam. É o que decide qual tela liga |
+| Página do MFD nos procedimentos do SOP | QRH-2658 rev. 12: não tem TAKEOFF, VISUAL APPROACH, LANDING, GO-AROUND nem REJECTED TAKEOFF | - | O MFD abre o checklist normal daquela fase. Não foi criada página que o avião não tem |
+| Inicialização do G1000 | Guia Garmin (p. 26): até um minuto, e a página espera ENT | - | Resumida em 7 segundos; ENT adianta. Sem versão nem validade dos bancos |

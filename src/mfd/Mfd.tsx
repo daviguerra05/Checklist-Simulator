@@ -1,6 +1,7 @@
 import { useEffect, useEffectEvent, useRef, useState } from 'react'
 import type { LinhaCadastrada } from '../../conteudo/esquema'
-import type { Comando, Visao } from '../motor/tipos'
+import type { Comando, Tecla, Visao } from '../motor/tipos'
+import { InicioDoMfd } from '../telas/InicioDoMfd'
 import { Botao } from './Botao'
 import './mfd.css'
 import { aproximar } from './rolagem'
@@ -23,15 +24,31 @@ const TECLADO: Record<string, Comando | undefined> = {
   ArrowLeft: { tipo: 'fms', knob: 'grande', giro: -1 },
 }
 
-type Props = { visao: Visao<LinhaCadastrada>; enviar: (comando: Comando) => void }
+type Props = {
+  visao: Visao<LinhaCadastrada>
+  enviar: (comando: Comando) => void
+  /** Tecla da moldura a destacar. */
+  realce?: Tecla | 'ENT' | 'FMS' | null
+  /** Página de inicialização, logo depois de receber energia. */
+  ligando?: boolean
+  aoTerminarInicio?: () => void
+}
 
-export function Mfd({ visao, enviar }: Props) {
+export function Mfd({ visao, enviar, realce, ligando = false, aoTerminarInicio }: Props) {
   const moldura = useRef<HTMLDivElement>(null)
   const rolagem = useRef(0)
   const [angulo, setAngulo] = useState({ grande: 0, pequeno: 0 })
   const teclas = teclasDaTela(visao)
 
   const acionar = (comando: Comando) => {
+    if (ligando) {
+      // ENT ou a última tecla da direita encerra a inicialização; o resto não responde.
+      const ultima = teclas.at(-1)?.tecla
+      if (comando.tipo === 'ent' || (comando.tipo === 'tecla' && comando.tecla === ultima)) {
+        aoTerminarInicio?.()
+      }
+      return
+    }
     // Se o cursor pulou para longe, o texto do caminho passa antes de seguir ou marcar.
     const lista = moldura.current?.querySelector<HTMLElement>('[data-testid=lista]')
     const segue = comando.tipo === 'fms' || comando.tipo === 'ent'
@@ -81,7 +98,7 @@ export function Mfd({ visao, enviar }: Props) {
   const girar = (knob: Knob, giro: Giro) => () => acionar({ tipo: 'fms', knob, giro })
 
   return (
-    <div className="mfd" data-testid="mfd" ref={moldura}>
+    <div className="mfd" data-testid="mfd" data-ligando={ligando} ref={moldura}>
       <svg viewBox="0 0 1000 680">
         <defs>
           <linearGradient id="mfd-corpo" x1="0" y1="0" x2="0" y2="1">
@@ -105,6 +122,7 @@ export function Mfd({ visao, enviar }: Props) {
               key={i}
               nome={t?.rotulo ?? `Tecla ${i + 1}`}
               desabilitado={!comando || t?.apagada}
+              realcado={!!t?.tecla && t.tecla === realce}
               aoClicar={() => comando && acionar(comando)}
             >
               <rect className="tecla" x={centro - 26} y="620" width="52" height="38" rx="6" />
@@ -117,7 +135,7 @@ export function Mfd({ visao, enviar }: Props) {
           <rect className="tecla" x="866" y="392" width="52" height="38" rx="6" />
           <text x="892" y="416">CLR</text>
         </Botao>
-        <Botao nome="ENT" aoClicar={() => acionar({ tipo: 'ent' })}>
+        <Botao nome="ENT" realcado={realce === 'ENT'} aoClicar={() => acionar({ tipo: 'ent' })}>
           <rect className="tecla" x="930" y="392" width="52" height="38" rx="6" />
           <text x="956" y="416">ENT</text>
         </Botao>
@@ -132,13 +150,14 @@ export function Mfd({ visao, enviar }: Props) {
         </Botao>
         <Botao
           nome="FMS pequeno"
+          realcado={realce === 'FMS'}
           aoClicar={girar('pequeno', -1)}
           aoClicarDireito={girar('pequeno', 1)}
         >
           <KnobDesenhado raio={33} marcas={16} angulo={angulo.pequeno} />
         </Botao>
       </svg>
-      <Tela visao={visao} teclas={teclas} />
+      <Tela visao={visao} teclas={teclas} coberta={ligando ? <InicioDoMfd /> : null} />
     </div>
   )
 }

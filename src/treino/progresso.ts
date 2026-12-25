@@ -1,6 +1,6 @@
 import type { LinhaDeRoteiro } from '../../conteudo/esquema'
 import { atende } from './avaliar'
-import { type Molas, passosDe } from './passos'
+import { type Exigencia, type Molas, passosDe } from './passos'
 import type { Evento } from './registro'
 
 export type Andamento = {
@@ -10,6 +10,8 @@ export type Andamento = {
   readonly visiveis: readonly number[]
   /** Item à espera de ação na cabine. */
   readonly pendente: number | null
+  /** O que esse item ainda pede. */
+  readonly faltam: readonly Exigencia[]
   /** O momento não tem ação na cabine: só o usuário sabe quando seguir. */
   readonly precisaAvancar: boolean
   readonly terminou: boolean
@@ -52,7 +54,7 @@ export function andamento(
   }
 
   if (momento >= inicios.length) {
-    return { momento, visiveis: [], pendente: null, precisaAvancar: false, terminou: true }
+    return { momento, visiveis: [], pendente: null, faltam: [], precisaAvancar: false, terminou: true }
   }
   const pendente = falta[0]?.linha ?? null
   const fim = inicios[momento + 1] ?? linhas.length
@@ -63,6 +65,9 @@ export function andamento(
     momento,
     visiveis: Array.from({ length: Math.max(0, ate - de) }, (_, i) => de + i),
     pendente,
+    faltam: passos.find((p) => p.linha === pendente)?.livre
+      ? falta.filter((f) => f.linha === pendente).map((f) => f.exigencia)
+      : falta.slice(0, 1).map((f) => f.exigencia),
     precisaAvancar: pendente === null,
     terminou: false,
   }

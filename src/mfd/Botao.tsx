@@ -3,13 +3,16 @@ import type { ReactNode } from 'react'
 type Props = {
   nome: string
   desabilitado?: boolean
+  /** Próxima ação do checklist é nesta tecla. */
+  realcado?: boolean
   aoClicar: () => void
   aoClicarDireito?: () => void
   children: ReactNode
 }
 
 /** Controle da moldura. Enter é sempre a tecla ENT do MFD; no foco, quem aciona é o espaço. */
-export function Botao({ nome, desabilitado = false, aoClicar, aoClicarDireito, children }: Props) {
+export function Botao(props: Props) {
+  const { nome, desabilitado = false, realcado = false, aoClicar, aoClicarDireito, children } = props
   return (
     <g
       role="button"
@@ -17,6 +20,7 @@ export function Botao({ nome, desabilitado = false, aoClicar, aoClicarDireito, c
       aria-disabled={desabilitado}
       tabIndex={0}
       className="botao"
+      data-realcado={realcado}
       onClick={(e) => {
         // No toque não há botão direito: a metade direita do knob faz o papel dele.
         const { pointerType } = e.nativeEvent as PointerEvent

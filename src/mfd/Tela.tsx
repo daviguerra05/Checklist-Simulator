@@ -1,4 +1,4 @@
-import { type CSSProperties, useEffect, useRef } from 'react'
+import { type CSSProperties, type ReactNode, useEffect, useRef } from 'react'
 import type { LinhaCadastrada } from '../../conteudo/esquema'
 import type { LinhaVista, Visao } from '../motor/tipos'
 import { Sinotico } from './Sinotico'
@@ -8,11 +8,14 @@ import type { TeclaDaTela } from './teclas'
 type Props = {
   visao: Visao<LinhaCadastrada>
   teclas: readonly (TeclaDaTela | null)[]
+  /** O que cobre a tela inteira enquanto ela liga. */
+  coberta?: ReactNode
 }
 
-export function Tela({ visao, teclas }: Props) {
+export function Tela({ visao, teclas, coberta }: Props) {
   return (
     <div className="tela">
+      {coberta}
       <div className="tela-titulo">{visao.sinotico ? `SYSTEM - ${visao.sinotico}` : visao.pagina && '✓LST - CHECKLIST'}</div>
       <div className="tela-corpo">
         {visao.pagina && <Pagina pagina={visao.pagina} />}

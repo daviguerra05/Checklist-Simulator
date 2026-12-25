@@ -21,3 +21,22 @@
   stroke: #ffd640;
   stroke-width: 1.2;
 }
+
+.painel .proxima {
+  fill: rgb(255 214 64 / 14%);
+  stroke: #ffd640;
+  stroke-width: 1.4;
+  animation: pulsar 1.4s ease-in-out infinite;
+}
+
+@keyframes pulsar {
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .painel .proxima {
+    animation: none;
+  }
+}

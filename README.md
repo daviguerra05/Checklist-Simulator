@@ -89,8 +89,22 @@ pessoa na rede consegue abrir o simulador, que traz texto dos manuais. Os PDFs e
 
 3. Clique em **Começar** e, no fim, em **Terminar** para ver a revisão.
 
+Ao escolher um checklist, a página dele já abre no MFD.
+
 **Prova** sorteia três situações e só mostra o resultado no fim.
 **Mensagem CAS** procura a mensagem no índice do QRH e abre o procedimento no MFD.
+
+### Barra de configurações
+
+Fica embaixo da tela, e as escolhas ficam guardadas no navegador.
+
+| Controle | O que faz |
+| --- | --- |
+| Cockpit Flow | Mostra o painel e a chave da próxima ação. No Scan flow e na Prova não aparece: são de memória |
+| Synoptic | Ao mover uma chave, abre uma janela com o que mudou no sistema |
+| Intervalo da Demonstração | Espera de 0 a 15 segundos entre um item e o próximo |
+
+Ao ligar as baterias ou a GPU, as telas passam pela inicialização. `ENT` adianta.
 
 ### Comandos
 

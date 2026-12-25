@@ -12,7 +12,16 @@
           "tipo": "item",
           "desafio": "Affected ENG Switch",
           "resposta": "OFF, THEN ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ice-eng-#",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "ice-eng-#",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -47,7 +56,12 @@
           "tipo": "item",
           "desafio": "Affected ENG Switch",
           "resposta": "ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ice-eng-#",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -85,7 +99,12 @@
           "tipo": "item",
           "desafio": "Affected ENG Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ice-eng-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -110,7 +129,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -179,7 +203,16 @@
           "tipo": "item",
           "desafio": "WINGSTAB Switch",
           "resposta": "OFF, THEN ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wingstab",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wingstab",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -258,7 +291,12 @@
           "tipo": "item",
           "desafio": "Flap",
           "resposta": "FULL",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "flap",
+              "posicao": "FULL"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -313,7 +351,24 @@
           "tipo": "item",
           "desafio": "Both WSHLD Switch",
           "resposta": "OFF, THEN ON",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wshld-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "wshld-1",
+              "posicao": "ON"
+            },
+            {
+              "controle": "wshld-2",
+              "posicao": "ON"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -348,7 +403,12 @@
           "tipo": "item",
           "desafio": "Associated WSHLD Switch",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "wshld-#",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

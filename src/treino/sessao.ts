@@ -11,13 +11,18 @@ export type Treino = {
   readonly eventos: readonly Evento[]
 }
 
-export type Sessao = { readonly motor: Estado; readonly treino: Treino | null }
+export type Sessao = {
+  readonly motor: Estado
+  readonly treino: Treino | null
+  /** O que foi feito desde que o cursor chegou ao item atual, com ou sem treino. */
+  readonly gestos: readonly Evento[]
+}
 
 export type AcaoDaSessao =
   | { readonly tipo: 'motor'; readonly comando: Comando; readonly instante: number }
   | { readonly tipo: 'conferir'; readonly controle: string; readonly instante: number }
   | { readonly tipo: 'avancar'; readonly instante: number }
-  | { readonly tipo: 'comecar'; readonly motor: Estado; readonly treino: Treino }
+  | { readonly tipo: 'comecar'; readonly motor: Estado; readonly treino: Treino | null }
   | { readonly tipo: 'encerrar' }
 
 export function reduzirSessao(
@@ -27,7 +32,7 @@ export function reduzirSessao(
 ): Sessao {
   switch (acao.tipo) {
     case 'comecar':
-      return { motor: acao.motor, treino: acao.treino }
+      return { motor: acao.motor, treino: acao.treino, gestos: [] }
     case 'encerrar':
       return { ...sessao, treino: null }
     case 'avancar':
@@ -42,25 +47,36 @@ export function reduzirSessao(
       const motor = executar(dados, sessao.motor, acao.comando)
       if (motor === sessao.motor) return sessao
       const { treino } = sessao
-      const novos = treino ? diferenca(sessao.motor, motor, treino.etapa, acao.instante) : []
-      return registrar({ ...sessao, motor }, novos)
+      const daCabine = gestosDe(sessao.motor, motor, acao.instante)
+      const doMfd = treino ? noChecklist(sessao.motor, motor, treino.etapa, acao.instante) : []
+      const depois = registrar({ ...sessao, motor }, [...daCabine, ...doMfd])
+      return mesmoItem(sessao.motor, motor) ? depois : { ...depois, gestos: [] }
     }
   }
 }
 
 function registrar(sessao: Sessao, novos: readonly Evento[]): Sessao {
+  if (novos.length === 0) return sessao
   const { treino } = sessao
-  if (!treino || novos.length === 0) return sessao
-  return { ...sessao, treino: { ...treino, eventos: [...treino.eventos, ...novos] } }
+  return {
+    ...sessao,
+    gestos: [...sessao.gestos, ...novos],
+    treino: treino && { ...treino, eventos: [...treino.eventos, ...novos] },
+  }
+}
+
+function mesmoItem(antes: Estado, depois: Estado): boolean {
+  const a = antes.local
+  const b = depois.local
+  return (
+    a.checklist === b.checklist &&
+    a.cursor.em === b.cursor.em &&
+    (a.cursor.em !== 'item' || b.cursor.em !== 'item' || a.cursor.linha === b.cursor.linha)
+  )
 }
 
 /** O registro nasce do que mudou no motor: a tela não precisa contar nada ao treino. */
-function diferenca(
-  antes: Estado,
-  depois: Estado,
-  { id, tipo }: Treinavel,
-  instante: number,
-): Evento[] {
+function gestosDe(antes: Estado, depois: Estado, instante: number): Evento[] {
   const eventos: Evento[] = []
   for (const [controle, posicao] of Object.entries(depois.cabine)) {
     if (antes.cabine[controle] !== posicao) {
@@ -69,7 +85,17 @@ function diferenca(
   }
   const pagina = depois.sistemas?.sinotico
   if (pagina && pagina !== antes.sistemas?.sinotico) eventos.push({ tipo: 'ler', pagina, instante })
-  if (tipo !== 'etapa') return eventos
+  return eventos
+}
+
+function noChecklist(
+  antes: Estado,
+  depois: Estado,
+  { id, tipo }: Treinavel,
+  instante: number,
+): Evento[] {
+  if (tipo !== 'etapa') return []
+  const eventos: Evento[] = []
 
   if (depois.aberta && !antes.aberta) eventos.push({ tipo: 'abrir-checklist', instante })
 

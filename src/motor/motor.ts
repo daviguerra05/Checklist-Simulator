@@ -54,7 +54,12 @@ export function estadoNoChecklist(
   const grupo = dados.grupos.find((g) => g.checklists.some((c) => c.id === checklist))
   const alvo = grupo?.checklists.find((c) => c.id === checklist)
   if (!grupo || !alvo) throw new Error(`Checklist inexistente: ${checklist}`)
-  return { ...inicial, aberta, local: abrirChecklist(grupo, alvo) }
+  return {
+    ...inicial,
+    aberta,
+    local: abrirChecklist(grupo, alvo),
+    retorno: grupo.emergencia ? inicial.local : null,
+  }
 }
 
 /** Devolve o novo estado. Comando sem efeito devolve o estado recebido. */

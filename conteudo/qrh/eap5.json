@@ -105,7 +105,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -191,7 +196,12 @@
           "tipo": "item",
           "desafio": "Associated Thrust Lever",
           "resposta": "IDLE",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "thrust-#",
+              "posicao": "IDLE"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -236,7 +246,12 @@
           "tipo": "item",
           "desafio": "START/STOP Knob",
           "resposta": "STOP",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "start-stop-#",
+              "posicao": "STOP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -581,7 +596,16 @@
           "tipo": "item",
           "desafio": "ENG 1 & 2 Switches",
           "resposta": "OFF",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "ice-eng-1",
+              "posicao": "OFF"
+            },
+            {
+              "controle": "ice-eng-2",
+              "posicao": "OFF"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

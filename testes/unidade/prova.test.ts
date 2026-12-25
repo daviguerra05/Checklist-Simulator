@@ -6,7 +6,7 @@ test('a prova sorteia uma etapa, um procedimento e uma emergência', () => {
   const ordens = new Set<string>()
   for (let semente = 0; semente < 40; semente++) {
     let n = semente * 7919
-    const { fila } = sortearProva(treinaveis, () => {
+    const { fila } = sortearProva(treinaveis.filter((t) => t.naProva), () => {
       n = (n * 1103515245 + 12345) % 2147483648
       return n / 2147483648
     })

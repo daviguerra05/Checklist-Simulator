@@ -305,7 +305,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -520,7 +525,12 @@
           "desafio": "PITCH BKP MODE Switch",
           "resposta": "BKP",
           "detalhe": "Use the pitch trim backup switch as required.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "pitch-mode",
+              "posicao": "BKP"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -776,7 +786,16 @@
           "desafio": "Oxygen Masks",
           "resposta": "DON, EMER THEN 100%",
           "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "EMER"
+            },
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1016,7 +1035,16 @@
           "desafio": "Oxygen Masks",
           "resposta": "DON, EMER THEN 100%",
           "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "EMER"
+            },
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {
@@ -1168,7 +1196,16 @@
           "desafio": "Oxygen Masks",
           "resposta": "DON, EMER THEN 100%",
           "detalhe": "EMER may be selected 2 minutes maximum then set to 100%.",
-          "acoes": [],
+          "acoes": [
+            {
+              "controle": "mask-regulator",
+              "posicao": "EMER"
+            },
+            {
+              "controle": "mask-regulator",
+              "posicao": "100%"
+            }
+          ],
           "motivo": null,
           "memoria": false,
           "fonte": {

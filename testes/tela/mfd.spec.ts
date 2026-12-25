@@ -16,10 +16,18 @@ async function clicarNoAnel(page: Page, button: 'left' | 'right') {
   await page.mouse.click(caixa.x + caixa.width * 0.12, caixa.y + caixa.height / 2, { button })
 }
 
-/** Abre a página e escolhe BEFORE START, o terceiro checklist do grupo. */
+/** Do primeiro item ao campo CHECKLIST. Repete até a página terminar de montar e ouvir o teclado. */
+async function irAoCampo(page: Page) {
+  const campo = page.getByTestId('campo-checklist')
+  await expect(async () => {
+    await page.keyboard.press('ArrowLeft')
+    await expect(campo).toHaveAttribute('data-selecionado', 'true', { timeout: 200 })
+  }).toPass()
+}
+
+/** Escolhe BEFORE START, o terceiro checklist do grupo. */
 async function abrirBeforeStart(page: Page) {
-  await controle(page, 'CHKLIST').click()
-  await page.keyboard.press('ArrowLeft')
+  await irAoCampo(page)
   await page.keyboard.press('ArrowDown')
   await page.keyboard.press('ArrowDown')
   await page.keyboard.press('Enter')
@@ -33,7 +41,6 @@ test.beforeEach(async ({ page }) => {
 test('a inspeção de cabine inteira: a lista rola com o cursor e segue para POWER UP', async ({
   page,
 }) => {
-  await controle(page, 'CHKLIST').click()
   await expect(page.getByTestId('campo-checklist')).toHaveText(inspecao.nome)
   for (const linha of inspecao.linhas) {
     if (linha.tipo !== 'item') continue
@@ -48,8 +55,6 @@ test('a inspeção de cabine inteira: a lista rola com o cursor e segue para POW
 })
 
 test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
-  await expect(page.getByTestId('pagina-checklist')).toHaveCount(0)
-  await controle(page, 'CHKLIST').click()
   await clicarNoAnel(page, 'left')
   await controle(page, 'FMS pequeno').click({ button: 'right' })
   await controle(page, 'FMS pequeno').click({ button: 'right' })
@@ -78,8 +83,7 @@ test('BEFORE START inteiro, só com os controles do MFD', async ({ page }) => {
 })
 
 test('no último checklist do grupo, EXIT CHECKLISTS? sai da página', async ({ page }) => {
-  await controle(page, 'CHKLIST').click()
-  await page.keyboard.press('ArrowLeft')
+  await irAoCampo(page)
   for (let i = 0; i < 15; i++) await page.keyboard.press('ArrowDown')
   await page.keyboard.press('Enter')
   await expect(page.getByTestId('campo-checklist')).toHaveText('TURBULENT AIR PENETRATION')

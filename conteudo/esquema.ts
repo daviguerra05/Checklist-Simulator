@@ -163,3 +163,24 @@ export type ChecklistCadastrado = z.infer<typeof esquemaChecklist>
 export type LinhaCadastrada = ChecklistCadastrado['linhas'][number]
 /** Linha de etapa ou de procedimento: o que o treino sabe ler. */
 export type LinhaDeRoteiro = LinhaCadastrada | Procedimento['linhas'][number]
+
+/**
+ * O que cada posição de chave faz no sistema. O texto é resumo em português, não texto de checklist.
+ * `bloco` é a aplicabilidade no POH: ALL vale para todo Phenom 100; G3000 precisa de conferência.
+ */
+const esquemaExplicacao = z.strictObject({
+  texto,
+  fonte: esquemaFonte.extend({ bloco: z.enum(['ALL', 'G3000']) }),
+  /** Só o usuário muda para true. */
+  conferido: z.boolean(),
+})
+export type Explicacao = z.infer<typeof esquemaExplicacao>
+
+/** Por controle; `#` vale para os motores 1 e 2. */
+export const esquemaSistemas = z.record(
+  texto,
+  z.strictObject({
+    sistema: z.enum(['eletrico', 'pneumatico', 'combustivel', 'gelo', 'hidraulico']),
+    posicoes: z.record(texto, esquemaExplicacao),
+  }),
+)
